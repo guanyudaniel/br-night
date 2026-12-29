@@ -55,9 +55,2327 @@ html{touch-action:pan-x pan-y}.az{flex:none;font-size:14px;font-weight:900;borde
 
 .qh h3 em{font-style:normal;font-size:.62em;font-weight:900;background:#1B1420;color:#F6EBD0;border-radius:.4em;padding:.16em .5em;margin-left:.5em;vertical-align:.14em;white-space:nowrap}
 .pvb{font-weight:700;line-height:1.55;margin:14px 0 0}.pvb b{background:#F6EBD0;color:#1B1420;border-radius:8px;padding:2px 10px;margin-right:10px}
+
+/* 密碼頁的 QR Code：手機放在下面，點一下放大；電視和電腦放右邊，遠遠就掃得到 */
+.gl{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%}.gate.q{padding-bottom:84px;gap:8px}#app.gt{overflow-y:auto}
+.qr{display:block;background:#fff}.qrc{display:flex;align-items:center;gap:14px;text-align:left;background:var(--bone);color:var(--ink);border:3px solid var(--ink);border-radius:18px;padding:8px 16px 8px 8px;max-width:360px;width:100%}.qrc .qr{width:104px;flex:none;border-radius:10px}.qrc b{display:block;font-size:20px;font-weight:900;line-height:1.3}.qrc small{display:block;font-size:14px;line-height:1.4;margin-top:2px}
+.sht{position:fixed;inset:0;z-index:50;background:#0a0710d9;display:grid;place-items:end center}.sht>div{width:100%;max-width:560px;background:#123F45;border-top:4px solid var(--gold);border-radius:22px 22px 0 0;padding:20px 20px calc(14px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;animation:up .18s}.sht h2{font-size:24px}.sht .go{width:100%;max-width:400px}.sht p{max-width:22em}@keyframes up{from{transform:translateY(24px);opacity:0}}
+.sht.qb{place-items:center}.sht.qb>div{width:auto;background:var(--bone);color:var(--ink);border:4px solid var(--ink);border-radius:24px;margin:16px}.sht.qb .qr{width:min(78vw,58dvh,640px)}.sht.qb .go{width:auto}
+.tp .me{flex:1;min-width:0;display:flex;align-items:center;gap:9px;text-align:left}.tp .me>span{min-width:0}.tp .me b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.crt{width:13px;flex:none;opacity:.8}.tp .me:active{opacity:.7}
+.acc{display:flex;gap:10px;justify-content:center;margin-top:14px}.acc button{background:#ffffff18;border-radius:12px;padding:10px 18px;min-height:46px;font-weight:800}
+.offl b{display:block;font-weight:900;font-size:16px}.offl{line-height:1.45;padding:8px 14px}
+.stay{margin:0 0 16px}.cast .now{outline:3px solid var(--gold)}
+.ls button small{display:block;font-size:13px;font-weight:700;opacity:.8}
+@media(max-width:599px) and (max-height:600px){.qrc .qr{width:64px}.gate.q{padding-block:14px 70px;gap:4px}.gl{gap:8px}}
+@media(min-height:760px) and (max-width:599px){.qrc .qr{width:136px}}
+#app.gt .gate{flex:none}
+@media(min-width:640px) and (orientation:landscape),(min-width:900px){#app.gt{max-width:none}.gate.q{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6vw;padding:4vh 7vw 9vh;max-width:1700px}
+.gt .gl{gap:2.4vh}.gt .brl i{font-size:min(5vh,3.2vw)}.gate.q .brl h1{font-size:min(10.5vh,6vw)}.gt .brl h2{font-size:min(5vh,3vw)}.gt .brl svg{width:min(8vh,5vw)}.gate.q .slo{font-size:min(3.4vh,2vw);margin-top:1vh}.gate.q .yr{font-size:min(2.4vh,1.4vw);margin-top:-1vh}.gate.q form{max-width:min(520px,36vw)}.gate.q input,.gate.q form .go{font-size:max(18px,2.4vh);min-height:max(46px,7vh)}.gate.q .err{font-size:max(17px,2.2vh)}
+.qrc{flex-direction:column;width:auto;max-width:none;text-align:center;padding:2.4vh 2.4vh 2vh;border-width:5px;border-radius:30px;gap:1.4vh;box-shadow:0 1.4vh 0 var(--ink)}.qrc .qr{width:min(60vh,40vw)}.qrc b{font-size:min(5.4vh,3.4vw)}.qrc small{font-size:max(16px,min(2.4vh,1.5vw))}.gate .by{font-size:max(14px,2vh)}.gate .by span{font-size:max(13px,1.7vh)}}
+@media(max-height:480px) and (orientation:landscape){.gate .by{flex-direction:row;justify-content:center;gap:14px;bottom:4px;font-size:12px}.gate .by span{font-size:12px}.gate.q{padding:8px 5vw 26px}.gate.q .slo{font-size:16px}.gate.q .yr{font-size:13px}.gate.q .brl h1{font-size:44px}.gate.q .err{min-height:0}.qrc{padding:10px 10px 8px;gap:4px;border-radius:18px}}
+
+.adm{max-height:100%;overflow-y:auto}@media(max-height:800px){.adm{padding:16px 24px;gap:10px}.adm>.av.xl{width:76px;height:76px}.adm .lnk{padding:8px}}
 </style></head><body><div id="app"></div>
-<script type="application/json" id="vault">{"salt": "q3MPuoFl-9HiboIaWP9oVg", "n": 1200000, "size": 9433264, "gen": "3Z9dSRMiDtEyZ9LwEVAYe6RRDcVWAVss6FHwv9fTUHPnQl0S4tEg41ygaVABdGeDN7k4F2aIFKrnbUrunH9TLE2z1C-m1xWZkCdG_VcjZZE_85E27ztARb6MKQ", "admin": "9Ub5WhfjIHRsEj1_yMMxyw7fdZmp5zmKOVxYAMjfh1AfGFClUDQ-SDHUWBrvClJXtty1697Q9io38PAnHCIG5B9zEnqmNOpUQptC2b8XHXEjlfGFPar_upWXulcrMP7505jy3uClfrRJbl0pvBmgkoNUIGcr3Qw7eHEx1p36gTcMx3upSk03-1xLBhbCsS9q8YWyqhT2czlFiiSLfUTyc3lIwPw1kmBiCpK_l1EPRc4-jYwT_0GoFNtUDkYTULdBUA", "cast": "V7xp9X6Lmk8t6CXpHSz3GjXgFdfYWaIspYK6exVHJyeNtzTmIMk35k1snLoYoI8cG4mD0CAyF08Y6xpVjIFCDXKfycfsxEy7bqQy5pHYOlT-Ic1pGK3o20jV5eXWxELUE1ierP1XztXEHDfh78LjC9xvQyq3rsqEkPGYVwSWL8cvcV7MBwTbTMKn8htoxTMWJABAZPYd55R7kUK5fQkLdce3q54KLgczSIbnjve3c3hPWJO8E_K75xcMTlE3myHUsNCmcNcWv8HKhmKtUHtNAo0ytq2oVAK4QBE0mV0cUhjHdooaS6TzAMP35AdHerGmQbBhmDQ0WnlFmJHb-SRyZ-XRMs4eh_-fHlCZz0xnzQB9Dbac3L8_LK_8UqXolXOgFMMqfRI5X2HVV1Xk-yQExmCs__nP7XDSYLOZlrb6x75MG2_pz8bR8-1jJGdEMrG7xal0StCmu3pnD6a6NavZwErYHtktzXXCYVk0s690NX350O8IJ2MpW5YmCmicD5mINeSYokX92iwV4nlP6wvJDayyIbIlDayT7Bl90dXiuFY8XDeGgivuAEeJe8tx4dEibLicWCDJ2loDizExqRYp_Ng3yP0ajriOFvJ7sM2lkZ1hNTLxpxLf9EhQiv8A2cOqozIT6TH8CCSA8hpKrdL3ejnH69UXBTlA6popnKDYPUB_9E_gTTtjyWZuospTATMC1SKURc801je9LTS4bEqVuXEHVcFozQfQVOSvABgB4KOvQU8uFKGygVWfbmJSoIUG8P7ixdsHa9K9YDeCAZfIeDOcTKvSkUhVTi8F7r37a50l1kLOvz02hKbfv1MNbaiAUFkKvtaMHi9aOZ9sAUuglapLfxNPn3v-S4dCA3wSzCIVWej4XRfLOqHfHWJTWGhR18qH-ZEXOfQoUPalVfdeaB9qD4ktq0gDLr3SLH1MAm8k4_8VWK9DkXvqZTcQVf-3CF0t18RHpEFuCajGPc1LajSuCDSaFfLyM2fG0BEU8nphRAcdWYtIHKrdjlGjjjr4mkPoiWfWk5hlboHUzZ8IowxYuwLD0y8YcLVHZHaD_Yv8KF1srHBu9vfmj2MgGAOICVSLNLAAU3W56CG12hxe1K9IEBXB7e0yVD5OsQn2L4hlC2maIDuHN0DioRYpjBk-EbeqmVcAnXfdfUXQ4gUJBkg6V6AK5q2Bf3K5wBm40Ca_XgGbZClkMn8W5fCS8YBDRq2FWiyibYDnsJ5nJ9noX_mITlgZBxgO3i4NUbhAetiwv_mrB7StLqDlnK6bxFDV35cN73d2R2hdMIuTglvAdmHqBCTnDPkYpsuGJa3G22zp-azwPyYdDAE9dG1vKljrHljF0lgQEFQP2_zOUks1mvGzBc9TQVGLS1fKVbAyaUFxbyuUPTdkGCFLHnOqD7vd-03gCX8MLdKe8JzMWwoxnn9O2vJ-Mm6KGGtRjOpAIU1DXWzAQEqlIOMZxgRGkXEcgjzR5qs3qPersNJaTxGq4W4v8D0M_oTR1B-SmphTf6WnzAO9ghalSqkiOnkFNX5JBOYvndw48cF_69zbL5-NrT_HLMR_-0Q1L_VvHcR_46N5LihM3y_nf9qY0VwSetCsLkC_5rurOHFlLtAGTvbZmR7OgOe9xJabBJfEfscEWZp5jLHEc_kE1zzLmM1zpGo6jhjfgY-tRM_nPpcje4_9DA6uFue_dQhEf1o9G2nW34i4Ud0I6E2JoWJ_Plfy71tV5t9-SDfLACPFuqrWICZuq_i5zjRyDYJTakEEdj3jZvgna7lrWHjpwiWAHHAlKMKFhTriprCWHOmKtkdE1Ud0UOPEU6RrLY24annDg-LFInz8xQhloZb8p_QnNlmxIuL_ScwBxoD28-OdndWP8w5iH7xvS6kjmqnNeokUaOIak6eLmC4fEqSXMZ5CSUKOWYosBN9R4iEuPjIT9p4K4pVp4JAEBHbJV0Fh6CGxH4XvDTnj7KUjaIOBnsVOFin7891HrsYqjt-V3rYpxdwwIOtQjuJ0SCQ4P-l77gviGvYF_zc7QteYtFkWCnMn8HpNk7Vc5-Ax5Qq0ECxyVN292G_VWEyENnXlWFAZXymauUOjqPBjKTzgoy0sE9BGRwJrQOqHEpYU9Ej1P8ZiPYZxh9uNTtB6rPLhmEj4YhiLSFIGpwLBPmDe58cxSwfPXSBA6BwNPs5G4AmiiFs0Ln1MEkpyPTtpM8BNbAyVcO-rzqdRY28bLzJS3E5RXCXmXtZEBNdNNxtubATed_aoiWQdkhJOkKrLrg5OqYaRoAUYn35DKPWosu3W7f4dnOjxoOPc7SdeXuIUE632JPwhXq54OmphNOvCuFLJ0d6_tg5n0rpr0QLelaoz2Qgo6CU06YEVIsNDCCp_DOgr5riotYL_Wnxs_7R28qk47YaKapRawQnh3DW8rZTFeXqDDrrhCPdMKpqS1_edPDB4yFm-E3EohDs4RCRxEuC7d0uw3UMV8ijpTmvcRq7UqE9rO9DHkQIRAggbVQWakw5HZi2R_As4FlQJESSli48t04yshYNnLfqkMFZoIENHlogf4rC-YelfexbkOvdadytYRds1KO7hDkGthfSQWJvPyZaZR_ydy3osDhE3MB_5yxA0Wsfbk4Lg4ldFEGb0x_Z2MYlKyR702egBWhKTy7eos-tIrBD3KuOuowCBbFgfTI3SgF1_cQ-MVd-bZtic5gm6tJzYbO2m0_Kbhfg8JZTogCEXdqauYtXlZJcSDrqkWWpKPwWvYQPhiVMdxqD_WGbHLIM0CXFFr8ZUYykg3jPB3HNKdRCWQqIIrQS0m-ffmqC3rq-IOoYijQqNOTLPq61bZkzblhUd-175lvWBRtbyfku4UNm8o8iQprR96r9maqz8meakf7vw0fa-P07zhU4zj6UEmOEQS3oCvM8_dUBMeVcvUq69mxz_edRidbBWR5vCu39Oj04-qV6oq1xynR5eiVsCT1257dl4qjSHmwPegT3TCB3SAYQYMyZbx7hJct5JqhDDogLMeF8h9ET9bcKUdWE8kyh5MqIW_jvi5BtrLPFeQmZC_oKtryR8RK06wii5ANsHbZKFOZ5fnXNu_gbCbx0VfuLFL9oTnSVFqOYFlVo3_sQlrx_G01UzcHgdKTzmXathpUcbCnS-fXrBhubhyW73cPV4sqORTCMYc2zJGbA6f4NeE3QRGP8S3HUM5nNPLtknYlVdhx48ji_dXt0kHdSmpZIQEMXDkiDLws9q6GA8wDrXGnL5rYhXTKWV7UEKyMGyMKwnzyuYbGoRhpNpBa3ZG-xcE0GW5YnTj8WntWobCaMjvuMJGxo6_QWJiMKZ9yTczDZDknaNK52WYVhyA6GOewgw4qFbRIRwp-SgqRy86Kxj7Asu6v9Dm5OV-TMi4CIDI5NYjF15j1n_JqWYsh1TqZOvM5v7d-wM50kDhet7Jk_A5-050R-oAxA1MjUq4qilwv284wtxpr4EE6autzG_InHW0Qd98h8IVC_LRDwFVxZQw8OFi9f0nYg-7varYAeEyzZce3A0tIvA5FVhKPo0Ne4gRyv-K19WowWLw8TBv2VNMtKMqeJW8Xc_N4eE_DfagyCSzedYqbDvmuM8v7oHOJp2S8mwOswqorQSjPOo9ccii6Um4G6rsVKZPMuoAO21WmNtguVey07q2u-NC8H_PuOaVmsfYcc0CZ0dAR02h6eMcfQ5sTw9z-7iBxAwJ3p0yoi77rH0qxijxkHyRu99Ve6Wj7wd3BzgQZ0ImxhO1KsriC5_yrgcxhV0IxI0LVtUTXaBQCZJziaJWWb_U0gPFG81IUUt6hJcuRMznWfSGDo3psYUbuWtquS63RuExXzue3nYDoRmBceF7ZRE9sgo5Q6-ekKNm8ZcTSJkhmbQM_51S1w4BbaJPJKkMlz3wIECKlhJv-al8NB2MuQhp34klnn578vhneijInoQ72zLIoX37fwqiD5J9yKI77OYPkPk0nOF7uMamGQroYbAD_7ijXzVQAjwiQd11iYOvyLwXycyOu6lAnfut6vVESrcCfrDKV-8h52PyUDM4DhipBr1uht2OIKYH0k1eMvLkf4NNv1HYHmJYGINcfjJLcwBL7xZ-wZoV14dhRfuMN6LjoUy3vUvUKGBMhxDz8RUStCRPqmvyKPvlludEfroLcGisXTXTaS8xex15i3rIunsfRytCtcxpw-4qnbFDNopWo5FKhLTMLknVhiDB2HUewpmC4dg3oVtlYOUSVlSxn-lpMmiCKediz1j0Mm8BhPO2PjhixOA75BKSpLB3RCH1Fo0bPBDx7IKvJS5J5NC1w0zfRwwogXVnqjpd4DfGLYcAx8qlPfiJ5f2nfoegnyNZBqRL4TZ8yLnuz-LyyCxu7zE5A1BrpAZu-RW9uhCfbb8hoF-8pu6TNcB_5sIYL6s6VTFxSXXp9vfK1N6NNeCchbJfpgZ0_zvpxmc8EJ7bRoDQQq8erleTap-DQPdGfFHImBDLzmMzSSnxXlKVPhOczZ6c-vQFT0mWhHjWDKmWOhld9ugftctxKDlZ4IBBizGnA7Y5XXH91LfDjNXWvqOn-NLEQ1-n2YPILdQLq9XKX00Ob8cQwTDEzi9UmTIlj9zd48wkoEPkI-kl5IL2fo_dCfh-Kcdnspf4z7FBQEzSvQCVAMnf033PGTm2DZX4GBYYCSSwIHYjcf9DcSxwEOvDrWpmKvvWcWfWGS3usQ3oXdqKAZ47LcmXQUZnamWUJaXHx9hwsaWu5pHBwrvtZJSgH3VgSnU1Z5wo9WqjO2lJQY4tw3ThKajQh0lQPf9dtVHtwO_62ie_0TcUuIjSOwd29YeFry8NTOjcSppZVY0aLt4W8OwL74DK6vvwY5-7BEp7HhNTv6K8guCRd2g19yJOVOmNH2Dh4-WfEDr5_Z4mPh2c_b9V-KeOyDRxxpxjOUPFEvYGQ7Gjwzg_qyxiWweP6QrpWaybW1TSMcrT31GCGYi4WdpiKuKkgP1gfI6l4oxoc0ScmmppJBKwJcC4INFdrSJHY8aKjLExsSJ0y6HeG3VOFz3NCXEGRq8wjip8OhV2gSFUKMVNwSloCz6a7EWPL3gpjcocZW1zKWeWRqf5w8cFZaTwdxCVjWcCgsNOrjH46aPiyKwa62DYlmLtdO-x7bHj8qlG3ESEW4tkMNrehuAc3NyrZOmjsEjcqLQY1TwhZnC40KqEYnvVCOjH1HDPp_Yi5-rHIEM8xd0aH129_nBYh4ezwyhKHgbQVdio8e3lbVs_tBfwvvfFjZHKWPWJ52pM2N0ke99G0cm3wh39XaqHa_LsNHQeIVGSdFguoIKghii7GFQBJRD895qyj3vRaYWEinPU_nXxTCjEgT0bYjN-TsJGdlqEYHyR3swikWJ_5K07W08duvjfLEhAkTmV-9xOUurYOQjg8B2ZUrFlDfS2TC3cW1Zr1w9kbJtgqfB4CAOOU_Nfr2m--r0mOzEjf7mCCAq4dVBihyn6Aj7iqGEo9Wwk4-M35R6aD6MEzGx0MT7rQ6MYNgQjgUlOpmRbLprTuTTLvTNIH7gAi4KP7nAj0hm-KZYX6icMxy-9Q0YeymbVyGosLiz54EIgPug1K7wNLOlGHaZFgPnk6LlhjHVGyNo3eRpM6lmLjdO27-lgujlFNvcq8tk0stTQyE_LQUOPLKX6kG5DscFN1hfnLGc9CTGUeFayzlnxwC12txb4n5WyEkVdYEJ_zQhZkellbCLiLC3Wc_-nIASrJ15I1kX48wxa9ET_VPVimVuBZkKP8zAVHzXcTUQz1p5nOdC7-KI1UctoqYNhY3KfkazGWpxu0GZAU8R_V_XWXcgOtSs8gHUwI-Rd6bFA-343yH_EWGrGJIEe9HBjFssY_rF80ImmAP64SWdb04MqbhlHjpR-WudyQx7aRzNdHqYBdclx-8yCw3Jy4KcaSV0iU_8K8XmPC7hBGjU1cz9UJ56up9b53oek_P5MqeM5t-JMBhWkGYRT7G4ypE_QV6XYDuBYx0qJMAgPl1zyxxI-aJTGnuxJB49wjp9dWblcqWNOaJq3wyMJLiCYrdK-fltxmaGDhp9WmHgGOyQn_E5KbodhyRKPhOd6ZoNaiV7DarNd5mgiV5M_NuFNaGtKQ7bJYykdMlcM_oLrPH8QWvgoq9GGA3F0rRLNk52fUux6aO281RHWqgRsXVj2GoPI4g0zRiPG9eQlGr5Pl4niRTEv_VBvCsf-0Z7OZFssSEu00d309WkMLxMY5dFwSSkBHniSYSL8WwY71ADT53cZv18cIJWFurr_qKAcYCSv89GCPiirpqa6P1J97xE750p4XKQf_OgiDVHBTXcZMgEkSEYb4tlDGmTbiBvjJFHqz82MuKGAaTtxecRzRw4KTtuObJUFP7lfLlXdVNWXgtlPgMK-HNYppOosnVr04mNhE6QBi3TyZq5qaBV24exCGwsGdsrw-qIutGUSULW6IwhIiCi22-BEIy63cXec7rvMG8orlT-YZ4Nvumz6fSJWMEK56LXSW6W4Wnp5kqyjrC4TYkEombwN-2-xgJya-YIkdpCAiHnSAZDNSzUYMJgK3C1axMKnCXObpVpancJ9BKl3TYMsxXfagGDuDxjSDXRVS_gx0mTZggdmbH1-uk-JDRDNKDzYjPLYDC29K-FbVVCC6XC3qfuOKZVsmJX73BDTdeKb2JL178e8HMiRGvbfZg7F7oddZiOaNFBI6Mst-L0Lyn2jy_HKWNFcHpvFDsSlWb8gabH6FDcEoBDsVIi8OkT-CMjCXRtpeYV-WtHGYNy1h_QrWONI8kxq1Ydx7ZKGI-pa2eK7AcIj7HIfRUaw3Iny-e-eNR1rWsghIJB2mpLsOMIT72ho001JnvsCq-inz-wVRSeKJQVjzDWfmESaFBBwiA0rvjABCm_4pbJdzx5OMti4fntZR1dNY3Rn0BlVVJ6vz4BlmxFSvQJvJJ6rv9sOLkd1njoAUBUQjKmyHkqFIaPnOGlGN87_2HnxQ0t-_yhHf7HvLN9q-PsrOVuNw2cMQr_tAdBIwzhREI8L5i0Fmva-G3jJ2X4OIn2DS2Ulru3b6rBZyzV51bZVeCZrGJJs5qu_tBQQQHGpmayCZiNBD68keubywSHkdGnwLXBLd0VbiaPCN2JT_q7supm0dnL5VTKjjXbWj_TVcqGewtXpebJNGpp2FCvrN2tQsffqbxF09LphAHJUHSounW6diE23DyxmE6PVPzP457RxxRlOMHuEA8FBQK3MSMVjmx0SR-Kyge8neGlq4dcFiha_o3LcnyvYGGOlPTRp--1G8xtaNIgyUPZnVx0zahw6KRvlVWetIZwQsw0Ug74vmbd-pkKGpW2y9_r3d1Ghe-OuVz-DPxMe5yMGA6xI1O9Ry_MJoPYdEfw7mWCCSO0IsfgvSdqZug8CHnpJQlvkxqu2_UZrG8lc_KIMuQo_kfXeVxPm5le1N5ziNEtPXxZHnIZajL5ROHBQnuEmOZ0khu_cJ6KRIP_xIGsMbvwEmQDubHDHtyOcd5G66VMeoAMehRRqZrv3SwJj4uEvH7o_84zrHaZkzcDUtrnrnRPpxwoTlf6WPDpJxweOSDmPT-_xeM59YlKiIGmEXakKCy4hQpfBsUinSMvDZWoKSSP8OxK3q4rRH7aBQQF3DDd-B7MVK6VD3Gai-KpQBRT4RPabhRRdN5ps3HEWcpE5GUZQNkzhLZyc_IJafmHFCNYQ3cadCrKwc8vx9TuTMDZQO_pV8OsP0oI0wqgE3IZ9-FEkT5UjEukmj3FluMnuH8-l6bRXBED509hWmap6qsrHhLVRLaLKd4JVL777R6pSJ5p0X13bCkuHro8_Y7n2Mpx8INqNjKeLu6hOu0srLefgEHJ9hY27qJOuoLka2EzuubIbPAmFPLD9_C7anLq37CJJwhljRdzmM8s_MZ7-logLpLYZRp2y3UdZS6vPhILFt26V4wLSdSeX5GORSHnLDPr6WJPjIm5uXOvT3IV_tRNJI7UwX1scs4Foqv01quGWwkvIUe6quBn6V6b48ka6h0htcScUG28-7EUUWHkeusmBx5MHArTVW9raXGA70QrsW6BGvkr8qspLCeVRTUH2dCFs36mYP62rr955Swqn2r6A61tDJAakr6YAW_BRIwqTrkxLwjbUZQti2iJpqlbvftxdKKiEaHn4LKSEvUFopncSnI4XiXeT_R1IY3tVXKA309AJlaCL3v89dB7SF4Ih76kNgEmF5xhSKZVu4VUzSbCy4hgIkHmukMb6kyRwKQFzCF7IKrLxitXEWza5mLJ2eiw314G-C99mFuUKzdPmS08jYO0kt-Xf01a6LD_djN7D6NRnqu1N6_fj0FhWZKAFQqg3Y7hMPFJWwSRloY6Arv3XiKrl4aRnZRSpwNiHQwf-4YHUH9vhCLj2W-YRfonUJkZ6MvpZdVWOoK8jEyOwA3iYYP9vesbgr62FUwaLYTHNeaHM4pPd4MXrk9jvEhwbOHNoBdt6B09HvLYF_IMSM__nzWwYeNe2WKhTd5kB28g5v30LEBLwjqOfovA4XTobPLUS6ukxLHDI5qi-I9HSuSA1dvZp4zqZpts_w1FMBqmxMfPufp8IYYWSPQr7-VnhNf1GyV8lmkDawpFXyoWuTYqdQMjVFtDZ_uL2LCwPDJ5zEVJH-0qO6GRWuXsxB4mcNw2AMW3xdx0N1byimd1XrU5MVKO4NLGWqmVRS_5w_aG4PvW0DLQlgvtRr6MSRy47WNG2b0zehPLODtxumulGHzQufFus5Eweu7-EnbqH30NsTGVw9I-aR0wYygGBCX7iK7KxxMeWggEUxFFYU77Z80PN4sRoAH7YfSdO15fufmQuqWPC1taF2Bu8XDdJKbut5F1YbSkvRufANElF5bEV5K4sqT3Z2kWNCZbPwa91lnxjDOhJHCBcSAZ4V70WBJdahM_3Kkshh7iCqgg7S3wfSG96_OtYr8ikicWvhmgkoRAhj9uGD0Hl9xfu-3KLqSnS-yDe_h68V-LPZAiE-u5_krF7i-FJ9w3Ir0BgJyCyKicp-8BoeFWeZ4glgMlQfj3TGlyIfTrYnUO9DfHQKErSFMmV7-iPPP8zurEkB7NZvuJJQO-F27XTvpiOjCS7T2T-K65_CMrwcG8LDKULLybQuIJMYFpZM5ro4KlDa1ulKiIN3Z2M88XRE7JT0VgllSE8weBxLh6MGpk_nJfDLR1iaw7sNvKBzHbhmm-9B79sXJOYP2dLF6FbY7_YIoVGfGVMz1QNZSsoVOBrUicLVWOJG6o0263QnGo8I3gEW91d-3UOLmMgt-wYBH7Dd069VmlcrcRUPJWJKnhFnD-rDh9P43L2OZ8EYxVUqLZbo4-kl9x0W_ndmr2zQWgYOowQ5t0xwMn22jktONsQ3yK1F0nSn5lRXjfH-3xe9nFG_v1EoidvC_7PiIxR2YoDMGq8Fl5p8vLNa8Z4gX_6lTKN5d67MCFuN5kqzSgUEwoXMChMTN6DhGrPMpO_fMjV-LryKova4jF55Te91Cj2CsBHbztzCeEU6duJl2L71rAXxDx0jkD7VdPOlFA5kx_KohWvezdbVo7SmpTH3Lalye1zK7jJ8vu_aFAFuks7BUE0uSgSt9A5kAsj3tfapiuKLR9ZHs5N8glJmMrKDuq6yv8yuDjdadFD-6lrWEWlMtTmHHFiwkURTsQa1bUe3aMEicWSZ6jol8v4-_afpE8piWFmG-d6cGNMVjzFgm1U4kAiL7Bcnnhqmolxb4fanMsyspam7TbjXpgjuhelu4Zs3QiFWi8JCdYKSIIl2UO3JrkLul-3Se1qrJyKS0Zw-Ay0lFCqj9_YuBjUhFNBpdqgZd08F-PRUPdsPfaLu3p7-68i4Zxq8CP04fO2Gyt0Jhexvm17v6VfdjDh7LmDzgYtriqX97ggd98IF01GV2Po7eSArrKXTLbiglhtWjoycKIGjW7nyhWRw0xkZMj3hcxwwcPid9-2483Tqzm6ugix-nmqhfwYmHygx2uKeqYH8OezEVjI7DONUNHD5XFq0xaCxGD4zyA9ouTEnqSpJwqJTHa9Ce9VfDxhf97IG9z9foKlw6dvqD6FCLU2KyPrEgEr2xWUkMiJ1vQvT5PWUqZsXm4v0Smo2Dny04y5D0kcFLtO_hEoCLdD_4qvyXq2tGtgA22WTUGvZENzOfuKVKOZZmFv5ML2ZC1hR4MbgEGMEtg-oKLN_sqQOPyvkE1JNGvHOvlMdeKSxnqTbZO04xrCIRWp0w4SHQghzS7XmjsSwGKQSf65sCa85IUdZHuCaL9QS1qEXBQ-NpnvS_kGtVICARGfjPJAf9lTdsdEIJnE19Uh-cIFjM2XrpR-gaopEef9r1pYdZWfowXAjie97e0NlxtVsqr1hotQCTs3a9jZIhDpA7QCToXqr0FLf58cmRyTdpE5ep9levayfKhJ8gpmNIRo5_-AZy2WCEWBLE-O5V8ryDku-YMq1bLZv0VMmZkk7YEF1HQcNgzbTsdzjazKz17ZRdU2LlNnIrfq7w_tTEZg-z_TkawcPCc75OcHc2TrscdIY8gNfpK45AmDP3vg6Iv8wUpRQ4seftNXC7yC7VOjWUxekkiPEkZ3x6BKo6J1-3TjCYXShFBwBBHKAAT3XipT2Kia6LvqDULfGZKfMuHAOwDL8lAnnFOA6kN2fuYGeHmgkhVtWCCRyvbRaptshxrqW1WzvFMGwKwDbmAF6BB1DegODTUg279nHq9Lc6jwVpZH-b9injBFkOcHJR9S7pgW0DAn1STDxMTYgB4dcicr9lqkv9_ao5jlOT1lKt0nAlRAMHV4C0DiK7gp0hjTUDeCAh-Vmctz5lqgEGATjEZ0I-DtOiEMett330TgBVHuoxAqgC9ByuDPPGfJIdy1A98JdF4T_n6BYHRogcZUshCuc5DRausEooyMi0kAKVN7bu2jqyA64L4ixgEHw2xgdzaaHiB-jmSrviUw8RmeClMtc4fDlOx0iu0jvpPevmHjbOBXmGXvvmndWefyGNbCfvNYTDOfn-WJxTT9bOOgBiV7tWCiC4Fh_5PDz79u939jH3Hl5DXf71teGEMf-Kb33ShHid4vDuf2DRPLmRVaXlS_7_6lLJsEGXQt2lvlyfSJT_V2rIVgUaR3iJY9ye_eiso3F_kqUFb-OhES1kfnbX4_ZjpSb9Y_3hymWXwO-6rCctt8fIkTxFJkzzBHGsr5lAWDj6EkDgPbuOJfpfu9h8BlQq-BceUv3Ee5AkycdN5Go5AaSHRvgHqNxblDpXhRqLU-vraTvSGtiaI2-9w71KU7_Oe9T4u0AJExHApOMvvAdyGNZ0X_0dtOEla3W0kZFkRM1PJgaPrl9_U7XO_LoklihfmwWCZE9fmXPkKDZf5ZOA-YFRnPMdOzqNBfNixVzf71xxrrVJXPhH2IIfmeVml-jUUQwIbxeOCZ91Lh1kb_UgSK8vMA1hqEQvvYFRI5_uGEcfFtrHQZ-jvUyMYN4IJfRvYJAi4siLH0nB-zWAgi5C9PRUYe8eSwwfKxIsTDoXq9unYKOlH2E1GqhXE2p36LW8AP9o195kfiQEs0BvEd-MWDmtj0np5oINl-F7Mc4JJqyCxAUB-CdgSDaWNIHWcJEG-XatmfMDuFj8nH7OZau1rFHDuW1xctmJIr7U4kAS90Hu7mulipYGpXj_n7Dmxvw-TSmzH83gXPyt60OCHMrBk1BZq-k4DM8zyx4m92ObzYXOMhJPGDung3J9pfMJBwdMhdsdxIgifmhvVPatQkMPYIfV9aRQCveY-UJPaltpOPX2vS_TkdBlN8e_Zy5XWnvoXp_Fy5Syi-gon082wr_clpgGM0Zlhpsq5BrFfS5CKp1KoPJ4nklDz6gIyXEV2TiT2JQ-qyMI8_OsAI2qfWnFvdfb29Y3fyWGlsSa70ILuAtxujT85D0qPboZ7qCyR7HGscliAdGfl2IGmyVeg4h4VeCs6TwLjwf3JYZiBIoYRu2MO9u1IVFYxPZJfsoXGXBD6cwHHAbif4vpbq4y5r7FSNUyx5roKcDNC5RXZhgjtfYaTjl__9cBUFvkyoniJA21ClBUbOWj8DQwuzRv_Ic5M1SlgMG_4KUR7mrn91BwQ_FU6EbTRqpTmbOXTu1aJ89XohLFm8CHUGcnUM754R1PTvfPplfK0Zog7zTt1JwtUbwYTIsVROi_GrMxhbBBEOSBcgvPqSAErQ9erEKRyyePopxDekD_ZX8jbrXK177EoRRkmTrCbGLQ2hg1lSics4UEIWerQK3n4J8qGSv9DXyDVIRvp-JcZ2fYn1ue8JYTsNN6rtlwgrv9cP_RP9HujJDTVaieDzA1OIfQK-tauONu5RKHLAUU4VDGCQ0t-26zf_VLutaJa4J-_p4AKT5CEA2RoqorPwEhaUY2x8y52-ANrDv-R6ScC5XRqcwMt-Zd14g85DTM7KC1co8X8yACTvqz5rzF_XTdtuq3IHhcHSNXTRdZKHZoN5EGWW2Pb7tDC8gftZQEsTVV3uoWqnM1LSMVeuen3RBaIlmziDsFbStHuR92RMv5l8AIO7PcgH2UiJ3jtVwAu2fsIvHREKiQzRzS8-Nm9_ArUz7xhQRs_jXfGor9JsPd_jeEp8BKuq6B2n8Ab_YMxYHicm_ZbDrYNuHXHozsgP3sm_cfDAv_e8si1bFMT6QFwqpKakaxik0UBNtT0cw2V1ObFUdSRGw5m0fT4753AtQNxYPnw7W3Eab8wusWecDtK3d61d8Nz52RVBxlzYtfDyR5Ew7DYfcfJbQZ8dT-uRr4mjBsJa_dsj1XbKxtkoXtjJpFVKEsYzxW16CPSxG-n6kJS1PoqllTa3mNZD0XDaSSRgjjBYtYEf37frsA574ebk2jogaMQVsD_4aflCLUhfIV3tbzufJXQIg0Db55fwm8PSVz0U_7sS_axTtarGV8jH-48eTgwFJ43aUwcIyWXOkuwHW_0v8kAqy9cS7ZIBm-mzeP85SFAnUjOQuthWg-OEJB8ae-e-BAnpHyl84eIlL4BIVlrTH1zHnydoljDLn4A8lyNW-LfgeU8Da6HmRfSN0dHQ9pb04x34TEIc_-DncYJ9lswzo0Y_nOHXgi0DG0FmluHfOsxgjFaMOxQpu4VibJUVNuCT8hko4cgoyRclaLKHERVr51cHSxKaM-zRGYf55m0VlFwhwj2oyH4DuLSZiW0WmqUPUiQLGkMrXglRlscfFjEP7rBp15dHCbkXJO3gWg5NMBaFDAacBqUESTw1621ZqC95-2VSWNkvN5-z0dVhaWljkadtv9vbbDQ_6aJMG-5iSV6vtGuK8zg9ATG_YpUgVSzrmKjBnvcbv6U7cGDKDGEIvVehxQ9PNnsipbtLoZQwsy8HZU-WHhp84xN3XCKUJlGOut2EWJOJ4KfMwjun7nudowHvVfUFL97rFqycvUpI9HIfZqZfnEJ2ipMvmvtmUb6Ya3Y1kplVAGkV9a4BJ81ved6npOGUUnMJsP9jPmHmqRZYHInTE807B-eQUBKNAlKA8Ry3OLy3gKTJjbRpX_8A2oBod18wuiEklxDBMVbRMgd_PELJ57vQDKDgrgrERjvJ4oeXREt3rVDhQtR-5jlu77IBCgAlOVS2j_CWERNhlPBeKRIUPL0OA-gS6GfdeynYdC6bHp4pK8B4jQ1UuzHiKAI6irO5k_edKnAWKNbYl8qiGMkBG7P44f7vUkwJFGhuWV60v1ttHlQ8u06_hbqevlgu7XY8b0c5jcJW6Q7p4yAzS3k-Txa4ujBhYBu18r1hQvrUQbYmq_sHrGNqwGisNPD0uPdAYtohHbX1hiYZ6a34sziPqDFwbrLJezuQCv9MVB0TwpppXgOiEbh-h8_W5XVSmIEsaHvyq1Jvn0CL_Oos4YNv-WV5av2DFQmex7e4DV_dGIuUEcSHSYVP3BpcvxzgbqaLpaANj4Lsf3ENB5Prjz8ZQeALj9amV1U5UhUgX8rj6E8EkzAEYd5CsWwWp9z8BXi5yDBAtJ0S_UFhnI0u0m8xo5aTOkHRdKVJHr2GDioLu5OK3v4tJ6e3vj3xM31ZEOQFcr351U1ROe66wW6P0TufJKeegMsBIMcRg5zal1y4udShJVNl13i6SVHRQXjk9CvJvPNhX8PL-hDZ_lfBO5tlropRlJl5cHE8V6DpZiKsvZygD8SD2j3bp2U5b9uubo"}</script>
-<script>!function(i){"use strict";var v=function(r){var t,n=new Float64Array(16);if(r)for(t=0;t<r.length;t++)n[t]=r[t];return n},h=function(){throw new Error("no PRNG")},o=new Uint8Array(16),n=new Uint8Array(32);n[0]=9;var s=v(),u=v([1]),p=v([56129,1]),c=v([30883,4953,19914,30187,55467,16705,2637,112,59544,30585,16505,36039,65139,11119,27886,20995]),y=v([61785,9906,39828,60374,45398,33411,5274,224,53552,61171,33010,6542,64743,22239,55772,9222]),e=v([54554,36645,11616,51542,42930,38181,51040,26924,56412,64982,57905,49316,21502,52590,14035,8553]),a=v([26200,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214]),l=v([41136,18958,6951,50414,58488,44335,6150,12099,55207,15867,153,11085,57099,20417,9344,11139]);function f(r,t,n,e){r[t]=n>>24&255,r[t+1]=n>>16&255,r[t+2]=n>>8&255,r[t+3]=255&n,r[t+4]=e>>24&255,r[t+5]=e>>16&255,r[t+6]=e>>8&255,r[t+7]=255&e}function w(r,t,n,e,o){var i,h=0;for(i=0;i<o;i++)h|=r[t+i]^n[e+i];return(1&h-1>>>8)-1}function b(r,t,n,e){return w(r,t,n,e,16)}function g(r,t,n,e){return w(r,t,n,e,32)}function A(r,t,n,e){!function(r,t,n,e){for(var o,i=255&e[0]|(255&e[1])<<8|(255&e[2])<<16|(255&e[3])<<24,h=255&n[0]|(255&n[1])<<8|(255&n[2])<<16|(255&n[3])<<24,a=255&n[4]|(255&n[5])<<8|(255&n[6])<<16|(255&n[7])<<24,f=255&n[8]|(255&n[9])<<8|(255&n[10])<<16|(255&n[11])<<24,s=255&n[12]|(255&n[13])<<8|(255&n[14])<<16|(255&n[15])<<24,u=255&e[4]|(255&e[5])<<8|(255&e[6])<<16|(255&e[7])<<24,c=255&t[0]|(255&t[1])<<8|(255&t[2])<<16|(255&t[3])<<24,y=255&t[4]|(255&t[5])<<8|(255&t[6])<<16|(255&t[7])<<24,l=255&t[8]|(255&t[9])<<8|(255&t[10])<<16|(255&t[11])<<24,w=255&t[12]|(255&t[13])<<8|(255&t[14])<<16|(255&t[15])<<24,v=255&e[8]|(255&e[9])<<8|(255&e[10])<<16|(255&e[11])<<24,p=255&n[16]|(255&n[17])<<8|(255&n[18])<<16|(255&n[19])<<24,b=255&n[20]|(255&n[21])<<8|(255&n[22])<<16|(255&n[23])<<24,g=255&n[24]|(255&n[25])<<8|(255&n[26])<<16|(255&n[27])<<24,A=255&n[28]|(255&n[29])<<8|(255&n[30])<<16|(255&n[31])<<24,_=255&e[12]|(255&e[13])<<8|(255&e[14])<<16|(255&e[15])<<24,U=i,d=h,E=a,x=f,M=s,m=u,B=c,S=y,k=l,K=w,Y=v,L=p,T=b,z=g,R=A,P=_,N=0;N<20;N+=2)U^=(o=(T^=(o=(k^=(o=(M^=(o=U+T|0)<<7|o>>>25)+U|0)<<9|o>>>23)+M|0)<<13|o>>>19)+k|0)<<18|o>>>14,m^=(o=(d^=(o=(z^=(o=(K^=(o=m+d|0)<<7|o>>>25)+m|0)<<9|o>>>23)+K|0)<<13|o>>>19)+z|0)<<18|o>>>14,Y^=(o=(B^=(o=(E^=(o=(R^=(o=Y+B|0)<<7|o>>>25)+Y|0)<<9|o>>>23)+R|0)<<13|o>>>19)+E|0)<<18|o>>>14,P^=(o=(L^=(o=(S^=(o=(x^=(o=P+L|0)<<7|o>>>25)+P|0)<<9|o>>>23)+x|0)<<13|o>>>19)+S|0)<<18|o>>>14,U^=(o=(x^=(o=(E^=(o=(d^=(o=U+x|0)<<7|o>>>25)+U|0)<<9|o>>>23)+d|0)<<13|o>>>19)+E|0)<<18|o>>>14,m^=(o=(M^=(o=(S^=(o=(B^=(o=m+M|0)<<7|o>>>25)+m|0)<<9|o>>>23)+B|0)<<13|o>>>19)+S|0)<<18|o>>>14,Y^=(o=(K^=(o=(k^=(o=(L^=(o=Y+K|0)<<7|o>>>25)+Y|0)<<9|o>>>23)+L|0)<<13|o>>>19)+k|0)<<18|o>>>14,P^=(o=(R^=(o=(z^=(o=(T^=(o=P+R|0)<<7|o>>>25)+P|0)<<9|o>>>23)+T|0)<<13|o>>>19)+z|0)<<18|o>>>14;U=U+i|0,d=d+h|0,E=E+a|0,x=x+f|0,M=M+s|0,m=m+u|0,B=B+c|0,S=S+y|0,k=k+l|0,K=K+w|0,Y=Y+v|0,L=L+p|0,T=T+b|0,z=z+g|0,R=R+A|0,P=P+_|0,r[0]=U>>>0&255,r[1]=U>>>8&255,r[2]=U>>>16&255,r[3]=U>>>24&255,r[4]=d>>>0&255,r[5]=d>>>8&255,r[6]=d>>>16&255,r[7]=d>>>24&255,r[8]=E>>>0&255,r[9]=E>>>8&255,r[10]=E>>>16&255,r[11]=E>>>24&255,r[12]=x>>>0&255,r[13]=x>>>8&255,r[14]=x>>>16&255,r[15]=x>>>24&255,r[16]=M>>>0&255,r[17]=M>>>8&255,r[18]=M>>>16&255,r[19]=M>>>24&255,r[20]=m>>>0&255,r[21]=m>>>8&255,r[22]=m>>>16&255,r[23]=m>>>24&255,r[24]=B>>>0&255,r[25]=B>>>8&255,r[26]=B>>>16&255,r[27]=B>>>24&255,r[28]=S>>>0&255,r[29]=S>>>8&255,r[30]=S>>>16&255,r[31]=S>>>24&255,r[32]=k>>>0&255,r[33]=k>>>8&255,r[34]=k>>>16&255,r[35]=k>>>24&255,r[36]=K>>>0&255,r[37]=K>>>8&255,r[38]=K>>>16&255,r[39]=K>>>24&255,r[40]=Y>>>0&255,r[41]=Y>>>8&255,r[42]=Y>>>16&255,r[43]=Y>>>24&255,r[44]=L>>>0&255,r[45]=L>>>8&255,r[46]=L>>>16&255,r[47]=L>>>24&255,r[48]=T>>>0&255,r[49]=T>>>8&255,r[50]=T>>>16&255,r[51]=T>>>24&255,r[52]=z>>>0&255,r[53]=z>>>8&255,r[54]=z>>>16&255,r[55]=z>>>24&255,r[56]=R>>>0&255,r[57]=R>>>8&255,r[58]=R>>>16&255,r[59]=R>>>24&255,r[60]=P>>>0&255,r[61]=P>>>8&255,r[62]=P>>>16&255,r[63]=P>>>24&255}(r,t,n,e)}function _(r,t,n,e){!function(r,t,n,e){for(var o,i=255&e[0]|(255&e[1])<<8|(255&e[2])<<16|(255&e[3])<<24,h=255&n[0]|(255&n[1])<<8|(255&n[2])<<16|(255&n[3])<<24,a=255&n[4]|(255&n[5])<<8|(255&n[6])<<16|(255&n[7])<<24,f=255&n[8]|(255&n[9])<<8|(255&n[10])<<16|(255&n[11])<<24,s=255&n[12]|(255&n[13])<<8|(255&n[14])<<16|(255&n[15])<<24,u=255&e[4]|(255&e[5])<<8|(255&e[6])<<16|(255&e[7])<<24,c=255&t[0]|(255&t[1])<<8|(255&t[2])<<16|(255&t[3])<<24,y=255&t[4]|(255&t[5])<<8|(255&t[6])<<16|(255&t[7])<<24,l=255&t[8]|(255&t[9])<<8|(255&t[10])<<16|(255&t[11])<<24,w=255&t[12]|(255&t[13])<<8|(255&t[14])<<16|(255&t[15])<<24,v=255&e[8]|(255&e[9])<<8|(255&e[10])<<16|(255&e[11])<<24,p=255&n[16]|(255&n[17])<<8|(255&n[18])<<16|(255&n[19])<<24,b=255&n[20]|(255&n[21])<<8|(255&n[22])<<16|(255&n[23])<<24,g=255&n[24]|(255&n[25])<<8|(255&n[26])<<16|(255&n[27])<<24,A=255&n[28]|(255&n[29])<<8|(255&n[30])<<16|(255&n[31])<<24,_=255&e[12]|(255&e[13])<<8|(255&e[14])<<16|(255&e[15])<<24,U=0;U<20;U+=2)i^=(o=(b^=(o=(l^=(o=(s^=(o=i+b|0)<<7|o>>>25)+i|0)<<9|o>>>23)+s|0)<<13|o>>>19)+l|0)<<18|o>>>14,u^=(o=(h^=(o=(g^=(o=(w^=(o=u+h|0)<<7|o>>>25)+u|0)<<9|o>>>23)+w|0)<<13|o>>>19)+g|0)<<18|o>>>14,v^=(o=(c^=(o=(a^=(o=(A^=(o=v+c|0)<<7|o>>>25)+v|0)<<9|o>>>23)+A|0)<<13|o>>>19)+a|0)<<18|o>>>14,_^=(o=(p^=(o=(y^=(o=(f^=(o=_+p|0)<<7|o>>>25)+_|0)<<9|o>>>23)+f|0)<<13|o>>>19)+y|0)<<18|o>>>14,i^=(o=(f^=(o=(a^=(o=(h^=(o=i+f|0)<<7|o>>>25)+i|0)<<9|o>>>23)+h|0)<<13|o>>>19)+a|0)<<18|o>>>14,u^=(o=(s^=(o=(y^=(o=(c^=(o=u+s|0)<<7|o>>>25)+u|0)<<9|o>>>23)+c|0)<<13|o>>>19)+y|0)<<18|o>>>14,v^=(o=(w^=(o=(l^=(o=(p^=(o=v+w|0)<<7|o>>>25)+v|0)<<9|o>>>23)+p|0)<<13|o>>>19)+l|0)<<18|o>>>14,_^=(o=(A^=(o=(g^=(o=(b^=(o=_+A|0)<<7|o>>>25)+_|0)<<9|o>>>23)+b|0)<<13|o>>>19)+g|0)<<18|o>>>14;r[0]=i>>>0&255,r[1]=i>>>8&255,r[2]=i>>>16&255,r[3]=i>>>24&255,r[4]=u>>>0&255,r[5]=u>>>8&255,r[6]=u>>>16&255,r[7]=u>>>24&255,r[8]=v>>>0&255,r[9]=v>>>8&255,r[10]=v>>>16&255,r[11]=v>>>24&255,r[12]=_>>>0&255,r[13]=_>>>8&255,r[14]=_>>>16&255,r[15]=_>>>24&255,r[16]=c>>>0&255,r[17]=c>>>8&255,r[18]=c>>>16&255,r[19]=c>>>24&255,r[20]=y>>>0&255,r[21]=y>>>8&255,r[22]=y>>>16&255,r[23]=y>>>24&255,r[24]=l>>>0&255,r[25]=l>>>8&255,r[26]=l>>>16&255,r[27]=l>>>24&255,r[28]=w>>>0&255,r[29]=w>>>8&255,r[30]=w>>>16&255,r[31]=w>>>24&255}(r,t,n,e)}var U=new Uint8Array([101,120,112,97,110,100,32,51,50,45,98,121,116,101,32,107]);function d(r,t,n,e,o,i,h){var a,f,s=new Uint8Array(16),u=new Uint8Array(64);for(f=0;f<16;f++)s[f]=0;for(f=0;f<8;f++)s[f]=i[f];for(;64<=o;){for(A(u,s,h,U),f=0;f<64;f++)r[t+f]=n[e+f]^u[f];for(a=1,f=8;f<16;f++)a=a+(255&s[f])|0,s[f]=255&a,a>>>=8;o-=64,t+=64,e+=64}if(0<o)for(A(u,s,h,U),f=0;f<o;f++)r[t+f]=n[e+f]^u[f];return 0}function E(r,t,n,e,o){var i,h,a=new Uint8Array(16),f=new Uint8Array(64);for(h=0;h<16;h++)a[h]=0;for(h=0;h<8;h++)a[h]=e[h];for(;64<=n;){for(A(f,a,o,U),h=0;h<64;h++)r[t+h]=f[h];for(i=1,h=8;h<16;h++)i=i+(255&a[h])|0,a[h]=255&i,i>>>=8;n-=64,t+=64}if(0<n)for(A(f,a,o,U),h=0;h<n;h++)r[t+h]=f[h];return 0}function x(r,t,n,e,o){var i=new Uint8Array(32);_(i,e,o,U);for(var h=new Uint8Array(8),a=0;a<8;a++)h[a]=e[a+16];return E(r,t,n,h,i)}function M(r,t,n,e,o,i,h){var a=new Uint8Array(32);_(a,i,h,U);for(var f=new Uint8Array(8),s=0;s<8;s++)f[s]=i[s+16];return d(r,t,n,e,o,f,a)}var m=function(r){var t,n,e,o,i,h,a,f;this.buffer=new Uint8Array(16),this.r=new Uint16Array(10),this.h=new Uint16Array(10),this.pad=new Uint16Array(8),this.leftover=0,t=255&r[this.fin=0]|(255&r[1])<<8,this.r[0]=8191&t,n=255&r[2]|(255&r[3])<<8,this.r[1]=8191&(t>>>13|n<<3),e=255&r[4]|(255&r[5])<<8,this.r[2]=7939&(n>>>10|e<<6),o=255&r[6]|(255&r[7])<<8,this.r[3]=8191&(e>>>7|o<<9),i=255&r[8]|(255&r[9])<<8,this.r[4]=255&(o>>>4|i<<12),this.r[5]=i>>>1&8190,h=255&r[10]|(255&r[11])<<8,this.r[6]=8191&(i>>>14|h<<2),a=255&r[12]|(255&r[13])<<8,this.r[7]=8065&(h>>>11|a<<5),f=255&r[14]|(255&r[15])<<8,this.r[8]=8191&(a>>>8|f<<8),this.r[9]=f>>>5&127,this.pad[0]=255&r[16]|(255&r[17])<<8,this.pad[1]=255&r[18]|(255&r[19])<<8,this.pad[2]=255&r[20]|(255&r[21])<<8,this.pad[3]=255&r[22]|(255&r[23])<<8,this.pad[4]=255&r[24]|(255&r[25])<<8,this.pad[5]=255&r[26]|(255&r[27])<<8,this.pad[6]=255&r[28]|(255&r[29])<<8,this.pad[7]=255&r[30]|(255&r[31])<<8};function B(r,t,n,e,o,i){var h=new m(i);return h.update(n,e,o),h.finish(r,t),0}function S(r,t,n,e,o,i){var h=new Uint8Array(16);return B(h,0,n,e,o,i),b(r,t,h,0)}function k(r,t,n,e,o){var i;if(n<32)return-1;for(M(r,0,t,0,n,e,o),B(r,16,r,32,n-32,r),i=0;i<16;i++)r[i]=0;return 0}function K(r,t,n,e,o){var i,h=new Uint8Array(32);if(n<32)return-1;if(x(h,0,32,e,o),0!==S(t,16,t,32,n-32,h))return-1;for(M(r,0,t,0,n,e,o),i=0;i<32;i++)r[i]=0;return 0}function Y(r,t){var n;for(n=0;n<16;n++)r[n]=0|t[n]}function L(r){var t,n,e=1;for(t=0;t<16;t++)n=r[t]+e+65535,e=Math.floor(n/65536),r[t]=n-65536*e;r[0]+=e-1+37*(e-1)}function T(r,t,n){for(var e,o=~(n-1),i=0;i<16;i++)e=o&(r[i]^t[i]),r[i]^=e,t[i]^=e}function z(r,t){var n,e,o,i=v(),h=v();for(n=0;n<16;n++)h[n]=t[n];for(L(h),L(h),L(h),e=0;e<2;e++){for(i[0]=h[0]-65517,n=1;n<15;n++)i[n]=h[n]-65535-(i[n-1]>>16&1),i[n-1]&=65535;i[15]=h[15]-32767-(i[14]>>16&1),o=i[15]>>16&1,i[14]&=65535,T(h,i,1-o)}for(n=0;n<16;n++)r[2*n]=255&h[n],r[2*n+1]=h[n]>>8}function R(r,t){var n=new Uint8Array(32),e=new Uint8Array(32);return z(n,r),z(e,t),g(n,0,e,0)}function P(r){var t=new Uint8Array(32);return z(t,r),1&t[0]}function N(r,t){var n;for(n=0;n<16;n++)r[n]=t[2*n]+(t[2*n+1]<<8);r[15]&=32767}function O(r,t,n){for(var e=0;e<16;e++)r[e]=t[e]+n[e]}function C(r,t,n){for(var e=0;e<16;e++)r[e]=t[e]-n[e]}function F(r,t,n){var e,o,i=0,h=0,a=0,f=0,s=0,u=0,c=0,y=0,l=0,w=0,v=0,p=0,b=0,g=0,A=0,_=0,U=0,d=0,E=0,x=0,M=0,m=0,B=0,S=0,k=0,K=0,Y=0,L=0,T=0,z=0,R=0,P=n[0],N=n[1],O=n[2],C=n[3],F=n[4],I=n[5],Z=n[6],G=n[7],q=n[8],D=n[9],V=n[10],X=n[11],j=n[12],H=n[13],J=n[14],Q=n[15];i+=(e=t[0])*P,h+=e*N,a+=e*O,f+=e*C,s+=e*F,u+=e*I,c+=e*Z,y+=e*G,l+=e*q,w+=e*D,v+=e*V,p+=e*X,b+=e*j,g+=e*H,A+=e*J,_+=e*Q,h+=(e=t[1])*P,a+=e*N,f+=e*O,s+=e*C,u+=e*F,c+=e*I,y+=e*Z,l+=e*G,w+=e*q,v+=e*D,p+=e*V,b+=e*X,g+=e*j,A+=e*H,_+=e*J,U+=e*Q,a+=(e=t[2])*P,f+=e*N,s+=e*O,u+=e*C,c+=e*F,y+=e*I,l+=e*Z,w+=e*G,v+=e*q,p+=e*D,b+=e*V,g+=e*X,A+=e*j,_+=e*H,U+=e*J,d+=e*Q,f+=(e=t[3])*P,s+=e*N,u+=e*O,c+=e*C,y+=e*F,l+=e*I,w+=e*Z,v+=e*G,p+=e*q,b+=e*D,g+=e*V,A+=e*X,_+=e*j,U+=e*H,d+=e*J,E+=e*Q,s+=(e=t[4])*P,u+=e*N,c+=e*O,y+=e*C,l+=e*F,w+=e*I,v+=e*Z,p+=e*G,b+=e*q,g+=e*D,A+=e*V,_+=e*X,U+=e*j,d+=e*H,E+=e*J,x+=e*Q,u+=(e=t[5])*P,c+=e*N,y+=e*O,l+=e*C,w+=e*F,v+=e*I,p+=e*Z,b+=e*G,g+=e*q,A+=e*D,_+=e*V,U+=e*X,d+=e*j,E+=e*H,x+=e*J,M+=e*Q,c+=(e=t[6])*P,y+=e*N,l+=e*O,w+=e*C,v+=e*F,p+=e*I,b+=e*Z,g+=e*G,A+=e*q,_+=e*D,U+=e*V,d+=e*X,E+=e*j,x+=e*H,M+=e*J,m+=e*Q,y+=(e=t[7])*P,l+=e*N,w+=e*O,v+=e*C,p+=e*F,b+=e*I,g+=e*Z,A+=e*G,_+=e*q,U+=e*D,d+=e*V,E+=e*X,x+=e*j,M+=e*H,m+=e*J,B+=e*Q,l+=(e=t[8])*P,w+=e*N,v+=e*O,p+=e*C,b+=e*F,g+=e*I,A+=e*Z,_+=e*G,U+=e*q,d+=e*D,E+=e*V,x+=e*X,M+=e*j,m+=e*H,B+=e*J,S+=e*Q,w+=(e=t[9])*P,v+=e*N,p+=e*O,b+=e*C,g+=e*F,A+=e*I,_+=e*Z,U+=e*G,d+=e*q,E+=e*D,x+=e*V,M+=e*X,m+=e*j,B+=e*H,S+=e*J,k+=e*Q,v+=(e=t[10])*P,p+=e*N,b+=e*O,g+=e*C,A+=e*F,_+=e*I,U+=e*Z,d+=e*G,E+=e*q,x+=e*D,M+=e*V,m+=e*X,B+=e*j,S+=e*H,k+=e*J,K+=e*Q,p+=(e=t[11])*P,b+=e*N,g+=e*O,A+=e*C,_+=e*F,U+=e*I,d+=e*Z,E+=e*G,x+=e*q,M+=e*D,m+=e*V,B+=e*X,S+=e*j,k+=e*H,K+=e*J,Y+=e*Q,b+=(e=t[12])*P,g+=e*N,A+=e*O,_+=e*C,U+=e*F,d+=e*I,E+=e*Z,x+=e*G,M+=e*q,m+=e*D,B+=e*V,S+=e*X,k+=e*j,K+=e*H,Y+=e*J,L+=e*Q,g+=(e=t[13])*P,A+=e*N,_+=e*O,U+=e*C,d+=e*F,E+=e*I,x+=e*Z,M+=e*G,m+=e*q,B+=e*D,S+=e*V,k+=e*X,K+=e*j,Y+=e*H,L+=e*J,T+=e*Q,A+=(e=t[14])*P,_+=e*N,U+=e*O,d+=e*C,E+=e*F,x+=e*I,M+=e*Z,m+=e*G,B+=e*q,S+=e*D,k+=e*V,K+=e*X,Y+=e*j,L+=e*H,T+=e*J,z+=e*Q,_+=(e=t[15])*P,h+=38*(d+=e*O),a+=38*(E+=e*C),f+=38*(x+=e*F),s+=38*(M+=e*I),u+=38*(m+=e*Z),c+=38*(B+=e*G),y+=38*(S+=e*q),l+=38*(k+=e*D),w+=38*(K+=e*V),v+=38*(Y+=e*X),p+=38*(L+=e*j),b+=38*(T+=e*H),g+=38*(z+=e*J),A+=38*(R+=e*Q),i=(e=(i+=38*(U+=e*N))+(o=1)+65535)-65536*(o=Math.floor(e/65536)),h=(e=h+o+65535)-65536*(o=Math.floor(e/65536)),a=(e=a+o+65535)-65536*(o=Math.floor(e/65536)),f=(e=f+o+65535)-65536*(o=Math.floor(e/65536)),s=(e=s+o+65535)-65536*(o=Math.floor(e/65536)),u=(e=u+o+65535)-65536*(o=Math.floor(e/65536)),c=(e=c+o+65535)-65536*(o=Math.floor(e/65536)),y=(e=y+o+65535)-65536*(o=Math.floor(e/65536)),l=(e=l+o+65535)-65536*(o=Math.floor(e/65536)),w=(e=w+o+65535)-65536*(o=Math.floor(e/65536)),v=(e=v+o+65535)-65536*(o=Math.floor(e/65536)),p=(e=p+o+65535)-65536*(o=Math.floor(e/65536)),b=(e=b+o+65535)-65536*(o=Math.floor(e/65536)),g=(e=g+o+65535)-65536*(o=Math.floor(e/65536)),A=(e=A+o+65535)-65536*(o=Math.floor(e/65536)),_=(e=_+o+65535)-65536*(o=Math.floor(e/65536)),i=(e=(i+=o-1+37*(o-1))+(o=1)+65535)-65536*(o=Math.floor(e/65536)),h=(e=h+o+65535)-65536*(o=Math.floor(e/65536)),a=(e=a+o+65535)-65536*(o=Math.floor(e/65536)),f=(e=f+o+65535)-65536*(o=Math.floor(e/65536)),s=(e=s+o+65535)-65536*(o=Math.floor(e/65536)),u=(e=u+o+65535)-65536*(o=Math.floor(e/65536)),c=(e=c+o+65535)-65536*(o=Math.floor(e/65536)),y=(e=y+o+65535)-65536*(o=Math.floor(e/65536)),l=(e=l+o+65535)-65536*(o=Math.floor(e/65536)),w=(e=w+o+65535)-65536*(o=Math.floor(e/65536)),v=(e=v+o+65535)-65536*(o=Math.floor(e/65536)),p=(e=p+o+65535)-65536*(o=Math.floor(e/65536)),b=(e=b+o+65535)-65536*(o=Math.floor(e/65536)),g=(e=g+o+65535)-65536*(o=Math.floor(e/65536)),A=(e=A+o+65535)-65536*(o=Math.floor(e/65536)),_=(e=_+o+65535)-65536*(o=Math.floor(e/65536)),i+=o-1+37*(o-1),r[0]=i,r[1]=h,r[2]=a,r[3]=f,r[4]=s,r[5]=u,r[6]=c,r[7]=y,r[8]=l,r[9]=w,r[10]=v,r[11]=p,r[12]=b,r[13]=g,r[14]=A,r[15]=_}function I(r,t){F(r,t,t)}function Z(r,t){var n,e=v();for(n=0;n<16;n++)e[n]=t[n];for(n=253;0<=n;n--)I(e,e),2!==n&&4!==n&&F(e,e,t);for(n=0;n<16;n++)r[n]=e[n]}function G(r,t){var n,e=v();for(n=0;n<16;n++)e[n]=t[n];for(n=250;0<=n;n--)I(e,e),1!==n&&F(e,e,t);for(n=0;n<16;n++)r[n]=e[n]}function q(r,t,n){var e,o,i=new Uint8Array(32),h=new Float64Array(80),a=v(),f=v(),s=v(),u=v(),c=v(),y=v();for(o=0;o<31;o++)i[o]=t[o];for(i[31]=127&t[31]|64,i[0]&=248,N(h,n),o=0;o<16;o++)f[o]=h[o],u[o]=a[o]=s[o]=0;for(a[0]=u[0]=1,o=254;0<=o;--o)T(a,f,e=i[o>>>3]>>>(7&o)&1),T(s,u,e),O(c,a,s),C(a,a,s),O(s,f,u),C(f,f,u),I(u,c),I(y,a),F(a,s,a),F(s,f,c),O(c,a,s),C(a,a,s),I(f,a),C(s,u,y),F(a,s,p),O(a,a,u),F(s,s,a),F(a,u,y),F(u,f,h),I(f,c),T(a,f,e),T(s,u,e);for(o=0;o<16;o++)h[o+16]=a[o],h[o+32]=s[o],h[o+48]=f[o],h[o+64]=u[o];var l=h.subarray(32),w=h.subarray(16);return Z(l,l),F(w,w,l),z(r,w),0}function D(r,t){return q(r,t,n)}function V(r,t){return h(t,32),D(r,t)}function X(r,t,n){var e=new Uint8Array(32);return q(e,n,t),_(r,o,e,U)}m.prototype.blocks=function(r,t,n){for(var e,o,i,h,a,f,s,u,c,y,l,w,v,p,b,g,A,_,U,d=this.fin?0:2048,E=this.h[0],x=this.h[1],M=this.h[2],m=this.h[3],B=this.h[4],S=this.h[5],k=this.h[6],K=this.h[7],Y=this.h[8],L=this.h[9],T=this.r[0],z=this.r[1],R=this.r[2],P=this.r[3],N=this.r[4],O=this.r[5],C=this.r[6],F=this.r[7],I=this.r[8],Z=this.r[9];16<=n;)y=c=0,y+=(E+=8191&(e=255&r[t+0]|(255&r[t+1])<<8))*T,y+=(x+=8191&(e>>>13|(o=255&r[t+2]|(255&r[t+3])<<8)<<3))*(5*Z),y+=(M+=8191&(o>>>10|(i=255&r[t+4]|(255&r[t+5])<<8)<<6))*(5*I),y+=(m+=8191&(i>>>7|(h=255&r[t+6]|(255&r[t+7])<<8)<<9))*(5*F),c=(y+=(B+=8191&(h>>>4|(a=255&r[t+8]|(255&r[t+9])<<8)<<12))*(5*C))>>>13,y&=8191,y+=(S+=a>>>1&8191)*(5*O),y+=(k+=8191&(a>>>14|(f=255&r[t+10]|(255&r[t+11])<<8)<<2))*(5*N),y+=(K+=8191&(f>>>11|(s=255&r[t+12]|(255&r[t+13])<<8)<<5))*(5*P),y+=(Y+=8191&(s>>>8|(u=255&r[t+14]|(255&r[t+15])<<8)<<8))*(5*R),l=c+=(y+=(L+=u>>>5|d)*(5*z))>>>13,l+=E*z,l+=x*T,l+=M*(5*Z),l+=m*(5*I),c=(l+=B*(5*F))>>>13,l&=8191,l+=S*(5*C),l+=k*(5*O),l+=K*(5*N),l+=Y*(5*P),c+=(l+=L*(5*R))>>>13,l&=8191,w=c,w+=E*R,w+=x*z,w+=M*T,w+=m*(5*Z),c=(w+=B*(5*I))>>>13,w&=8191,w+=S*(5*F),w+=k*(5*C),w+=K*(5*O),w+=Y*(5*N),v=c+=(w+=L*(5*P))>>>13,v+=E*P,v+=x*R,v+=M*z,v+=m*T,c=(v+=B*(5*Z))>>>13,v&=8191,v+=S*(5*I),v+=k*(5*F),v+=K*(5*C),v+=Y*(5*O),p=c+=(v+=L*(5*N))>>>13,p+=E*N,p+=x*P,p+=M*R,p+=m*z,c=(p+=B*T)>>>13,p&=8191,p+=S*(5*Z),p+=k*(5*I),p+=K*(5*F),p+=Y*(5*C),b=c+=(p+=L*(5*O))>>>13,b+=E*O,b+=x*N,b+=M*P,b+=m*R,c=(b+=B*z)>>>13,b&=8191,b+=S*T,b+=k*(5*Z),b+=K*(5*I),b+=Y*(5*F),g=c+=(b+=L*(5*C))>>>13,g+=E*C,g+=x*O,g+=M*N,g+=m*P,c=(g+=B*R)>>>13,g&=8191,g+=S*z,g+=k*T,g+=K*(5*Z),g+=Y*(5*I),A=c+=(g+=L*(5*F))>>>13,A+=E*F,A+=x*C,A+=M*O,A+=m*N,c=(A+=B*P)>>>13,A&=8191,A+=S*R,A+=k*z,A+=K*T,A+=Y*(5*Z),_=c+=(A+=L*(5*I))>>>13,_+=E*I,_+=x*F,_+=M*C,_+=m*O,c=(_+=B*N)>>>13,_&=8191,_+=S*P,_+=k*R,_+=K*z,_+=Y*T,U=c+=(_+=L*(5*Z))>>>13,U+=E*Z,U+=x*I,U+=M*F,U+=m*C,c=(U+=B*O)>>>13,U&=8191,U+=S*N,U+=k*P,U+=K*R,U+=Y*z,E=y=8191&(c=(c=((c+=(U+=L*T)>>>13)<<2)+c|0)+(y&=8191)|0),x=l+=c>>>=13,M=w&=8191,m=v&=8191,B=p&=8191,S=b&=8191,k=g&=8191,K=A&=8191,Y=_&=8191,L=U&=8191,t+=16,n-=16;this.h[0]=E,this.h[1]=x,this.h[2]=M,this.h[3]=m,this.h[4]=B,this.h[5]=S,this.h[6]=k,this.h[7]=K,this.h[8]=Y,this.h[9]=L},m.prototype.finish=function(r,t){var n,e,o,i,h=new Uint16Array(10);if(this.leftover){for(i=this.leftover,this.buffer[i++]=1;i<16;i++)this.buffer[i]=0;this.fin=1,this.blocks(this.buffer,0,16)}for(n=this.h[1]>>>13,this.h[1]&=8191,i=2;i<10;i++)this.h[i]+=n,n=this.h[i]>>>13,this.h[i]&=8191;for(this.h[0]+=5*n,n=this.h[0]>>>13,this.h[0]&=8191,this.h[1]+=n,n=this.h[1]>>>13,this.h[1]&=8191,this.h[2]+=n,h[0]=this.h[0]+5,n=h[0]>>>13,h[0]&=8191,i=1;i<10;i++)h[i]=this.h[i]+n,n=h[i]>>>13,h[i]&=8191;for(h[9]-=8192,e=(1^n)-1,i=0;i<10;i++)h[i]&=e;for(e=~e,i=0;i<10;i++)this.h[i]=this.h[i]&e|h[i];for(this.h[0]=65535&(this.h[0]|this.h[1]<<13),this.h[1]=65535&(this.h[1]>>>3|this.h[2]<<10),this.h[2]=65535&(this.h[2]>>>6|this.h[3]<<7),this.h[3]=65535&(this.h[3]>>>9|this.h[4]<<4),this.h[4]=65535&(this.h[4]>>>12|this.h[5]<<1|this.h[6]<<14),this.h[5]=65535&(this.h[6]>>>2|this.h[7]<<11),this.h[6]=65535&(this.h[7]>>>5|this.h[8]<<8),this.h[7]=65535&(this.h[8]>>>8|this.h[9]<<5),o=this.h[0]+this.pad[0],this.h[0]=65535&o,i=1;i<8;i++)o=(this.h[i]+this.pad[i]|0)+(o>>>16)|0,this.h[i]=65535&o;r[t+0]=this.h[0]>>>0&255,r[t+1]=this.h[0]>>>8&255,r[t+2]=this.h[1]>>>0&255,r[t+3]=this.h[1]>>>8&255,r[t+4]=this.h[2]>>>0&255,r[t+5]=this.h[2]>>>8&255,r[t+6]=this.h[3]>>>0&255,r[t+7]=this.h[3]>>>8&255,r[t+8]=this.h[4]>>>0&255,r[t+9]=this.h[4]>>>8&255,r[t+10]=this.h[5]>>>0&255,r[t+11]=this.h[5]>>>8&255,r[t+12]=this.h[6]>>>0&255,r[t+13]=this.h[6]>>>8&255,r[t+14]=this.h[7]>>>0&255,r[t+15]=this.h[7]>>>8&255},m.prototype.update=function(r,t,n){var e,o;if(this.leftover){for(n<(o=16-this.leftover)&&(o=n),e=0;e<o;e++)this.buffer[this.leftover+e]=r[t+e];if(n-=o,t+=o,this.leftover+=o,this.leftover<16)return;this.blocks(this.buffer,0,16),this.leftover=0}if(16<=n&&(o=n-n%16,this.blocks(r,t,o),t+=o,n-=o),n){for(e=0;e<n;e++)this.buffer[this.leftover+e]=r[t+e];this.leftover+=n}};var j=k,H=K;var J=[1116352408,3609767458,1899447441,602891725,3049323471,3964484399,3921009573,2173295548,961987163,4081628472,1508970993,3053834265,2453635748,2937671579,2870763221,3664609560,3624381080,2734883394,310598401,1164996542,607225278,1323610764,1426881987,3590304994,1925078388,4068182383,2162078206,991336113,2614888103,633803317,3248222580,3479774868,3835390401,2666613458,4022224774,944711139,264347078,2341262773,604807628,2007800933,770255983,1495990901,1249150122,1856431235,1555081692,3175218132,1996064986,2198950837,2554220882,3999719339,2821834349,766784016,2952996808,2566594879,3210313671,3203337956,3336571891,1034457026,3584528711,2466948901,113926993,3758326383,338241895,168717936,666307205,1188179964,773529912,1546045734,1294757372,1522805485,1396182291,2643833823,1695183700,2343527390,1986661051,1014477480,2177026350,1206759142,2456956037,344077627,2730485921,1290863460,2820302411,3158454273,3259730800,3505952657,3345764771,106217008,3516065817,3606008344,3600352804,1432725776,4094571909,1467031594,275423344,851169720,430227734,3100823752,506948616,1363258195,659060556,3750685593,883997877,3785050280,958139571,3318307427,1322822218,3812723403,1537002063,2003034995,1747873779,3602036899,1955562222,1575990012,2024104815,1125592928,2227730452,2716904306,2361852424,442776044,2428436474,593698344,2756734187,3733110249,3204031479,2999351573,3329325298,3815920427,3391569614,3928383900,3515267271,566280711,3940187606,3454069534,4118630271,4000239992,116418474,1914138554,174292421,2731055270,289380356,3203993006,460393269,320620315,685471733,587496836,852142971,1086792851,1017036298,365543100,1126000580,2618297676,1288033470,3409855158,1501505948,4234509866,1607167915,987167468,1816402316,1246189591];function Q(r,t,n,e){for(var o,i,h,a,f,s,u,c,y,l,w,v,p,b,g,A,_,U,d,E,x,M,m,B,S=new Int32Array(16),k=new Int32Array(16),K=r[0],Y=r[1],L=r[2],T=r[3],z=r[4],R=r[5],P=r[6],N=r[7],O=t[0],C=t[1],F=t[2],I=t[3],Z=t[4],G=t[5],q=t[6],D=t[7],V=0;128<=e;){for(_=0;_<16;_++)U=8*_+V,S[_]=n[U+0]<<24|n[U+1]<<16|n[U+2]<<8|n[U+3],k[_]=n[U+4]<<24|n[U+5]<<16|n[U+6]<<8|n[U+7];for(_=0;_<80;_++)if(o=Y,i=L,h=T,c=C,y=F,l=I,x=65535&(E=D),M=E>>>16,m=65535&(d=N),B=d>>>16,x+=65535&(E=((w=Z)>>>14|(a=z)<<18)^(Z>>>18|z<<14)^(z>>>9|Z<<23)),M+=E>>>16,m+=65535&(d=(z>>>14|Z<<18)^(z>>>18|Z<<14)^(Z>>>9|z<<23)),B+=d>>>16,x+=65535&(E=Z&(v=G)^~Z&(p=q)),M+=E>>>16,m+=65535&(d=z&(f=R)^~z&(s=P)),B+=d>>>16,d=J[2*_],x+=65535&(E=J[2*_+1]),M+=E>>>16,m+=65535&d,B+=d>>>16,d=S[_%16],M+=(E=k[_%16])>>>16,m+=65535&d,B+=d>>>16,m+=(M+=(x+=65535&E)>>>16)>>>16,x=65535&(E=A=65535&x|M<<16),M=E>>>16,m=65535&(d=g=65535&m|(B+=m>>>16)<<16),B=d>>>16,x+=65535&(E=(O>>>28|K<<4)^(K>>>2|O<<30)^(K>>>7|O<<25)),M+=E>>>16,m+=65535&(d=(K>>>28|O<<4)^(O>>>2|K<<30)^(O>>>7|K<<25)),B+=d>>>16,M+=(E=O&C^O&F^C&F)>>>16,m+=65535&(d=K&Y^K&L^Y&L),B+=d>>>16,u=65535&(m+=(M+=(x+=65535&E)>>>16)>>>16)|(B+=m>>>16)<<16,b=65535&x|M<<16,x=65535&(E=l),M=E>>>16,m=65535&(d=h),B=d>>>16,M+=(E=A)>>>16,m+=65535&(d=g),B+=d>>>16,Y=K,L=o,T=i,z=h=65535&(m+=(M+=(x+=65535&E)>>>16)>>>16)|(B+=m>>>16)<<16,R=a,P=f,N=s,K=u,C=O,F=c,I=y,Z=l=65535&x|M<<16,G=w,q=v,D=p,O=b,_%16==15)for(U=0;U<16;U++)d=S[U],x=65535&(E=k[U]),M=E>>>16,m=65535&d,B=d>>>16,d=S[(U+9)%16],x+=65535&(E=k[(U+9)%16]),M+=E>>>16,m+=65535&d,B+=d>>>16,g=S[(U+1)%16],x+=65535&(E=((A=k[(U+1)%16])>>>1|g<<31)^(A>>>8|g<<24)^(A>>>7|g<<25)),M+=E>>>16,m+=65535&(d=(g>>>1|A<<31)^(g>>>8|A<<24)^g>>>7),B+=d>>>16,g=S[(U+14)%16],M+=(E=((A=k[(U+14)%16])>>>19|g<<13)^(g>>>29|A<<3)^(A>>>6|g<<26))>>>16,m+=65535&(d=(g>>>19|A<<13)^(A>>>29|g<<3)^g>>>6),B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,S[U]=65535&m|B<<16,k[U]=65535&x|M<<16;x=65535&(E=O),M=E>>>16,m=65535&(d=K),B=d>>>16,d=r[0],M+=(E=t[0])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[0]=K=65535&m|B<<16,t[0]=O=65535&x|M<<16,x=65535&(E=C),M=E>>>16,m=65535&(d=Y),B=d>>>16,d=r[1],M+=(E=t[1])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[1]=Y=65535&m|B<<16,t[1]=C=65535&x|M<<16,x=65535&(E=F),M=E>>>16,m=65535&(d=L),B=d>>>16,d=r[2],M+=(E=t[2])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[2]=L=65535&m|B<<16,t[2]=F=65535&x|M<<16,x=65535&(E=I),M=E>>>16,m=65535&(d=T),B=d>>>16,d=r[3],M+=(E=t[3])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[3]=T=65535&m|B<<16,t[3]=I=65535&x|M<<16,x=65535&(E=Z),M=E>>>16,m=65535&(d=z),B=d>>>16,d=r[4],M+=(E=t[4])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[4]=z=65535&m|B<<16,t[4]=Z=65535&x|M<<16,x=65535&(E=G),M=E>>>16,m=65535&(d=R),B=d>>>16,d=r[5],M+=(E=t[5])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[5]=R=65535&m|B<<16,t[5]=G=65535&x|M<<16,x=65535&(E=q),M=E>>>16,m=65535&(d=P),B=d>>>16,d=r[6],M+=(E=t[6])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[6]=P=65535&m|B<<16,t[6]=q=65535&x|M<<16,x=65535&(E=D),M=E>>>16,m=65535&(d=N),B=d>>>16,d=r[7],M+=(E=t[7])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[7]=N=65535&m|B<<16,t[7]=D=65535&x|M<<16,V+=128,e-=128}return e}function W(r,t,n){var e,o=new Int32Array(8),i=new Int32Array(8),h=new Uint8Array(256),a=n;for(o[0]=1779033703,o[1]=3144134277,o[2]=1013904242,o[3]=2773480762,o[4]=1359893119,o[5]=2600822924,o[6]=528734635,o[7]=1541459225,i[0]=4089235720,i[1]=2227873595,i[2]=4271175723,i[3]=1595750129,i[4]=2917565137,i[5]=725511199,i[6]=4215389547,i[7]=327033209,Q(o,i,t,n),n%=128,e=0;e<n;e++)h[e]=t[a-n+e];for(h[n]=128,h[(n=256-128*(n<112?1:0))-9]=0,f(h,n-8,a/536870912|0,a<<3),Q(o,i,h,n),e=0;e<8;e++)f(r,8*e,o[e],i[e]);return 0}function $(r,t){var n=v(),e=v(),o=v(),i=v(),h=v(),a=v(),f=v(),s=v(),u=v();C(n,r[1],r[0]),C(u,t[1],t[0]),F(n,n,u),O(e,r[0],r[1]),O(u,t[0],t[1]),F(e,e,u),F(o,r[3],t[3]),F(o,o,y),F(i,r[2],t[2]),O(i,i,i),C(h,e,n),C(a,i,o),O(f,i,o),O(s,e,n),F(r[0],h,a),F(r[1],s,f),F(r[2],f,a),F(r[3],h,s)}function rr(r,t,n){var e;for(e=0;e<4;e++)T(r[e],t[e],n)}function tr(r,t){var n=v(),e=v(),o=v();Z(o,t[2]),F(n,t[0],o),F(e,t[1],o),z(r,e),r[31]^=P(n)<<7}function nr(r,t,n){var e,o;for(Y(r[0],s),Y(r[1],u),Y(r[2],u),Y(r[3],s),o=255;0<=o;--o)rr(r,t,e=n[o/8|0]>>(7&o)&1),$(t,r),$(r,r),rr(r,t,e)}function er(r,t){var n=[v(),v(),v(),v()];Y(n[0],e),Y(n[1],a),Y(n[2],u),F(n[3],e,a),nr(r,n,t)}function or(r,t,n){var e,o=new Uint8Array(64),i=[v(),v(),v(),v()];for(n||h(t,32),W(o,t,32),o[0]&=248,o[31]&=127,o[31]|=64,er(i,o),tr(r,i),e=0;e<32;e++)t[e+32]=r[e];return 0}var ir=new Float64Array([237,211,245,92,26,99,18,88,214,156,247,162,222,249,222,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16]);function hr(r,t){var n,e,o,i;for(e=63;32<=e;--e){for(n=0,o=e-32,i=e-12;o<i;++o)t[o]+=n-16*t[e]*ir[o-(e-32)],n=Math.floor((t[o]+128)/256),t[o]-=256*n;t[o]+=n,t[e]=0}for(o=n=0;o<32;o++)t[o]+=n-(t[31]>>4)*ir[o],n=t[o]>>8,t[o]&=255;for(o=0;o<32;o++)t[o]-=n*ir[o];for(e=0;e<32;e++)t[e+1]+=t[e]>>8,r[e]=255&t[e]}function ar(r){var t,n=new Float64Array(64);for(t=0;t<64;t++)n[t]=r[t];for(t=0;t<64;t++)r[t]=0;hr(r,n)}function fr(r,t,n,e){var o,i,h=new Uint8Array(64),a=new Uint8Array(64),f=new Uint8Array(64),s=new Float64Array(64),u=[v(),v(),v(),v()];W(h,e,32),h[0]&=248,h[31]&=127,h[31]|=64;var c=n+64;for(o=0;o<n;o++)r[64+o]=t[o];for(o=0;o<32;o++)r[32+o]=h[32+o];for(W(f,r.subarray(32),n+32),ar(f),er(u,f),tr(r,u),o=32;o<64;o++)r[o]=e[o];for(W(a,r,n+64),ar(a),o=0;o<64;o++)s[o]=0;for(o=0;o<32;o++)s[o]=f[o];for(o=0;o<32;o++)for(i=0;i<32;i++)s[o+i]+=a[o]*h[i];return hr(r.subarray(32),s),c}function sr(r,t,n,e){var o,i=new Uint8Array(32),h=new Uint8Array(64),a=[v(),v(),v(),v()],f=[v(),v(),v(),v()];if(n<64)return-1;if(function(r,t){var n=v(),e=v(),o=v(),i=v(),h=v(),a=v(),f=v();if(Y(r[2],u),N(r[1],t),I(o,r[1]),F(i,o,c),C(o,o,r[2]),O(i,r[2],i),I(h,i),I(a,h),F(f,a,h),F(n,f,o),F(n,n,i),G(n,n),F(n,n,o),F(n,n,i),F(n,n,i),F(r[0],n,i),I(e,r[0]),F(e,e,i),R(e,o)&&F(r[0],r[0],l),I(e,r[0]),F(e,e,i),R(e,o))return 1;P(r[0])===t[31]>>7&&C(r[0],s,r[0]),F(r[3],r[0],r[1])}(f,e))return-1;for(o=0;o<n;o++)r[o]=t[o];for(o=0;o<32;o++)r[o+32]=e[o];if(W(h,r,n),ar(h),nr(a,f,h),er(f,t.subarray(32)),$(a,f),tr(i,a),n-=64,g(t,0,i,0)){for(o=0;o<n;o++)r[o]=0;return-1}for(o=0;o<n;o++)r[o]=t[o+64];return n}function ur(r,t){if(32!==r.length)throw new Error("bad key size");if(24!==t.length)throw new Error("bad nonce size")}function cr(){for(var r=0;r<arguments.length;r++)if(!(arguments[r]instanceof Uint8Array))throw new TypeError("unexpected type, use Uint8Array")}function yr(r){for(var t=0;t<r.length;t++)r[t]=0}i.lowlevel={crypto_core_hsalsa20:_,crypto_stream_xor:M,crypto_stream:x,crypto_stream_salsa20_xor:d,crypto_stream_salsa20:E,crypto_onetimeauth:B,crypto_onetimeauth_verify:S,crypto_verify_16:b,crypto_verify_32:g,crypto_secretbox:k,crypto_secretbox_open:K,crypto_scalarmult:q,crypto_scalarmult_base:D,crypto_box_beforenm:X,crypto_box_afternm:j,crypto_box:function(r,t,n,e,o,i){var h=new Uint8Array(32);return X(h,o,i),j(r,t,n,e,h)},crypto_box_open:function(r,t,n,e,o,i){var h=new Uint8Array(32);return X(h,o,i),H(r,t,n,e,h)},crypto_box_keypair:V,crypto_hash:W,crypto_sign:fr,crypto_sign_keypair:or,crypto_sign_open:sr,crypto_secretbox_KEYBYTES:32,crypto_secretbox_NONCEBYTES:24,crypto_secretbox_ZEROBYTES:32,crypto_secretbox_BOXZEROBYTES:16,crypto_scalarmult_BYTES:32,crypto_scalarmult_SCALARBYTES:32,crypto_box_PUBLICKEYBYTES:32,crypto_box_SECRETKEYBYTES:32,crypto_box_BEFORENMBYTES:32,crypto_box_NONCEBYTES:24,crypto_box_ZEROBYTES:32,crypto_box_BOXZEROBYTES:16,crypto_sign_BYTES:64,crypto_sign_PUBLICKEYBYTES:32,crypto_sign_SECRETKEYBYTES:64,crypto_sign_SEEDBYTES:32,crypto_hash_BYTES:64,gf:v,D:c,L:ir,pack25519:z,unpack25519:N,M:F,A:O,S:I,Z:C,pow2523:G,add:$,set25519:Y,modL:hr,scalarmult:nr,scalarbase:er},i.randomBytes=function(r){var t=new Uint8Array(r);return h(t,r),t},i.secretbox=function(r,t,n){cr(r,t,n),ur(n,t);for(var e=new Uint8Array(32+r.length),o=new Uint8Array(e.length),i=0;i<r.length;i++)e[i+32]=r[i];return k(o,e,e.length,t,n),o.subarray(16)},i.secretbox.open=function(r,t,n){cr(r,t,n),ur(n,t);for(var e=new Uint8Array(16+r.length),o=new Uint8Array(e.length),i=0;i<r.length;i++)e[i+16]=r[i];return e.length<32||0!==K(o,e,e.length,t,n)?null:o.subarray(32)},i.secretbox.keyLength=32,i.secretbox.nonceLength=24,i.secretbox.overheadLength=16,i.scalarMult=function(r,t){if(cr(r,t),32!==r.length)throw new Error("bad n size");if(32!==t.length)throw new Error("bad p size");var n=new Uint8Array(32);return q(n,r,t),n},i.scalarMult.base=function(r){if(cr(r),32!==r.length)throw new Error("bad n size");var t=new Uint8Array(32);return D(t,r),t},i.scalarMult.scalarLength=32,i.scalarMult.groupElementLength=32,i.box=function(r,t,n,e){var o=i.box.before(n,e);return i.secretbox(r,t,o)},i.box.before=function(r,t){cr(r,t),function(r,t){if(32!==r.length)throw new Error("bad public key size");if(32!==t.length)throw new Error("bad secret key size")}(r,t);var n=new Uint8Array(32);return X(n,r,t),n},i.box.after=i.secretbox,i.box.open=function(r,t,n,e){var o=i.box.before(n,e);return i.secretbox.open(r,t,o)},i.box.open.after=i.secretbox.open,i.box.keyPair=function(){var r=new Uint8Array(32),t=new Uint8Array(32);return V(r,t),{publicKey:r,secretKey:t}},i.box.keyPair.fromSecretKey=function(r){if(cr(r),32!==r.length)throw new Error("bad secret key size");var t=new Uint8Array(32);return D(t,r),{publicKey:t,secretKey:new Uint8Array(r)}},i.box.publicKeyLength=32,i.box.secretKeyLength=32,i.box.sharedKeyLength=32,i.box.nonceLength=24,i.box.overheadLength=i.secretbox.overheadLength,i.sign=function(r,t){if(cr(r,t),64!==t.length)throw new Error("bad secret key size");var n=new Uint8Array(64+r.length);return fr(n,r,r.length,t),n},i.sign.open=function(r,t){if(cr(r,t),32!==t.length)throw new Error("bad public key size");var n=new Uint8Array(r.length),e=sr(n,r,r.length,t);if(e<0)return null;for(var o=new Uint8Array(e),i=0;i<o.length;i++)o[i]=n[i];return o},i.sign.detached=function(r,t){for(var n=i.sign(r,t),e=new Uint8Array(64),o=0;o<e.length;o++)e[o]=n[o];return e},i.sign.detached.verify=function(r,t,n){if(cr(r,t,n),64!==t.length)throw new Error("bad signature size");if(32!==n.length)throw new Error("bad public key size");var e,o=new Uint8Array(64+r.length),i=new Uint8Array(64+r.length);for(e=0;e<64;e++)o[e]=t[e];for(e=0;e<r.length;e++)o[e+64]=r[e];return 0<=sr(i,o,o.length,n)},i.sign.keyPair=function(){var r=new Uint8Array(32),t=new Uint8Array(64);return or(r,t),{publicKey:r,secretKey:t}},i.sign.keyPair.fromSecretKey=function(r){if(cr(r),64!==r.length)throw new Error("bad secret key size");for(var t=new Uint8Array(32),n=0;n<t.length;n++)t[n]=r[32+n];return{publicKey:t,secretKey:new Uint8Array(r)}},i.sign.keyPair.fromSeed=function(r){if(cr(r),32!==r.length)throw new Error("bad seed size");for(var t=new Uint8Array(32),n=new Uint8Array(64),e=0;e<32;e++)n[e]=r[e];return or(t,n,!0),{publicKey:t,secretKey:n}},i.sign.publicKeyLength=32,i.sign.secretKeyLength=64,i.sign.seedLength=32,i.sign.signatureLength=64,i.hash=function(r){cr(r);var t=new Uint8Array(64);return W(t,r,r.length),t},i.hash.hashLength=64,i.verify=function(r,t){return cr(r,t),0!==r.length&&0!==t.length&&(r.length===t.length&&0===w(r,0,t,0,r.length))},i.setPRNG=function(r){h=r},function(){var o="undefined"!=typeof self?self.crypto||self.msCrypto:null;if(o&&o.getRandomValues){i.setPRNG(function(r,t){var n,e=new Uint8Array(t);for(n=0;n<t;n+=65536)o.getRandomValues(e.subarray(n,n+Math.min(t-n,65536)));for(n=0;n<t;n++)r[n]=e[n];yr(e)})}else"undefined"!=typeof require&&(o=require("crypto"))&&o.randomBytes&&i.setPRNG(function(r,t){var n,e=o.randomBytes(t);for(n=0;n<t;n++)r[n]=e[n];yr(e)})}()}("undefined"!=typeof module&&module.exports?module.exports:self.nacl=self.nacl||{});</script>
+<script type="application/json" id="vault">{"salt": "q3MPuoFl-9HiboIaWP9oVg", "n": 1200000, "size": 9436140, "gen": "-HHaoXAsyTeskCjeR9GTtMGO_vPS-AkYc29cBnJszQfJrwmhagCzvP8QgZq-BpgGfjKavN9KVKbhVpCcRsuV5DuqT-AYhKRq22S-M3BFshVIwro1RS9kHM4ZUw", "admin": "EOK5CuhyT_cy-OPrzz6bfVpP69zK6xI61lANv81j8EJUxm3WF7qMpF3Df91MXnmaoGF_N27Lm2jPO-7-HGGXdEtO_9h8Ytm2971phiwzjhes1p3XlP3qsGlrU-TT81gY-eYAhFXSMyo5j_loY-QP_4AX-2BsUipw2IncFJR-i2suwzYbM8HvQT-x0emDUXquxFwnB18N9kuAnJLfve56BJanozcyWacBI5dA5LKBeGhs7m6v9oSiqeVq1SzUTMzDAA", "cast": "tuHNlrIb2joTmlTAGtO5pC1mTMzSpSw2TVILLmIqxz2_iFrs7kPzOf7YFeN8tUCpQpi4CroD-3mqQbNcKjUKiazDBEzTL6VVDR0UPlvYjmVwDwhH1ESzOo-7oefpR69zM4PidKkdj1lkcok5cukC3E3ikgvu9cb8TNmIuBL_4nHhHFMP4pvR4QM8RVzRLmJCLf-jl5UnEdAdquwA27bIPSlpZ4UEmPoGSaYaARk-lxrY4lO9MHylBQukQR9CRdoiCcicf-kzlCguFh8OdQ4W23LYJXArKaVIyRN8DJvi-5IVQRqBIqEM3XNWPBuSg6Ul6ivGSjmGW8tnCTAFZ3RdLEMWdfTEJgGUtMp0ytyByUduKuv2U9VtNeefodfsvHvmXgfWsPIov8FcqgmUgDEBukvqNLgV6AHL2fgt3d2x7muI2az4-s0JjJ-E5i8bNT9q1CAUCgo-dH2EURb9gKlLEPmst3B45yehA4nlM5d6s6HvFk5tBUwLARuAYO6TXbh7s7KQiJv1KfuPJ-zh2R_LK0T6cI31EMR9UOhhG_u1UnC1I7aUV6GJE2MahLGc_sfIYUmpYiBJbNYYxPWCoV8pY9qigTOWlQUpjaqsfIISThOdnyfM4ChJmyOk3wWBLu4kWfN_Tq9WxoJyy7ijq6OmhJ55mJUaVT9OS9Efk-mp3j0VerVSEhSj1JFTfiL4VgSREe1_SOSESLDa-3jpxREeSkI_6-lsVqxAJ8FEj-Lg1s9ri3ncIbdNs18irsYxbgec6r8JLwe6qHCGZX-JhMkK0DLxjjz2uugiNSPfRUhWUJai4oS4RDVIWvRiKWzFL3EaVf0JFQ9P3W60DaC4qbzEO5rp95XCuK4JPWG8nwD8aZBI6j-fRgdYJi5j5qXzejwpzhZOFa8rUwYJWPMh5kzWCx2OU0baqXAxcRx8fZSkUyga9B0p5xm-gbmQlO8KCmjpBVZtfiecDFd-WgD79mzG8ZH8MAVvAFYEq0cqbsuEO0UyD8f0fHiP9EsOYx_b4t1fW1o6rEYkN_mPJfeedzTOpP4C4BR-82rf1iawc1g0DlIw-kVAek5CL8lomg2izXaeJjBgHALE6MKKTguQPh_8HWRF0BieW17sCBbKZLGW3HJ760XN9NTiCVHZFNXwWEmEZhU_4SlVgzQ6v7tF6w6oGHy-dgwkG5wrcY8J1UYyjjUzbhdRc3SH8Da9ZwF1rbB7FEt1h1RWAsjIoRqmWn60Gga86YJ2W0RFgZQFPwhmaGfgl7p_T3OGFrVikUhU67Ozys038AjY8oBP-4c33OMQungSurQOatqL2fayVLYutgsrIa7R0YSkf9S98x6UJL2swaJLxqV18Upqry9eHZ3pYNLAScwSWStx3NdPWWYNEeIVqWA5GyuBlHgQ-42RvRBgpAn27teF2hmnAod5VWb-RsYg9osnqA5d2gUKXG2r1_-1ZGR1DuV7h5-A7vakNDMdvj0QqytwJAS2LIeOXBgIxOGXsCq--ca3pcGoLxg9HGo3ASg58BAFgPPxLT6wJV_yD89O83NIv6LQHLZ7fL0DIHh7nPhFAx_9d_Sou1_PzFKeziWf2pkho2OMaOxtVV2dGXOtzAHfVzG-ZK6YoBNgeZZq1cEInGFv0tJDHQdkDX6YOFl4Pxh1MEZF2QlHO_fGiNJkEtOwatnpIq4ROe0vEB3QOLK7lAggk05LQZI6Jj7vRIcwoq-0UxPmoByvrMdnXpSrcA7PsNSoiYylBuu5DjwuYT7dIuvQjtIjKsRDIbyMxQ9FKAIctr6IRLkXbHzTEP3IWE2O2d5s5TJAF0lX2Pdg6L20gKAP5PdzlmpR1eg71iFRKQ8QmxEVLcGYOIAH0Kzq-p_JRkGSGT1Ojl1vLE0UK_Ug8Hnn7G6aVMqiWAzw7CbCezx_mVs7rElyTOBNpDmAJDNBF96oivOOiWWhc2kWyWu6sPvWA71QyESsZ73woHwzdasJ_63HaBiT5uvmAvVHl8ov3V6zeMw61tf722DhzGhnnk91Z32C-HJ2WBGrh-y4l56Ot6o6sXJaeurb5ZPGTpSEYg6PYUxqivxcWj2TrBIROwqpYeJ9vKx2UihMLPk4ZxrGipzEvywX9gayJy4bYmAhH1H2nOvZVb_j99WKimYSb7jYzXdRxn7skunV0hdcLyfIiqPotIxHCZd3PeWyn-9HRSRwd-HlpTW1Aez-zad2pvq7mOtceiHwQImXOqa6AkSX5uFsmZSE5APzwz17U9dX-IH5Gi9KFtRfwRpdfmW9YuHxS9mlEVmpQ6bsvqxmr4AWNxn7YhGXacr2fr3RS0_-bZVywVpqD1cp0SZKaZeSgKbwobj-Lsms8Z_NFjF5arfrC0serjhJKZBgoO9qlDnps6kni_Bxb7lD6L9ylWtPgYtwCCyHtr7QXn8AIrJJa67qZt-Yz7KI_nKhqTTYdqqc591E2AZgwi23NTAl4ljJ0iB_75RYCjkLmmzWsKEgJqkZthX3dsh9omSh95rskG8IgM5HVmAEHX7Wae5YdhdueFoqVUUhQXEf1EOpdYemsbWEXqd8sGJm6WPciH3I4ak5nz60x4eHPT2Ip_iLlr3deF-pilsnpjtBva3hb4OU0tY3qKjEdZS0LgiYHQVG_One5JFkvpiFzTAHd2N5hlK6kEaNhkrBvJZ0Z12rE0QZcp7Xxa0FXPA9PaFuD3wGdrN4U3xOvJHa7_y1ngAjaW-1wjBBw0dhklzqXgtMnTwEpUHLOKZgLyRAwWSiq1yzZ-r1KqKVgVYkfHFQ9xRLf54MArkQGry0nNNZcP8zpzOE0gsPJzRS71Bkbem7PD4OnO32aUo-8eNNjwtnpJ1QrDvqMfB8TFaV9mtKaF_aFLPKFsbAGI0Aer5rlCupM0jj-XORvDq9wt7XrLSvOOAsWCKQ0mKKldj8_BTnjcoRnaLVzkC6Ld42GKobRo2WJEbl3UXCwLbCHlou9kA1jSCq5Tu91_pNjjJOB2AaMpOFXcn9Zfrb0-K68zYK-IDcA9mOHQP-LBzMXvkH6zAcMre6_H-fRjzF2lr0YQOLHoYbqWWLrqIvMrJf4QQtik-3tTrfSrjiFv1SQYq2UCeJbgZ9tqIQJxkjlGrf3dA_70vSJR2frplYOPr6rIvhLRQzMaUueQoXsFh0gmq2-LxBMadENG8Pbh7yvkDh44mx59MroE8O2-5ezLmyfFY9Z4dheCTzHtqF8_YWEJqVFSfAWWqVheuO2Kmiri2nZvYte7xJrMsL3c9u74E6VjzeatqMqB9UF0-GzEiAByTFw4sTP2OTWDHI1q8Kb2DgpD9wsyNeBJEI6kZ4tnU3oG95foTtotq0xb3-TPBkV6VmBqiKMDiV0VoCaRp9HYHbA6LgJolZr1YZPGtcd7y08LgjBXj3tPq_O45vWHHDH1-f8g5UvJz62oWSerB8ce2ao0c4awNEJAU-imxJIFUpriLMo9BfUx_o1uMxKHmQgreGHsaLOS6CyMDeFNc1D0s8QR4PNT14pmGcrHjDmKQEyA809Bt2Lsw5OBGhX6IZXj1eaLYbWWmfP4-4IYjTYiFvaTLp9xzNpR9OntWklwXJRvcuhRinUBK2VVRIdX8Zk_ImNrK0imfxv_2aEDqYbL_ZLSKKAI5eU4nZU5WtDio33A0mmFN1re1wT7NcsvkqnMSv1hkD0g_0rqgUFBwBWJ6YgIg41rMZ6IH28hAcZPo_jiB5jTuKmhJm9XHIHkRhAZ6jGhsOqLKkAYbrvEFEXRI1nGrenJzMB0ad6-fdLe336U_BpYLM-p0CfMLjHa5ippQkP3xULznHzVzxcrlWh44IxqDzYzY8AyZhUHyxSjYo0YEP4RhaK1XVafd4AAEt9dBkaz9g_pCNCzW52zu2Z0bo7cRZdPaiS2siZ4exjxib3PoXio4yyBGnIDTazVv-e9GVBbKL4JimhehzSou04qqoMrUubDrIUrsEN_eALJtumY0blKllK0X8anKoXcXY4PND3BRJTyr6iUrkuXP-hdOsCJd4o8vFw2BLb1pUZP5TVFwVNc35GBhb2dMasnJ9E2GqDOxh9BCyZ3wrgZ0yaADIcrbDmGVvLaRdaLlrz4Yc30v3gCBlAPd7OFrrlwnXjJSBSRV2-wNyWRL59Jb-Ha0mJ3gz5a-42TVBvc02YWLYCXYHwqiac0VQbTkWfRQZjhOs13wYZ4XqKdSrerAwuBtNydzBuLF12SmXjD8B7yTw_6WQD-RLhKZcrwMMo1u5wZ-cePZOErPH4hNXdGaHXi3I05o8sROnGHv8IHbg830_J-L9AWbaT0fS7Q4FSu-_qyIaELKn6SEAJV7wpQAbrhgUMxCL2RkTdA8Iq_7PefB0F6w_X2p1qbBfK-TplWr13aFSwOQBKckbMoXPMKpoPr4sboXQnZK53cay-X4kZYWtVjrns9b5NsZmtZmadArY5CrHlz0ZU5BXZjimpUkWF2ZJGEueKrdFHkYptxOZCMh47laD2uUCjXmZv_gMtcKhjiKI_9KlnuBZo4zsd6h7GLhuC4ekaHxGl3dEMyqsRNqFa2M32NUoKGeWxvKACSeuO-XEK_5MfegTBVMrmOrhe5grvofz8_hNuNhA92CcwgGeDpa9CnKOfQuLyPNVl6J3rT0v9zETbAS2NxYSf3YhF1Mka5xHyEP8kIHko1_Pf8aau8II134CLDAvPy6A8rXW3093ukLaECEfaTtilk6EHB2zan7_OlLe39_7pvULaQLyoRbNpytbIByA3FPAE6FAkeybrsZU-6THfe7HONk3sEdylPSnP7-HhBYUokgaO9Dq6vg954OtDoqMiTIkUzkxZvL6UECPk4eZSFSTY3cg4lOpxZnLvwo0H0vBI0Q9KsYJ7OlnIz5NbiG_PwHGLuimpfqODgNmKIy0zpzExBnql_LDlr2iauJ_kfsVtv_PhbWPZI2LTAQbRT3XsyomUe8cSrYKFWVAQ9iYBY-I_nn7QLt8gM-zC5bHDB4Oo-DPjlYns3jIYRiDqk0o9uZKtzVZ3mIGQfCSoGk0hLv76JeFyDGgH3rJwXAZvJf_5Guq6TwKdq0q1Cwz4uvDVijPorRvtH_On1rDtSnBPOXdw4W8P2V5ZKJMeII2qcVpM6H1H4ldV1SQYzG7EbQIGu5fyRkM5VB3OEMNJ29pG4E5aKbzK9TvWDXuI-OuaKnHYIcRkD9CB16JCq7dXPe24cw0_jzUL0Ak-BeeBWQgBmUw6QIBqZ4Vh-tVqPlWo_nEVGPQWp0EfvKFevu88IN3RAKEGcCi9ZQsdnCwbbZ2Vn1Nl_5DeY0ZS2n0VE1eykjzj_iJi8BhFiPuudd2zJ6Gkxl709yep_7xmYctvUewPurB1mpr6vF0JNyIy2vbliZkLzdwIDR00wMIEETnJm-Dd_WLu2YNbNeyiHAEJ1Gl3mDKV5OrzNIxFRs3yfVkAXRgxiD8ZtDO08St72k5v2Qcqkngz6wqjwDux9o8ED-mjYuLyrNb9g6oXtXzz0pWyY-lW9eqr9ZtAvzCK_9knJNNeTQ4qHi_ri_ZJAg-WnueWyWfKpS88FznzI6LKB8tlfxMUxdd32PqASQ8MTtvcawt8RSO1hmaLNisuSeDJfqBxWpRRec-EDL5388h8mxf2SJJg8ZcXqG0STlQ5bAB8WM8V94p7px5N1Tu99IC8qY0-ao4kj4Nq76TV0Uckd3XEVgIcTyeUhV110WK_AdIXfWmfunKBRQAqYugI3lKWsyhz6OvPV3PfejIz-ShBCk8fe97TuepbjOOzg2saJJYkGz9VS-ZjvvpXLqsMD-WGAu06LuBnWM3bh2NX7gIwmkYK95gD5Q2Z5gYGFpYHBXfwcN01Lj8SmOEMJ8FJ95oi2MyPzf064RXHPLzT3sObKY9LbbUThItXIOXEPpjhtJFETGwNLfzTdTi0_4QhaCRbw-Tb5m2iBcGMUBPHk65hs9gBX8EZQg7zOmUbuzOEcFuf-nzgRXnS0NVWqeWP17krNCC2A2sCbSbtlsMDWeP_XZPpIpe0YUL2AsjvPou6i-lHrJCDNHg5XP3mFitTilCnYFUGY4TGwFo1QQY-FM43afq3cKCz_RV0kJfiwuMVDPt1s15xl6D_VvyxEyw-2kG_PUAiaXOYk4GQR4r7wKISvak5AYJwepIFOwpIe7Hx22u-miNlyjUsUu3y76r0UpHhYPsjdJDC08-KqSjUBsYMq2YoJui5grBcBTs0uI_0Pe71n7OdlW8LFWf-1bHaMgGkWwZA5WKFnqkYMS4kRQNbbOm1vyjuZDeR6f5lde8E5MJ7fd8yMrZr2Snpsy-uKLax0KGjJ6wDwuFSsF8DJ9Q4oq2v7A_Sivcrj9M-GtBA6O1k4qUc7vlMyZmFv3-cxbNZ0pvDKNK48m_LNMkS0x4IwDRLh0fxGNphSCCbyT3I3LteSCz-9FI_dp6W4areR2zS50WXNSCuqRiywNmR1-53CgS0bcHZ32mX-M3SlTvObR2y7UX11mJRv_nqYv70uzoDS6OjXRrbX_XNiF2I5CcvGgAehld_LemBnL-01gUL24BubfGByEqMDWBiRmh2jkkr9IwxLrNd9eIOyZL0lbxekxrR4lJ3TWG90kJhlu8RB3czA7pLWcXuqw2GF7M1LZTFfStMd-vg4Q0QZYQrYVdDs7SJivxQhQ5VCqG3caYxv_ibO5mh2h7Rw0RRbzLeudPLJ0gjNNyCnBuhvwuZs6HfhBqO7kry_nPjhth1o3816AyhbD5pwBAuwYggkiYhVNO-hjeajxXkDJmuL8RmaPeldZiDy9E7tDZ20NwvIUEGoktqZYedq2-h_cqZ56bSQ9_kBn2382JQwxlLn982Ir2HOfws2SXRygqVTTadmkSYrgJ5syHRiKtTx48KyGqoYIF6oH8HTO_5-PeVZpuFoKTUTAiPAl3BaOBQL6hYQWKxPhqyntM01CGrxlN3-LviKMvLEkn7O9FJ91mZYctI0Oilq1X507GzH2vZV-Gmq5xH28o_wuBxtk4sejMcyWX4X1B_j5dSYFKzZX7OrVo68qGxX9YMhqORaz_o6vmL-8GGdC_4A6JyfEvPslMFaJgfJerTNR4nxFD2GE20eccSl_VxFJRlM4GyKQZr5Fd48EjO-L5k5nNAHF4dsJgYQlW3fFtaCqSEPfsIJRsC5ArD8RGo8Y0RX7xRsxJcG9yPdKxIqe0n5yZtNtSpKXyHAikgyVNPVMOZHRTe9WpvKyyeyTCgpEUe-UwRqj1MCi4fmdFnRm_X2FuT38qMYHtcNd1DXVHDF9PIXCr2axDripeAfr84fB2r-bBxFMP-zQJR6obdUxEvyJFSlIHBtSo_xA7NGEGnWswbcIBu74gkflvLmRUXEDVABH5FDZTE_pFBQ6QanGqrOMg9LjkXqDF8S08MzgdzKZLswb2CpdhOFNpJ6m21qmUhZLfvxU32en9c2okmS8HjOq5d7nq9LPvrYBAHffRq77sALOo1BRKlF-VxdhQwcnP2rapw6w5PEMuOw6qnoWODFoYogxNZo4Az7ze9RLJJS7vxr-drkgJQ7-gxxymgLV8vry230tbvsSFSu-dqEiQ0oBsypTO6GC5DNuDjnmxqBaXaKDgnGkmSaPyaSvaXgyqS0YHZg7tnypeA0TfbL1bTldTfXD9z2lLYDBND5hvGxGErRvPQ3iU5AW_LfeoXIVywRTH_HWYtPXqLH4jSF-0s8zCOrLBrUlWTPERPlXb8OLuUCBbGjPn1Cl7_nsAcYCh6wgWmvPx3ZQLKEmDS2D5tnHwKt3BYT33JJjV6RXrO7GGDy3l5ZsGWk1bcez191vLyraF4jm0SZmADcbCmZnw_LOxrepdwSr-iXnIlUuCksrCbYlB_hqpVPB9s8id3QgXgY21dF7D1DUYV4K6Le-q4LZ0OTAWdm15Ht778L4F0k9G_Rm2lApYbvEyP4X4tkqHDaDs444xTntxe1d2vzGn9NFD-lubjfGSeKnl3LFKcETEqIMRZ0tGsM9-XQ4SYQla5WEgHCgMWDGnHKemxwmuP7uvhd5ycO_BFKtxWVXbnPyRtQqNaK1DEJemhW3Td1qxrAIpz18MZ17fTbTW3KKjBZQz9qL-l_hLq6IYg_eBkCFnVx4qNTha0CdbgYWOdx9vhtH2O3rtufEfF5edlzC2cB4KFj7VggPbftiNYKtKk__fOlZF8Hc2jZAlQc3ZawLT51-pMZvtxEKnBDMwDmnywznhpk2tPDmseoQejWi6F2WtgC11by6xm7FGJJkW4WhikQRNiCfv5PZ_-ZKBLH8_HZ8whvXDPEbYvAMoXgo0y2ICMCzRVn90ezCrH3udn0pOSEC4Q0EmLtIBWvm5MN9KuuHbtap_EZjrsO5TQBPOC0a4tE3sLC6Kn9oYRgOoJH4_VfIWf0AfdJ5eysUeX18HMFTi6NsJELhWFvT1VXgxSjKbuH1ov7HmvyhzprjIBK0ITUjEwKoah4lmgsJaiFF6PB6x-530YEgECUMqepmve5Pz-dHcmQRjq1IOATkrmab-fSaQ8WrylvEco7JZDacFYPWA-YPiefEwPvIiZl1ofGdO5RbU2a_tao4WrcZqAGTRCoNX58sEpQNMWfncBC-Udwhjxkm-BC0o400OFufxSIkSXc202LlEW8YPBhhqmvBV7ukny2LAYBWKm0vlG8iVb8mRZUdXEOsIKg_3RI_0GOB-M_v68dFxn9_j4Z8TI9l6hopoviiBkdTljPWwWFrynpRyKK3Iamnu3Rt2OidwhjD1TQfyVkhcQW95ApclSn_h9l_yI6z-rzcytjVVshbr1YocsVNLVnL3e9vvGunexgC7lq16LMwjENxU6tkjUdPjFdDH0ZYGZHEMpqvJyhAzGuWDvVepyFB37eE3foXnrr65hPoQQGTnaBflzMKkiJqdgCgFiOKSb0_hoRtUkzoDIwTgtWcNg1SJ_8gEPGFM_CHzs5fnUAgnyiDj2_40ZIcuiY_aE4A-KsUUa-QDbQ-LfdFd4xPUX1Nwp68GVxFkaCzPV0j-j3_q2Lu1rukLJQYj-jf8j0Qp0hmasSy5fxNFA2G74sjFNCZiPrkjZNejHcgcMiA0ITUFpQ_2I90XDI2MMAiYwWeolCWa0kVSdV2uL_d4fjSu0JRiNfWWf5h8HxE19TaQ8Zn_sI6a0RbKBsm1q_5ULLynIT_FxmrGTDOPwqT9FGdsnrQnIYvvEBJTlJHBzdadF8A6G5iaXIiNq87LLCuFtkD5U4mcmrRxAxcoU_eyA8VplnQLhc17kZ6vG_hi9YuglfwCa6tSiruoACmURH5dx3rbgVSM2ICf_W5wik7oOoP0Y2TKQdaSvCpd4v_9qf87fHbhRFwxaUWR-Qt4-ja0tCfOERGQRBLNJvXqOws-NN-Xf3JS6bVEPv3RH-EPedieh2HKmyQG1X4KD2nhAd1nJjfrHcvaH1H_z62eA56BlcvW-t77fKwX3N4614CATGS1JbH-aU7sLTPZEcqntzda1Vye8uwmapFQ1hfTlheHbnL5M6tH7iBe87eEgnJtesCyCPQtcwsWOuuD0SAA3b1Dz3MD2N5L0PK98kRJqXY02uDox83cYl3uvc53hqtPVaEE93slED7zpNzbU6Zya3ljr2PoyT4x_nOLvLA8nDINnDZKDKAWTWyc4kRp8-6UmMuBrf9OiT-HaFqA3VkjJcGWkJXdkgyNEk6-GV7LmIqwa6KeCruWUMakJsodmH2Q_g4AQ0dVg-Cacv2xWmMfLfonkaFk07LVxxEySrc74KEvlqkCYccAwF0Uz2ykgg39JlLRZ2rORCYdMpzLNQJAq-I89E8For_SaBxalp--NFznmTUdQ80QaUHauRDv4NB0gxf7FgWWjgoiYnPqiwF_3cNdV-eIQ8kAb-3YNe-3n0RrvAnoAgfHB1v3X5I5lN8Djhav4P4ABc_Jz7zS7MZMjYGZN4847xs6rCUvBLiPN6TPKevM8HSobeNMC62_E4boc8KcrJ6PLNo92vzJXxdM0W_CpAZsgnyl4p9aPQ1774qANPbJ0ga5z2Lc9o0pnhsrwjts1s6IjpajVL4JFHrx9LuruXSOwaVShQwtKtBouEiyveV8VDTw9RNwrWA6PVRDZ5XiiY9rznHNqUiwiyK9MAEsmq54XkBvgNFzspWW0xxDGrr23ccXBBdQI2S58NW2nLrebehouiMbGp8tTqSytl3OozqJphR9pQQJgBy15DHmHs-CwUTEC23UWTk3zhEdVwSM_u3dddapi2xCCHnlQIU7KfYZTd3q3xrSYDIqQ2jwHiIxDGzw4NGuEqHHnRCDJUEDOHJFxKGh1__ZDKsr5JVJkhJGV6hTt9CEkZEuMOa6uO1I9DU3nCil40Smk9BSMXaa7q1NwCaBgHKVuKY10RfN9sowl_Aqkae5tM4PuyNUhU5sIr8DAGSTpbDhaxR91sW8t37dthnYX8qwoo4tusql211bUmhvV3w1ivh4Yx88FIA9-asBoKWsJxfLq4S5HdqsjOT5QAPsOlgsPT5t4ZNOdDHdSY13T7kJBy2BxhMLyvIUqf_me0N34FKvaIGL1ioRUbqp5PvLIy8bxuZS8h2qtXoxsICHPyxAvas2ET1Ue2oAuvSoNyTLKUba6T_gzXtG60WWsTRMh0NIo0jhS3TrNasIpSjhskIequ6JOOm0sILb6VqOnYQ9ZYjVBS7aFZZmb54SKYZhi7rf0c_Bc0CJpsO8I0rKjRRLHiyoanlLCK3m-sn5oyW9PHPqxHVvb4LxgT_9iIvfD90flGqAAHilgnftbNDyjO1WViORgtYbNCS_xtA5KE2oqsGJ5aT4sdK9zZXwOAksDi_iutkk2kHCVwm_OuXsGnqZoZ7sobzR6wMUbRjuZU3SZxnJnKNupGYZu19HmGn3nHwgWYCiNGywLlNlYwmGCr6HZc0fafhM3RtgxfVoqVWJ3_XSNPvksTJK_53S2Lftnp3AdserDl0zuHI0_ffxdXnzvvGbgAuS8Vr81vT_GwZfjlvPbe6NM0Vw-yYiSQKAGgTaeRf3VuJc_tg7YOv0epgflynpiLyfLUxGEqRuh3qxSp-VjakXQEQyi9lOotgacFwGNRNce9saBPTR4x3h6ryFib_iBtjDl5sDHeuDogy9oJA9g04oav1MvMMNFsVqkBgER3Jop_Hi4RJeJI3oIXdse_XXHCVEc8dcDNzITOddHkxeld4k-ZuxOn68X_ok1NeHHnH12b6VJWuswTraoKo042qVuf14GOANenU_F2FqwVe1ZNZK2Defs7hG3uLzDD86Q0sAhG1DCCHH1EoX84IrZ54tJqjVdTAtT7T47UtZJpbyuAFsTLUfL5jdrO6yXSUS9Xag64BvPMUPnb5LC-xuWNvPQRBL4hLGYRVcew6sjV4o4gP2bQ258g0OH6qQVMrAXMeV_cb8Ls8wfFCW6AP7QCsphVWsr9B3soWOii9SkMJHjXKSTy5Qdf1Gdzvnl_sen0rYtqwyr7MkUlAABodOUxF_aTKK_1_uEIZihjN6TW3YE_sOU_aV18XqtQ6AzVC7aCeiEoc92WhbMOS8pKqLUrVoFvbZAdnATfiew6KJk73rmKuKUWWx-UIFx4Nog-x7lhxgfd9FAR797-yUyoNa16ViD8-FZje1CYcTHCWL-bIa3fB3OneomUxFOJvM0QiGsx3OOSxQ_WG9MOouuBuBHHwf1aSrXjjRzbwLGL9SZqr4MR8eJyI4Ayebrg0QS31YXyHnh5p5ZmrAWhjvd5QWykRPBrQjvn0PzAZveYdpPoX1P7EnnLLzU7EsIfZqfx8JApwqch97CiXF-cedI4Y09UZaIBvTGzQBHKFhrihkktQAhTdn3CoR__02LufbkkV7xtWSyWVSY1qFTQNXHhbd-YMjKHkzZhXOL3F-pAyiGDO-E71HvuIM66utcKymC6s9Qmqwo4dA_8ohzIZd-mdmUy4CBoysInTSEGHTns3XZjxA4mcjRn6oCvcSsYHtAi3jahFYOZ6o7r-a8M0ack_86WUXIwtNdZX77G9sKft6oK5U-ELhQ5kBBpbDqWgkPqME-bkvbRPc3ysQRppdGnnsug769Yf8XxWBpK6QTt0pK5_J4pfhDpDew-QDCIhQDLuQ_uJynfrmaiEaFPqsPcKd7s69czsXS1u7LcuY4c_x6fmHnDUJoqycSi10M2Vd8BYdgB1jGkozYW6b5yxv-bvafTZp2dhZ_8GSfdfXIscEIRHjK2VjPqEdCAnl-VoAUtdGYHjsI1N4k-0vtxJrPD9BtRbMXLFGVDBTz6TkUaOLtPUnbsppCT2ClVV0Dwy3dwYSwAp1H0qcGi3z9zGx-rigQKsZOsZN5299tC-ZDXsNWB1OIDTKE-mdy9rJCqfCqxwPMz4GibMEg6duP3oI_JRt6J19QS5wlFd6tj7pFxj_4cWbyMf2lhCCiDt-tSpzwGf_DN7NbIlfDgzmoI7dtLEVyrkcetLDYhpERL2StmkpHMVhl5zsfZf7-siaHw5bANtTgg1_9EYe_PHj6HmWsfR5_uvR-jtH5mgncqKwc5OjTUJWXgCuSuntmqVfJ7egrBQE20mcJwDWu3LFm2jvtqk6i-hOTjZPvOc8DCemDTIZKFdGRF75kMVrQ9Uv2_oe1xXn-wC54cmwsPbhupgD62qkF18_5V7Z09EOvqMPTvdUSFRlXO74mZ8PjQZSZgzv6H0kBNBNeF743r1PxBoCT584PXS4CXFj1e_c0mWve9fHzH5YeSOovjSoCDdPi3oZM2Ps0BBVtCRW-Z59S7sSws1ULgoJDxZYE35l9WVQVkKDdg-sBjO9LxVYmCNSzxU3Xa54d_85a9DGWgtpdnj8ZovtthTiKxugzaksG7mGLeFJZvk8KFrttgVdw52N4tkO_TgH7aFoZLAbBWkePdZZl3qFpEzJd9QwifgE5JpX6FD6D40EQVzhJhahQI3PTRYVZCqZp0L7Qy_T5Zv1vBJPz9n1DqdgMPgoyvvj0W27OuBQpG4NNjIwUALcULmEdK3Mw3EWckX0G7KToOFQ9klpJFDhS9jvfP3Uf2WzGZuJA8JzCnhT0ZP-oJ5NaDR_cpIdysoXCeITY4vZNI7W4A9K9zHrc5U5wYN4anXLVzXlDmFif9AglAzacNSC84WrGMdaUw9nHNf9m97vus8dXKGALTSFYbU1coiEEVCPJ8I6JD3eCTCHkGhXIHW1-Bt6WnU1_HuzTa0v3FAZZrNhP6DD-NHBDtVeI3g6xzfT2UL1sqIVsbXKAqIZ-17QtRxogKS508BecDfR2psbz9ugZxfpprC5DNGXDPWlG35_JX6JU2smPvJ-_Kw-XUcI9DEpPCqeoog11RAzoI-aTCjUJmscE8db_BZ4cq7bG5lPGq6s6L5NLB8O5IPBRMxJjRDNDLI0qZyGUqDp3pPLFgm6zQf43581KTUXwj-vHv5R614R8uuWar-A65d244amXOSdPAdNrqG1JIGo5TeBIsaJDmlLe446Hf7b-dQAQOj5qUYH6m_JL0noCd9bRIIJzSrIwjMogAXk8OiGDSljQMdsjBijlBJ8xMlWT75ke_l0t1MT7ZN86PuWYHjTQ7lUZ0ECP8e9WDT_03FgEei83ql6pXCSocroQmLunQnWe1GLMYwZbeL8U5ufoOzHHbEej6_jlWeD_vZYXlZzgcPxGSnGBZKkpV58dGSZ5CYRkH_gSDnAts6NLNQdQxnnxf5MVM24uyJ_tHqnMmg6cGNm9jzf91IxffkEre-cwkUiG3npZvdfn9qgPysmd6S-EvDWvx8vGKL8jiCDm9RE2mdYwZhqUXxCxF6GcH_h1ahLxEZR3PQ-KqRXuFm73HXaSD6PIDJd0t0diiPzElEP_adPt1CZNDWCoPJACYznXO-_NNbMMHqHeeRDq5cJTZKn2_BZ9E5JB_Iw1WrJxGFYqRtF1ZASY829X3kBi9N9xLcpBFL4AhOWAUn1uZk9zRJtQO8N86acdaW6PrQOqVvDZ0dYJSt08hP2TF_O0JQvpDxICjdmfDfPFflBqQCNMMotbIgRUVb_Dl18X9PM5suLor_CXt1pQP6FMCbC_29o1Nx5-bNuVo7yqPSQ6rCB4K__ssT4ajBt-2w1w9uNS5yVIEiNTbIFIy49p4aqTj5d3emHAzLblF4iMOZrgr9jWKofgG23J0t_tTqXdnOaANtXHkkvdn1bBpxHvWc"}</script>
+<script>!function(i){"use strict";var v=function(r){var t,n=new Float64Array(16);if(r)for(t=0;t<r.length;t++)n[t]=r[t];return n},h=function(){throw new Error("no PRNG")},o=new Uint8Array(16),n=new Uint8Array(32);n[0]=9;var s=v(),u=v([1]),p=v([56129,1]),c=v([30883,4953,19914,30187,55467,16705,2637,112,59544,30585,16505,36039,65139,11119,27886,20995]),y=v([61785,9906,39828,60374,45398,33411,5274,224,53552,61171,33010,6542,64743,22239,55772,9222]),e=v([54554,36645,11616,51542,42930,38181,51040,26924,56412,64982,57905,49316,21502,52590,14035,8553]),a=v([26200,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214,26214]),l=v([41136,18958,6951,50414,58488,44335,6150,12099,55207,15867,153,11085,57099,20417,9344,11139]);function f(r,t,n,e){r[t]=n>>24&255,r[t+1]=n>>16&255,r[t+2]=n>>8&255,r[t+3]=255&n,r[t+4]=e>>24&255,r[t+5]=e>>16&255,r[t+6]=e>>8&255,r[t+7]=255&e}function w(r,t,n,e,o){var i,h=0;for(i=0;i<o;i++)h|=r[t+i]^n[e+i];return(1&h-1>>>8)-1}function b(r,t,n,e){return w(r,t,n,e,16)}function g(r,t,n,e){return w(r,t,n,e,32)}function A(r,t,n,e){!function(r,t,n,e){for(var o,i=255&e[0]|(255&e[1])<<8|(255&e[2])<<16|(255&e[3])<<24,h=255&n[0]|(255&n[1])<<8|(255&n[2])<<16|(255&n[3])<<24,a=255&n[4]|(255&n[5])<<8|(255&n[6])<<16|(255&n[7])<<24,f=255&n[8]|(255&n[9])<<8|(255&n[10])<<16|(255&n[11])<<24,s=255&n[12]|(255&n[13])<<8|(255&n[14])<<16|(255&n[15])<<24,u=255&e[4]|(255&e[5])<<8|(255&e[6])<<16|(255&e[7])<<24,c=255&t[0]|(255&t[1])<<8|(255&t[2])<<16|(255&t[3])<<24,y=255&t[4]|(255&t[5])<<8|(255&t[6])<<16|(255&t[7])<<24,l=255&t[8]|(255&t[9])<<8|(255&t[10])<<16|(255&t[11])<<24,w=255&t[12]|(255&t[13])<<8|(255&t[14])<<16|(255&t[15])<<24,v=255&e[8]|(255&e[9])<<8|(255&e[10])<<16|(255&e[11])<<24,p=255&n[16]|(255&n[17])<<8|(255&n[18])<<16|(255&n[19])<<24,b=255&n[20]|(255&n[21])<<8|(255&n[22])<<16|(255&n[23])<<24,g=255&n[24]|(255&n[25])<<8|(255&n[26])<<16|(255&n[27])<<24,A=255&n[28]|(255&n[29])<<8|(255&n[30])<<16|(255&n[31])<<24,_=255&e[12]|(255&e[13])<<8|(255&e[14])<<16|(255&e[15])<<24,U=i,d=h,E=a,x=f,M=s,m=u,B=c,S=y,k=l,K=w,Y=v,L=p,T=b,z=g,R=A,P=_,N=0;N<20;N+=2)U^=(o=(T^=(o=(k^=(o=(M^=(o=U+T|0)<<7|o>>>25)+U|0)<<9|o>>>23)+M|0)<<13|o>>>19)+k|0)<<18|o>>>14,m^=(o=(d^=(o=(z^=(o=(K^=(o=m+d|0)<<7|o>>>25)+m|0)<<9|o>>>23)+K|0)<<13|o>>>19)+z|0)<<18|o>>>14,Y^=(o=(B^=(o=(E^=(o=(R^=(o=Y+B|0)<<7|o>>>25)+Y|0)<<9|o>>>23)+R|0)<<13|o>>>19)+E|0)<<18|o>>>14,P^=(o=(L^=(o=(S^=(o=(x^=(o=P+L|0)<<7|o>>>25)+P|0)<<9|o>>>23)+x|0)<<13|o>>>19)+S|0)<<18|o>>>14,U^=(o=(x^=(o=(E^=(o=(d^=(o=U+x|0)<<7|o>>>25)+U|0)<<9|o>>>23)+d|0)<<13|o>>>19)+E|0)<<18|o>>>14,m^=(o=(M^=(o=(S^=(o=(B^=(o=m+M|0)<<7|o>>>25)+m|0)<<9|o>>>23)+B|0)<<13|o>>>19)+S|0)<<18|o>>>14,Y^=(o=(K^=(o=(k^=(o=(L^=(o=Y+K|0)<<7|o>>>25)+Y|0)<<9|o>>>23)+L|0)<<13|o>>>19)+k|0)<<18|o>>>14,P^=(o=(R^=(o=(z^=(o=(T^=(o=P+R|0)<<7|o>>>25)+P|0)<<9|o>>>23)+T|0)<<13|o>>>19)+z|0)<<18|o>>>14;U=U+i|0,d=d+h|0,E=E+a|0,x=x+f|0,M=M+s|0,m=m+u|0,B=B+c|0,S=S+y|0,k=k+l|0,K=K+w|0,Y=Y+v|0,L=L+p|0,T=T+b|0,z=z+g|0,R=R+A|0,P=P+_|0,r[0]=U>>>0&255,r[1]=U>>>8&255,r[2]=U>>>16&255,r[3]=U>>>24&255,r[4]=d>>>0&255,r[5]=d>>>8&255,r[6]=d>>>16&255,r[7]=d>>>24&255,r[8]=E>>>0&255,r[9]=E>>>8&255,r[10]=E>>>16&255,r[11]=E>>>24&255,r[12]=x>>>0&255,r[13]=x>>>8&255,r[14]=x>>>16&255,r[15]=x>>>24&255,r[16]=M>>>0&255,r[17]=M>>>8&255,r[18]=M>>>16&255,r[19]=M>>>24&255,r[20]=m>>>0&255,r[21]=m>>>8&255,r[22]=m>>>16&255,r[23]=m>>>24&255,r[24]=B>>>0&255,r[25]=B>>>8&255,r[26]=B>>>16&255,r[27]=B>>>24&255,r[28]=S>>>0&255,r[29]=S>>>8&255,r[30]=S>>>16&255,r[31]=S>>>24&255,r[32]=k>>>0&255,r[33]=k>>>8&255,r[34]=k>>>16&255,r[35]=k>>>24&255,r[36]=K>>>0&255,r[37]=K>>>8&255,r[38]=K>>>16&255,r[39]=K>>>24&255,r[40]=Y>>>0&255,r[41]=Y>>>8&255,r[42]=Y>>>16&255,r[43]=Y>>>24&255,r[44]=L>>>0&255,r[45]=L>>>8&255,r[46]=L>>>16&255,r[47]=L>>>24&255,r[48]=T>>>0&255,r[49]=T>>>8&255,r[50]=T>>>16&255,r[51]=T>>>24&255,r[52]=z>>>0&255,r[53]=z>>>8&255,r[54]=z>>>16&255,r[55]=z>>>24&255,r[56]=R>>>0&255,r[57]=R>>>8&255,r[58]=R>>>16&255,r[59]=R>>>24&255,r[60]=P>>>0&255,r[61]=P>>>8&255,r[62]=P>>>16&255,r[63]=P>>>24&255}(r,t,n,e)}function _(r,t,n,e){!function(r,t,n,e){for(var o,i=255&e[0]|(255&e[1])<<8|(255&e[2])<<16|(255&e[3])<<24,h=255&n[0]|(255&n[1])<<8|(255&n[2])<<16|(255&n[3])<<24,a=255&n[4]|(255&n[5])<<8|(255&n[6])<<16|(255&n[7])<<24,f=255&n[8]|(255&n[9])<<8|(255&n[10])<<16|(255&n[11])<<24,s=255&n[12]|(255&n[13])<<8|(255&n[14])<<16|(255&n[15])<<24,u=255&e[4]|(255&e[5])<<8|(255&e[6])<<16|(255&e[7])<<24,c=255&t[0]|(255&t[1])<<8|(255&t[2])<<16|(255&t[3])<<24,y=255&t[4]|(255&t[5])<<8|(255&t[6])<<16|(255&t[7])<<24,l=255&t[8]|(255&t[9])<<8|(255&t[10])<<16|(255&t[11])<<24,w=255&t[12]|(255&t[13])<<8|(255&t[14])<<16|(255&t[15])<<24,v=255&e[8]|(255&e[9])<<8|(255&e[10])<<16|(255&e[11])<<24,p=255&n[16]|(255&n[17])<<8|(255&n[18])<<16|(255&n[19])<<24,b=255&n[20]|(255&n[21])<<8|(255&n[22])<<16|(255&n[23])<<24,g=255&n[24]|(255&n[25])<<8|(255&n[26])<<16|(255&n[27])<<24,A=255&n[28]|(255&n[29])<<8|(255&n[30])<<16|(255&n[31])<<24,_=255&e[12]|(255&e[13])<<8|(255&e[14])<<16|(255&e[15])<<24,U=0;U<20;U+=2)i^=(o=(b^=(o=(l^=(o=(s^=(o=i+b|0)<<7|o>>>25)+i|0)<<9|o>>>23)+s|0)<<13|o>>>19)+l|0)<<18|o>>>14,u^=(o=(h^=(o=(g^=(o=(w^=(o=u+h|0)<<7|o>>>25)+u|0)<<9|o>>>23)+w|0)<<13|o>>>19)+g|0)<<18|o>>>14,v^=(o=(c^=(o=(a^=(o=(A^=(o=v+c|0)<<7|o>>>25)+v|0)<<9|o>>>23)+A|0)<<13|o>>>19)+a|0)<<18|o>>>14,_^=(o=(p^=(o=(y^=(o=(f^=(o=_+p|0)<<7|o>>>25)+_|0)<<9|o>>>23)+f|0)<<13|o>>>19)+y|0)<<18|o>>>14,i^=(o=(f^=(o=(a^=(o=(h^=(o=i+f|0)<<7|o>>>25)+i|0)<<9|o>>>23)+h|0)<<13|o>>>19)+a|0)<<18|o>>>14,u^=(o=(s^=(o=(y^=(o=(c^=(o=u+s|0)<<7|o>>>25)+u|0)<<9|o>>>23)+c|0)<<13|o>>>19)+y|0)<<18|o>>>14,v^=(o=(w^=(o=(l^=(o=(p^=(o=v+w|0)<<7|o>>>25)+v|0)<<9|o>>>23)+p|0)<<13|o>>>19)+l|0)<<18|o>>>14,_^=(o=(A^=(o=(g^=(o=(b^=(o=_+A|0)<<7|o>>>25)+_|0)<<9|o>>>23)+b|0)<<13|o>>>19)+g|0)<<18|o>>>14;r[0]=i>>>0&255,r[1]=i>>>8&255,r[2]=i>>>16&255,r[3]=i>>>24&255,r[4]=u>>>0&255,r[5]=u>>>8&255,r[6]=u>>>16&255,r[7]=u>>>24&255,r[8]=v>>>0&255,r[9]=v>>>8&255,r[10]=v>>>16&255,r[11]=v>>>24&255,r[12]=_>>>0&255,r[13]=_>>>8&255,r[14]=_>>>16&255,r[15]=_>>>24&255,r[16]=c>>>0&255,r[17]=c>>>8&255,r[18]=c>>>16&255,r[19]=c>>>24&255,r[20]=y>>>0&255,r[21]=y>>>8&255,r[22]=y>>>16&255,r[23]=y>>>24&255,r[24]=l>>>0&255,r[25]=l>>>8&255,r[26]=l>>>16&255,r[27]=l>>>24&255,r[28]=w>>>0&255,r[29]=w>>>8&255,r[30]=w>>>16&255,r[31]=w>>>24&255}(r,t,n,e)}var U=new Uint8Array([101,120,112,97,110,100,32,51,50,45,98,121,116,101,32,107]);function d(r,t,n,e,o,i,h){var a,f,s=new Uint8Array(16),u=new Uint8Array(64);for(f=0;f<16;f++)s[f]=0;for(f=0;f<8;f++)s[f]=i[f];for(;64<=o;){for(A(u,s,h,U),f=0;f<64;f++)r[t+f]=n[e+f]^u[f];for(a=1,f=8;f<16;f++)a=a+(255&s[f])|0,s[f]=255&a,a>>>=8;o-=64,t+=64,e+=64}if(0<o)for(A(u,s,h,U),f=0;f<o;f++)r[t+f]=n[e+f]^u[f];return 0}function E(r,t,n,e,o){var i,h,a=new Uint8Array(16),f=new Uint8Array(64);for(h=0;h<16;h++)a[h]=0;for(h=0;h<8;h++)a[h]=e[h];for(;64<=n;){for(A(f,a,o,U),h=0;h<64;h++)r[t+h]=f[h];for(i=1,h=8;h<16;h++)i=i+(255&a[h])|0,a[h]=255&i,i>>>=8;n-=64,t+=64}if(0<n)for(A(f,a,o,U),h=0;h<n;h++)r[t+h]=f[h];return 0}function x(r,t,n,e,o){var i=new Uint8Array(32);_(i,e,o,U);for(var h=new Uint8Array(8),a=0;a<8;a++)h[a]=e[a+16];return E(r,t,n,h,i)}function M(r,t,n,e,o,i,h){var a=new Uint8Array(32);_(a,i,h,U);for(var f=new Uint8Array(8),s=0;s<8;s++)f[s]=i[s+16];return d(r,t,n,e,o,f,a)}var m=function(r){var t,n,e,o,i,h,a,f;this.buffer=new Uint8Array(16),this.r=new Uint16Array(10),this.h=new Uint16Array(10),this.pad=new Uint16Array(8),this.leftover=0,t=255&r[this.fin=0]|(255&r[1])<<8,this.r[0]=8191&t,n=255&r[2]|(255&r[3])<<8,this.r[1]=8191&(t>>>13|n<<3),e=255&r[4]|(255&r[5])<<8,this.r[2]=7939&(n>>>10|e<<6),o=255&r[6]|(255&r[7])<<8,this.r[3]=8191&(e>>>7|o<<9),i=255&r[8]|(255&r[9])<<8,this.r[4]=255&(o>>>4|i<<12),this.r[5]=i>>>1&8190,h=255&r[10]|(255&r[11])<<8,this.r[6]=8191&(i>>>14|h<<2),a=255&r[12]|(255&r[13])<<8,this.r[7]=8065&(h>>>11|a<<5),f=255&r[14]|(255&r[15])<<8,this.r[8]=8191&(a>>>8|f<<8),this.r[9]=f>>>5&127,this.pad[0]=255&r[16]|(255&r[17])<<8,this.pad[1]=255&r[18]|(255&r[19])<<8,this.pad[2]=255&r[20]|(255&r[21])<<8,this.pad[3]=255&r[22]|(255&r[23])<<8,this.pad[4]=255&r[24]|(255&r[25])<<8,this.pad[5]=255&r[26]|(255&r[27])<<8,this.pad[6]=255&r[28]|(255&r[29])<<8,this.pad[7]=255&r[30]|(255&r[31])<<8};function B(r,t,n,e,o,i){var h=new m(i);return h.update(n,e,o),h.finish(r,t),0}function S(r,t,n,e,o,i){var h=new Uint8Array(16);return B(h,0,n,e,o,i),b(r,t,h,0)}function k(r,t,n,e,o){var i;if(n<32)return-1;for(M(r,0,t,0,n,e,o),B(r,16,r,32,n-32,r),i=0;i<16;i++)r[i]=0;return 0}function K(r,t,n,e,o){var i,h=new Uint8Array(32);if(n<32)return-1;if(x(h,0,32,e,o),0!==S(t,16,t,32,n-32,h))return-1;for(M(r,0,t,0,n,e,o),i=0;i<32;i++)r[i]=0;return 0}function Y(r,t){var n;for(n=0;n<16;n++)r[n]=0|t[n]}function L(r){var t,n,e=1;for(t=0;t<16;t++)n=r[t]+e+65535,e=Math.floor(n/65536),r[t]=n-65536*e;r[0]+=e-1+37*(e-1)}function T(r,t,n){for(var e,o=~(n-1),i=0;i<16;i++)e=o&(r[i]^t[i]),r[i]^=e,t[i]^=e}function z(r,t){var n,e,o,i=v(),h=v();for(n=0;n<16;n++)h[n]=t[n];for(L(h),L(h),L(h),e=0;e<2;e++){for(i[0]=h[0]-65517,n=1;n<15;n++)i[n]=h[n]-65535-(i[n-1]>>16&1),i[n-1]&=65535;i[15]=h[15]-32767-(i[14]>>16&1),o=i[15]>>16&1,i[14]&=65535,T(h,i,1-o)}for(n=0;n<16;n++)r[2*n]=255&h[n],r[2*n+1]=h[n]>>8}function R(r,t){var n=new Uint8Array(32),e=new Uint8Array(32);return z(n,r),z(e,t),g(n,0,e,0)}function P(r){var t=new Uint8Array(32);return z(t,r),1&t[0]}function N(r,t){var n;for(n=0;n<16;n++)r[n]=t[2*n]+(t[2*n+1]<<8);r[15]&=32767}function O(r,t,n){for(var e=0;e<16;e++)r[e]=t[e]+n[e]}function C(r,t,n){for(var e=0;e<16;e++)r[e]=t[e]-n[e]}function F(r,t,n){var e,o,i=0,h=0,a=0,f=0,s=0,u=0,c=0,y=0,l=0,w=0,v=0,p=0,b=0,g=0,A=0,_=0,U=0,d=0,E=0,x=0,M=0,m=0,B=0,S=0,k=0,K=0,Y=0,L=0,T=0,z=0,R=0,P=n[0],N=n[1],O=n[2],C=n[3],F=n[4],I=n[5],Z=n[6],G=n[7],q=n[8],D=n[9],V=n[10],X=n[11],j=n[12],H=n[13],J=n[14],Q=n[15];i+=(e=t[0])*P,h+=e*N,a+=e*O,f+=e*C,s+=e*F,u+=e*I,c+=e*Z,y+=e*G,l+=e*q,w+=e*D,v+=e*V,p+=e*X,b+=e*j,g+=e*H,A+=e*J,_+=e*Q,h+=(e=t[1])*P,a+=e*N,f+=e*O,s+=e*C,u+=e*F,c+=e*I,y+=e*Z,l+=e*G,w+=e*q,v+=e*D,p+=e*V,b+=e*X,g+=e*j,A+=e*H,_+=e*J,U+=e*Q,a+=(e=t[2])*P,f+=e*N,s+=e*O,u+=e*C,c+=e*F,y+=e*I,l+=e*Z,w+=e*G,v+=e*q,p+=e*D,b+=e*V,g+=e*X,A+=e*j,_+=e*H,U+=e*J,d+=e*Q,f+=(e=t[3])*P,s+=e*N,u+=e*O,c+=e*C,y+=e*F,l+=e*I,w+=e*Z,v+=e*G,p+=e*q,b+=e*D,g+=e*V,A+=e*X,_+=e*j,U+=e*H,d+=e*J,E+=e*Q,s+=(e=t[4])*P,u+=e*N,c+=e*O,y+=e*C,l+=e*F,w+=e*I,v+=e*Z,p+=e*G,b+=e*q,g+=e*D,A+=e*V,_+=e*X,U+=e*j,d+=e*H,E+=e*J,x+=e*Q,u+=(e=t[5])*P,c+=e*N,y+=e*O,l+=e*C,w+=e*F,v+=e*I,p+=e*Z,b+=e*G,g+=e*q,A+=e*D,_+=e*V,U+=e*X,d+=e*j,E+=e*H,x+=e*J,M+=e*Q,c+=(e=t[6])*P,y+=e*N,l+=e*O,w+=e*C,v+=e*F,p+=e*I,b+=e*Z,g+=e*G,A+=e*q,_+=e*D,U+=e*V,d+=e*X,E+=e*j,x+=e*H,M+=e*J,m+=e*Q,y+=(e=t[7])*P,l+=e*N,w+=e*O,v+=e*C,p+=e*F,b+=e*I,g+=e*Z,A+=e*G,_+=e*q,U+=e*D,d+=e*V,E+=e*X,x+=e*j,M+=e*H,m+=e*J,B+=e*Q,l+=(e=t[8])*P,w+=e*N,v+=e*O,p+=e*C,b+=e*F,g+=e*I,A+=e*Z,_+=e*G,U+=e*q,d+=e*D,E+=e*V,x+=e*X,M+=e*j,m+=e*H,B+=e*J,S+=e*Q,w+=(e=t[9])*P,v+=e*N,p+=e*O,b+=e*C,g+=e*F,A+=e*I,_+=e*Z,U+=e*G,d+=e*q,E+=e*D,x+=e*V,M+=e*X,m+=e*j,B+=e*H,S+=e*J,k+=e*Q,v+=(e=t[10])*P,p+=e*N,b+=e*O,g+=e*C,A+=e*F,_+=e*I,U+=e*Z,d+=e*G,E+=e*q,x+=e*D,M+=e*V,m+=e*X,B+=e*j,S+=e*H,k+=e*J,K+=e*Q,p+=(e=t[11])*P,b+=e*N,g+=e*O,A+=e*C,_+=e*F,U+=e*I,d+=e*Z,E+=e*G,x+=e*q,M+=e*D,m+=e*V,B+=e*X,S+=e*j,k+=e*H,K+=e*J,Y+=e*Q,b+=(e=t[12])*P,g+=e*N,A+=e*O,_+=e*C,U+=e*F,d+=e*I,E+=e*Z,x+=e*G,M+=e*q,m+=e*D,B+=e*V,S+=e*X,k+=e*j,K+=e*H,Y+=e*J,L+=e*Q,g+=(e=t[13])*P,A+=e*N,_+=e*O,U+=e*C,d+=e*F,E+=e*I,x+=e*Z,M+=e*G,m+=e*q,B+=e*D,S+=e*V,k+=e*X,K+=e*j,Y+=e*H,L+=e*J,T+=e*Q,A+=(e=t[14])*P,_+=e*N,U+=e*O,d+=e*C,E+=e*F,x+=e*I,M+=e*Z,m+=e*G,B+=e*q,S+=e*D,k+=e*V,K+=e*X,Y+=e*j,L+=e*H,T+=e*J,z+=e*Q,_+=(e=t[15])*P,h+=38*(d+=e*O),a+=38*(E+=e*C),f+=38*(x+=e*F),s+=38*(M+=e*I),u+=38*(m+=e*Z),c+=38*(B+=e*G),y+=38*(S+=e*q),l+=38*(k+=e*D),w+=38*(K+=e*V),v+=38*(Y+=e*X),p+=38*(L+=e*j),b+=38*(T+=e*H),g+=38*(z+=e*J),A+=38*(R+=e*Q),i=(e=(i+=38*(U+=e*N))+(o=1)+65535)-65536*(o=Math.floor(e/65536)),h=(e=h+o+65535)-65536*(o=Math.floor(e/65536)),a=(e=a+o+65535)-65536*(o=Math.floor(e/65536)),f=(e=f+o+65535)-65536*(o=Math.floor(e/65536)),s=(e=s+o+65535)-65536*(o=Math.floor(e/65536)),u=(e=u+o+65535)-65536*(o=Math.floor(e/65536)),c=(e=c+o+65535)-65536*(o=Math.floor(e/65536)),y=(e=y+o+65535)-65536*(o=Math.floor(e/65536)),l=(e=l+o+65535)-65536*(o=Math.floor(e/65536)),w=(e=w+o+65535)-65536*(o=Math.floor(e/65536)),v=(e=v+o+65535)-65536*(o=Math.floor(e/65536)),p=(e=p+o+65535)-65536*(o=Math.floor(e/65536)),b=(e=b+o+65535)-65536*(o=Math.floor(e/65536)),g=(e=g+o+65535)-65536*(o=Math.floor(e/65536)),A=(e=A+o+65535)-65536*(o=Math.floor(e/65536)),_=(e=_+o+65535)-65536*(o=Math.floor(e/65536)),i=(e=(i+=o-1+37*(o-1))+(o=1)+65535)-65536*(o=Math.floor(e/65536)),h=(e=h+o+65535)-65536*(o=Math.floor(e/65536)),a=(e=a+o+65535)-65536*(o=Math.floor(e/65536)),f=(e=f+o+65535)-65536*(o=Math.floor(e/65536)),s=(e=s+o+65535)-65536*(o=Math.floor(e/65536)),u=(e=u+o+65535)-65536*(o=Math.floor(e/65536)),c=(e=c+o+65535)-65536*(o=Math.floor(e/65536)),y=(e=y+o+65535)-65536*(o=Math.floor(e/65536)),l=(e=l+o+65535)-65536*(o=Math.floor(e/65536)),w=(e=w+o+65535)-65536*(o=Math.floor(e/65536)),v=(e=v+o+65535)-65536*(o=Math.floor(e/65536)),p=(e=p+o+65535)-65536*(o=Math.floor(e/65536)),b=(e=b+o+65535)-65536*(o=Math.floor(e/65536)),g=(e=g+o+65535)-65536*(o=Math.floor(e/65536)),A=(e=A+o+65535)-65536*(o=Math.floor(e/65536)),_=(e=_+o+65535)-65536*(o=Math.floor(e/65536)),i+=o-1+37*(o-1),r[0]=i,r[1]=h,r[2]=a,r[3]=f,r[4]=s,r[5]=u,r[6]=c,r[7]=y,r[8]=l,r[9]=w,r[10]=v,r[11]=p,r[12]=b,r[13]=g,r[14]=A,r[15]=_}function I(r,t){F(r,t,t)}function Z(r,t){var n,e=v();for(n=0;n<16;n++)e[n]=t[n];for(n=253;0<=n;n--)I(e,e),2!==n&&4!==n&&F(e,e,t);for(n=0;n<16;n++)r[n]=e[n]}function G(r,t){var n,e=v();for(n=0;n<16;n++)e[n]=t[n];for(n=250;0<=n;n--)I(e,e),1!==n&&F(e,e,t);for(n=0;n<16;n++)r[n]=e[n]}function q(r,t,n){var e,o,i=new Uint8Array(32),h=new Float64Array(80),a=v(),f=v(),s=v(),u=v(),c=v(),y=v();for(o=0;o<31;o++)i[o]=t[o];for(i[31]=127&t[31]|64,i[0]&=248,N(h,n),o=0;o<16;o++)f[o]=h[o],u[o]=a[o]=s[o]=0;for(a[0]=u[0]=1,o=254;0<=o;--o)T(a,f,e=i[o>>>3]>>>(7&o)&1),T(s,u,e),O(c,a,s),C(a,a,s),O(s,f,u),C(f,f,u),I(u,c),I(y,a),F(a,s,a),F(s,f,c),O(c,a,s),C(a,a,s),I(f,a),C(s,u,y),F(a,s,p),O(a,a,u),F(s,s,a),F(a,u,y),F(u,f,h),I(f,c),T(a,f,e),T(s,u,e);for(o=0;o<16;o++)h[o+16]=a[o],h[o+32]=s[o],h[o+48]=f[o],h[o+64]=u[o];var l=h.subarray(32),w=h.subarray(16);return Z(l,l),F(w,w,l),z(r,w),0}function D(r,t){return q(r,t,n)}function V(r,t){return h(t,32),D(r,t)}function X(r,t,n){var e=new Uint8Array(32);return q(e,n,t),_(r,o,e,U)}m.prototype.blocks=function(r,t,n){for(var e,o,i,h,a,f,s,u,c,y,l,w,v,p,b,g,A,_,U,d=this.fin?0:2048,E=this.h[0],x=this.h[1],M=this.h[2],m=this.h[3],B=this.h[4],S=this.h[5],k=this.h[6],K=this.h[7],Y=this.h[8],L=this.h[9],T=this.r[0],z=this.r[1],R=this.r[2],P=this.r[3],N=this.r[4],O=this.r[5],C=this.r[6],F=this.r[7],I=this.r[8],Z=this.r[9];16<=n;)y=c=0,y+=(E+=8191&(e=255&r[t+0]|(255&r[t+1])<<8))*T,y+=(x+=8191&(e>>>13|(o=255&r[t+2]|(255&r[t+3])<<8)<<3))*(5*Z),y+=(M+=8191&(o>>>10|(i=255&r[t+4]|(255&r[t+5])<<8)<<6))*(5*I),y+=(m+=8191&(i>>>7|(h=255&r[t+6]|(255&r[t+7])<<8)<<9))*(5*F),c=(y+=(B+=8191&(h>>>4|(a=255&r[t+8]|(255&r[t+9])<<8)<<12))*(5*C))>>>13,y&=8191,y+=(S+=a>>>1&8191)*(5*O),y+=(k+=8191&(a>>>14|(f=255&r[t+10]|(255&r[t+11])<<8)<<2))*(5*N),y+=(K+=8191&(f>>>11|(s=255&r[t+12]|(255&r[t+13])<<8)<<5))*(5*P),y+=(Y+=8191&(s>>>8|(u=255&r[t+14]|(255&r[t+15])<<8)<<8))*(5*R),l=c+=(y+=(L+=u>>>5|d)*(5*z))>>>13,l+=E*z,l+=x*T,l+=M*(5*Z),l+=m*(5*I),c=(l+=B*(5*F))>>>13,l&=8191,l+=S*(5*C),l+=k*(5*O),l+=K*(5*N),l+=Y*(5*P),c+=(l+=L*(5*R))>>>13,l&=8191,w=c,w+=E*R,w+=x*z,w+=M*T,w+=m*(5*Z),c=(w+=B*(5*I))>>>13,w&=8191,w+=S*(5*F),w+=k*(5*C),w+=K*(5*O),w+=Y*(5*N),v=c+=(w+=L*(5*P))>>>13,v+=E*P,v+=x*R,v+=M*z,v+=m*T,c=(v+=B*(5*Z))>>>13,v&=8191,v+=S*(5*I),v+=k*(5*F),v+=K*(5*C),v+=Y*(5*O),p=c+=(v+=L*(5*N))>>>13,p+=E*N,p+=x*P,p+=M*R,p+=m*z,c=(p+=B*T)>>>13,p&=8191,p+=S*(5*Z),p+=k*(5*I),p+=K*(5*F),p+=Y*(5*C),b=c+=(p+=L*(5*O))>>>13,b+=E*O,b+=x*N,b+=M*P,b+=m*R,c=(b+=B*z)>>>13,b&=8191,b+=S*T,b+=k*(5*Z),b+=K*(5*I),b+=Y*(5*F),g=c+=(b+=L*(5*C))>>>13,g+=E*C,g+=x*O,g+=M*N,g+=m*P,c=(g+=B*R)>>>13,g&=8191,g+=S*z,g+=k*T,g+=K*(5*Z),g+=Y*(5*I),A=c+=(g+=L*(5*F))>>>13,A+=E*F,A+=x*C,A+=M*O,A+=m*N,c=(A+=B*P)>>>13,A&=8191,A+=S*R,A+=k*z,A+=K*T,A+=Y*(5*Z),_=c+=(A+=L*(5*I))>>>13,_+=E*I,_+=x*F,_+=M*C,_+=m*O,c=(_+=B*N)>>>13,_&=8191,_+=S*P,_+=k*R,_+=K*z,_+=Y*T,U=c+=(_+=L*(5*Z))>>>13,U+=E*Z,U+=x*I,U+=M*F,U+=m*C,c=(U+=B*O)>>>13,U&=8191,U+=S*N,U+=k*P,U+=K*R,U+=Y*z,E=y=8191&(c=(c=((c+=(U+=L*T)>>>13)<<2)+c|0)+(y&=8191)|0),x=l+=c>>>=13,M=w&=8191,m=v&=8191,B=p&=8191,S=b&=8191,k=g&=8191,K=A&=8191,Y=_&=8191,L=U&=8191,t+=16,n-=16;this.h[0]=E,this.h[1]=x,this.h[2]=M,this.h[3]=m,this.h[4]=B,this.h[5]=S,this.h[6]=k,this.h[7]=K,this.h[8]=Y,this.h[9]=L},m.prototype.finish=function(r,t){var n,e,o,i,h=new Uint16Array(10);if(this.leftover){for(i=this.leftover,this.buffer[i++]=1;i<16;i++)this.buffer[i]=0;this.fin=1,this.blocks(this.buffer,0,16)}for(n=this.h[1]>>>13,this.h[1]&=8191,i=2;i<10;i++)this.h[i]+=n,n=this.h[i]>>>13,this.h[i]&=8191;for(this.h[0]+=5*n,n=this.h[0]>>>13,this.h[0]&=8191,this.h[1]+=n,n=this.h[1]>>>13,this.h[1]&=8191,this.h[2]+=n,h[0]=this.h[0]+5,n=h[0]>>>13,h[0]&=8191,i=1;i<10;i++)h[i]=this.h[i]+n,n=h[i]>>>13,h[i]&=8191;for(h[9]-=8192,e=(1^n)-1,i=0;i<10;i++)h[i]&=e;for(e=~e,i=0;i<10;i++)this.h[i]=this.h[i]&e|h[i];for(this.h[0]=65535&(this.h[0]|this.h[1]<<13),this.h[1]=65535&(this.h[1]>>>3|this.h[2]<<10),this.h[2]=65535&(this.h[2]>>>6|this.h[3]<<7),this.h[3]=65535&(this.h[3]>>>9|this.h[4]<<4),this.h[4]=65535&(this.h[4]>>>12|this.h[5]<<1|this.h[6]<<14),this.h[5]=65535&(this.h[6]>>>2|this.h[7]<<11),this.h[6]=65535&(this.h[7]>>>5|this.h[8]<<8),this.h[7]=65535&(this.h[8]>>>8|this.h[9]<<5),o=this.h[0]+this.pad[0],this.h[0]=65535&o,i=1;i<8;i++)o=(this.h[i]+this.pad[i]|0)+(o>>>16)|0,this.h[i]=65535&o;r[t+0]=this.h[0]>>>0&255,r[t+1]=this.h[0]>>>8&255,r[t+2]=this.h[1]>>>0&255,r[t+3]=this.h[1]>>>8&255,r[t+4]=this.h[2]>>>0&255,r[t+5]=this.h[2]>>>8&255,r[t+6]=this.h[3]>>>0&255,r[t+7]=this.h[3]>>>8&255,r[t+8]=this.h[4]>>>0&255,r[t+9]=this.h[4]>>>8&255,r[t+10]=this.h[5]>>>0&255,r[t+11]=this.h[5]>>>8&255,r[t+12]=this.h[6]>>>0&255,r[t+13]=this.h[6]>>>8&255,r[t+14]=this.h[7]>>>0&255,r[t+15]=this.h[7]>>>8&255},m.prototype.update=function(r,t,n){var e,o;if(this.leftover){for(n<(o=16-this.leftover)&&(o=n),e=0;e<o;e++)this.buffer[this.leftover+e]=r[t+e];if(n-=o,t+=o,this.leftover+=o,this.leftover<16)return;this.blocks(this.buffer,0,16),this.leftover=0}if(16<=n&&(o=n-n%16,this.blocks(r,t,o),t+=o,n-=o),n){for(e=0;e<n;e++)this.buffer[this.leftover+e]=r[t+e];this.leftover+=n}};var j=k,H=K;var J=[1116352408,3609767458,1899447441,602891725,3049323471,3964484399,3921009573,2173295548,961987163,4081628472,1508970993,3053834265,2453635748,2937671579,2870763221,3664609560,3624381080,2734883394,310598401,1164996542,607225278,1323610764,1426881987,3590304994,1925078388,4068182383,2162078206,991336113,2614888103,633803317,3248222580,3479774868,3835390401,2666613458,4022224774,944711139,264347078,2341262773,604807628,2007800933,770255983,1495990901,1249150122,1856431235,1555081692,3175218132,1996064986,2198950837,2554220882,3999719339,2821834349,766784016,2952996808,2566594879,3210313671,3203337956,3336571891,1034457026,3584528711,2466948901,113926993,3758326383,338241895,168717936,666307205,1188179964,773529912,1546045734,1294757372,1522805485,1396182291,2643833823,1695183700,2343527390,1986661051,1014477480,2177026350,1206759142,2456956037,344077627,2730485921,1290863460,2820302411,3158454273,3259730800,3505952657,3345764771,106217008,3516065817,3606008344,3600352804,1432725776,4094571909,1467031594,275423344,851169720,430227734,3100823752,506948616,1363258195,659060556,3750685593,883997877,3785050280,958139571,3318307427,1322822218,3812723403,1537002063,2003034995,1747873779,3602036899,1955562222,1575990012,2024104815,1125592928,2227730452,2716904306,2361852424,442776044,2428436474,593698344,2756734187,3733110249,3204031479,2999351573,3329325298,3815920427,3391569614,3928383900,3515267271,566280711,3940187606,3454069534,4118630271,4000239992,116418474,1914138554,174292421,2731055270,289380356,3203993006,460393269,320620315,685471733,587496836,852142971,1086792851,1017036298,365543100,1126000580,2618297676,1288033470,3409855158,1501505948,4234509866,1607167915,987167468,1816402316,1246189591];function Q(r,t,n,e){for(var o,i,h,a,f,s,u,c,y,l,w,v,p,b,g,A,_,U,d,E,x,M,m,B,S=new Int32Array(16),k=new Int32Array(16),K=r[0],Y=r[1],L=r[2],T=r[3],z=r[4],R=r[5],P=r[6],N=r[7],O=t[0],C=t[1],F=t[2],I=t[3],Z=t[4],G=t[5],q=t[6],D=t[7],V=0;128<=e;){for(_=0;_<16;_++)U=8*_+V,S[_]=n[U+0]<<24|n[U+1]<<16|n[U+2]<<8|n[U+3],k[_]=n[U+4]<<24|n[U+5]<<16|n[U+6]<<8|n[U+7];for(_=0;_<80;_++)if(o=Y,i=L,h=T,c=C,y=F,l=I,x=65535&(E=D),M=E>>>16,m=65535&(d=N),B=d>>>16,x+=65535&(E=((w=Z)>>>14|(a=z)<<18)^(Z>>>18|z<<14)^(z>>>9|Z<<23)),M+=E>>>16,m+=65535&(d=(z>>>14|Z<<18)^(z>>>18|Z<<14)^(Z>>>9|z<<23)),B+=d>>>16,x+=65535&(E=Z&(v=G)^~Z&(p=q)),M+=E>>>16,m+=65535&(d=z&(f=R)^~z&(s=P)),B+=d>>>16,d=J[2*_],x+=65535&(E=J[2*_+1]),M+=E>>>16,m+=65535&d,B+=d>>>16,d=S[_%16],M+=(E=k[_%16])>>>16,m+=65535&d,B+=d>>>16,m+=(M+=(x+=65535&E)>>>16)>>>16,x=65535&(E=A=65535&x|M<<16),M=E>>>16,m=65535&(d=g=65535&m|(B+=m>>>16)<<16),B=d>>>16,x+=65535&(E=(O>>>28|K<<4)^(K>>>2|O<<30)^(K>>>7|O<<25)),M+=E>>>16,m+=65535&(d=(K>>>28|O<<4)^(O>>>2|K<<30)^(O>>>7|K<<25)),B+=d>>>16,M+=(E=O&C^O&F^C&F)>>>16,m+=65535&(d=K&Y^K&L^Y&L),B+=d>>>16,u=65535&(m+=(M+=(x+=65535&E)>>>16)>>>16)|(B+=m>>>16)<<16,b=65535&x|M<<16,x=65535&(E=l),M=E>>>16,m=65535&(d=h),B=d>>>16,M+=(E=A)>>>16,m+=65535&(d=g),B+=d>>>16,Y=K,L=o,T=i,z=h=65535&(m+=(M+=(x+=65535&E)>>>16)>>>16)|(B+=m>>>16)<<16,R=a,P=f,N=s,K=u,C=O,F=c,I=y,Z=l=65535&x|M<<16,G=w,q=v,D=p,O=b,_%16==15)for(U=0;U<16;U++)d=S[U],x=65535&(E=k[U]),M=E>>>16,m=65535&d,B=d>>>16,d=S[(U+9)%16],x+=65535&(E=k[(U+9)%16]),M+=E>>>16,m+=65535&d,B+=d>>>16,g=S[(U+1)%16],x+=65535&(E=((A=k[(U+1)%16])>>>1|g<<31)^(A>>>8|g<<24)^(A>>>7|g<<25)),M+=E>>>16,m+=65535&(d=(g>>>1|A<<31)^(g>>>8|A<<24)^g>>>7),B+=d>>>16,g=S[(U+14)%16],M+=(E=((A=k[(U+14)%16])>>>19|g<<13)^(g>>>29|A<<3)^(A>>>6|g<<26))>>>16,m+=65535&(d=(g>>>19|A<<13)^(A>>>29|g<<3)^g>>>6),B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,S[U]=65535&m|B<<16,k[U]=65535&x|M<<16;x=65535&(E=O),M=E>>>16,m=65535&(d=K),B=d>>>16,d=r[0],M+=(E=t[0])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[0]=K=65535&m|B<<16,t[0]=O=65535&x|M<<16,x=65535&(E=C),M=E>>>16,m=65535&(d=Y),B=d>>>16,d=r[1],M+=(E=t[1])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[1]=Y=65535&m|B<<16,t[1]=C=65535&x|M<<16,x=65535&(E=F),M=E>>>16,m=65535&(d=L),B=d>>>16,d=r[2],M+=(E=t[2])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[2]=L=65535&m|B<<16,t[2]=F=65535&x|M<<16,x=65535&(E=I),M=E>>>16,m=65535&(d=T),B=d>>>16,d=r[3],M+=(E=t[3])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[3]=T=65535&m|B<<16,t[3]=I=65535&x|M<<16,x=65535&(E=Z),M=E>>>16,m=65535&(d=z),B=d>>>16,d=r[4],M+=(E=t[4])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[4]=z=65535&m|B<<16,t[4]=Z=65535&x|M<<16,x=65535&(E=G),M=E>>>16,m=65535&(d=R),B=d>>>16,d=r[5],M+=(E=t[5])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[5]=R=65535&m|B<<16,t[5]=G=65535&x|M<<16,x=65535&(E=q),M=E>>>16,m=65535&(d=P),B=d>>>16,d=r[6],M+=(E=t[6])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[6]=P=65535&m|B<<16,t[6]=q=65535&x|M<<16,x=65535&(E=D),M=E>>>16,m=65535&(d=N),B=d>>>16,d=r[7],M+=(E=t[7])>>>16,m+=65535&d,B+=d>>>16,B+=(m+=(M+=(x+=65535&E)>>>16)>>>16)>>>16,r[7]=N=65535&m|B<<16,t[7]=D=65535&x|M<<16,V+=128,e-=128}return e}function W(r,t,n){var e,o=new Int32Array(8),i=new Int32Array(8),h=new Uint8Array(256),a=n;for(o[0]=1779033703,o[1]=3144134277,o[2]=1013904242,o[3]=2773480762,o[4]=1359893119,o[5]=2600822924,o[6]=528734635,o[7]=1541459225,i[0]=4089235720,i[1]=2227873595,i[2]=4271175723,i[3]=1595750129,i[4]=2917565137,i[5]=725511199,i[6]=4215389547,i[7]=327033209,Q(o,i,t,n),n%=128,e=0;e<n;e++)h[e]=t[a-n+e];for(h[n]=128,h[(n=256-128*(n<112?1:0))-9]=0,f(h,n-8,a/536870912|0,a<<3),Q(o,i,h,n),e=0;e<8;e++)f(r,8*e,o[e],i[e]);return 0}function $(r,t){var n=v(),e=v(),o=v(),i=v(),h=v(),a=v(),f=v(),s=v(),u=v();C(n,r[1],r[0]),C(u,t[1],t[0]),F(n,n,u),O(e,r[0],r[1]),O(u,t[0],t[1]),F(e,e,u),F(o,r[3],t[3]),F(o,o,y),F(i,r[2],t[2]),O(i,i,i),C(h,e,n),C(a,i,o),O(f,i,o),O(s,e,n),F(r[0],h,a),F(r[1],s,f),F(r[2],f,a),F(r[3],h,s)}function rr(r,t,n){var e;for(e=0;e<4;e++)T(r[e],t[e],n)}function tr(r,t){var n=v(),e=v(),o=v();Z(o,t[2]),F(n,t[0],o),F(e,t[1],o),z(r,e),r[31]^=P(n)<<7}function nr(r,t,n){var e,o;for(Y(r[0],s),Y(r[1],u),Y(r[2],u),Y(r[3],s),o=255;0<=o;--o)rr(r,t,e=n[o/8|0]>>(7&o)&1),$(t,r),$(r,r),rr(r,t,e)}function er(r,t){var n=[v(),v(),v(),v()];Y(n[0],e),Y(n[1],a),Y(n[2],u),F(n[3],e,a),nr(r,n,t)}function or(r,t,n){var e,o=new Uint8Array(64),i=[v(),v(),v(),v()];for(n||h(t,32),W(o,t,32),o[0]&=248,o[31]&=127,o[31]|=64,er(i,o),tr(r,i),e=0;e<32;e++)t[e+32]=r[e];return 0}var ir=new Float64Array([237,211,245,92,26,99,18,88,214,156,247,162,222,249,222,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16]);function hr(r,t){var n,e,o,i;for(e=63;32<=e;--e){for(n=0,o=e-32,i=e-12;o<i;++o)t[o]+=n-16*t[e]*ir[o-(e-32)],n=Math.floor((t[o]+128)/256),t[o]-=256*n;t[o]+=n,t[e]=0}for(o=n=0;o<32;o++)t[o]+=n-(t[31]>>4)*ir[o],n=t[o]>>8,t[o]&=255;for(o=0;o<32;o++)t[o]-=n*ir[o];for(e=0;e<32;e++)t[e+1]+=t[e]>>8,r[e]=255&t[e]}function ar(r){var t,n=new Float64Array(64);for(t=0;t<64;t++)n[t]=r[t];for(t=0;t<64;t++)r[t]=0;hr(r,n)}function fr(r,t,n,e){var o,i,h=new Uint8Array(64),a=new Uint8Array(64),f=new Uint8Array(64),s=new Float64Array(64),u=[v(),v(),v(),v()];W(h,e,32),h[0]&=248,h[31]&=127,h[31]|=64;var c=n+64;for(o=0;o<n;o++)r[64+o]=t[o];for(o=0;o<32;o++)r[32+o]=h[32+o];for(W(f,r.subarray(32),n+32),ar(f),er(u,f),tr(r,u),o=32;o<64;o++)r[o]=e[o];for(W(a,r,n+64),ar(a),o=0;o<64;o++)s[o]=0;for(o=0;o<32;o++)s[o]=f[o];for(o=0;o<32;o++)for(i=0;i<32;i++)s[o+i]+=a[o]*h[i];return hr(r.subarray(32),s),c}function sr(r,t,n,e){var o,i=new Uint8Array(32),h=new Uint8Array(64),a=[v(),v(),v(),v()],f=[v(),v(),v(),v()];if(n<64)return-1;if(function(r,t){var n=v(),e=v(),o=v(),i=v(),h=v(),a=v(),f=v();if(Y(r[2],u),N(r[1],t),I(o,r[1]),F(i,o,c),C(o,o,r[2]),O(i,r[2],i),I(h,i),I(a,h),F(f,a,h),F(n,f,o),F(n,n,i),G(n,n),F(n,n,o),F(n,n,i),F(n,n,i),F(r[0],n,i),I(e,r[0]),F(e,e,i),R(e,o)&&F(r[0],r[0],l),I(e,r[0]),F(e,e,i),R(e,o))return 1;P(r[0])===t[31]>>7&&C(r[0],s,r[0]),F(r[3],r[0],r[1])}(f,e))return-1;for(o=0;o<n;o++)r[o]=t[o];for(o=0;o<32;o++)r[o+32]=e[o];if(W(h,r,n),ar(h),nr(a,f,h),er(f,t.subarray(32)),$(a,f),tr(i,a),n-=64,g(t,0,i,0)){for(o=0;o<n;o++)r[o]=0;return-1}for(o=0;o<n;o++)r[o]=t[o+64];return n}function ur(r,t){if(32!==r.length)throw new Error("bad key size");if(24!==t.length)throw new Error("bad nonce size")}function cr(){for(var r=0;r<arguments.length;r++)if(!(arguments[r]instanceof Uint8Array))throw new TypeError("unexpected type, use Uint8Array")}function yr(r){for(var t=0;t<r.length;t++)r[t]=0}i.lowlevel={crypto_core_hsalsa20:_,crypto_stream_xor:M,crypto_stream:x,crypto_stream_salsa20_xor:d,crypto_stream_salsa20:E,crypto_onetimeauth:B,crypto_onetimeauth_verify:S,crypto_verify_16:b,crypto_verify_32:g,crypto_secretbox:k,crypto_secretbox_open:K,crypto_scalarmult:q,crypto_scalarmult_base:D,crypto_box_beforenm:X,crypto_box_afternm:j,crypto_box:function(r,t,n,e,o,i){var h=new Uint8Array(32);return X(h,o,i),j(r,t,n,e,h)},crypto_box_open:function(r,t,n,e,o,i){var h=new Uint8Array(32);return X(h,o,i),H(r,t,n,e,h)},crypto_box_keypair:V,crypto_hash:W,crypto_sign:fr,crypto_sign_keypair:or,crypto_sign_open:sr,crypto_secretbox_KEYBYTES:32,crypto_secretbox_NONCEBYTES:24,crypto_secretbox_ZEROBYTES:32,crypto_secretbox_BOXZEROBYTES:16,crypto_scalarmult_BYTES:32,crypto_scalarmult_SCALARBYTES:32,crypto_box_PUBLICKEYBYTES:32,crypto_box_SECRETKEYBYTES:32,crypto_box_BEFORENMBYTES:32,crypto_box_NONCEBYTES:24,crypto_box_ZEROBYTES:32,crypto_box_BOXZEROBYTES:16,crypto_sign_BYTES:64,crypto_sign_PUBLICKEYBYTES:32,crypto_sign_SECRETKEYBYTES:64,crypto_sign_SEEDBYTES:32,crypto_hash_BYTES:64,gf:v,D:c,L:ir,pack25519:z,unpack25519:N,M:F,A:O,S:I,Z:C,pow2523:G,add:$,set25519:Y,modL:hr,scalarmult:nr,scalarbase:er},i.randomBytes=function(r){var t=new Uint8Array(r);return h(t,r),t},i.secretbox=function(r,t,n){cr(r,t,n),ur(n,t);for(var e=new Uint8Array(32+r.length),o=new Uint8Array(e.length),i=0;i<r.length;i++)e[i+32]=r[i];return k(o,e,e.length,t,n),o.subarray(16)},i.secretbox.open=function(r,t,n){cr(r,t,n),ur(n,t);for(var e=new Uint8Array(16+r.length),o=new Uint8Array(e.length),i=0;i<r.length;i++)e[i+16]=r[i];return e.length<32||0!==K(o,e,e.length,t,n)?null:o.subarray(32)},i.secretbox.keyLength=32,i.secretbox.nonceLength=24,i.secretbox.overheadLength=16,i.scalarMult=function(r,t){if(cr(r,t),32!==r.length)throw new Error("bad n size");if(32!==t.length)throw new Error("bad p size");var n=new Uint8Array(32);return q(n,r,t),n},i.scalarMult.base=function(r){if(cr(r),32!==r.length)throw new Error("bad n size");var t=new Uint8Array(32);return D(t,r),t},i.scalarMult.scalarLength=32,i.scalarMult.groupElementLength=32,i.box=function(r,t,n,e){var o=i.box.before(n,e);return i.secretbox(r,t,o)},i.box.before=function(r,t){cr(r,t),function(r,t){if(32!==r.length)throw new Error("bad public key size");if(32!==t.length)throw new Error("bad secret key size")}(r,t);var n=new Uint8Array(32);return X(n,r,t),n},i.box.after=i.secretbox,i.box.open=function(r,t,n,e){var o=i.box.before(n,e);return i.secretbox.open(r,t,o)},i.box.open.after=i.secretbox.open,i.box.keyPair=function(){var r=new Uint8Array(32),t=new Uint8Array(32);return V(r,t),{publicKey:r,secretKey:t}},i.box.keyPair.fromSecretKey=function(r){if(cr(r),32!==r.length)throw new Error("bad secret key size");var t=new Uint8Array(32);return D(t,r),{publicKey:t,secretKey:new Uint8Array(r)}},i.box.publicKeyLength=32,i.box.secretKeyLength=32,i.box.sharedKeyLength=32,i.box.nonceLength=24,i.box.overheadLength=i.secretbox.overheadLength,i.sign=function(r,t){if(cr(r,t),64!==t.length)throw new Error("bad secret key size");var n=new Uint8Array(64+r.length);return fr(n,r,r.length,t),n},i.sign.open=function(r,t){if(cr(r,t),32!==t.length)throw new Error("bad public key size");var n=new Uint8Array(r.length),e=sr(n,r,r.length,t);if(e<0)return null;for(var o=new Uint8Array(e),i=0;i<o.length;i++)o[i]=n[i];return o},i.sign.detached=function(r,t){for(var n=i.sign(r,t),e=new Uint8Array(64),o=0;o<e.length;o++)e[o]=n[o];return e},i.sign.detached.verify=function(r,t,n){if(cr(r,t,n),64!==t.length)throw new Error("bad signature size");if(32!==n.length)throw new Error("bad public key size");var e,o=new Uint8Array(64+r.length),i=new Uint8Array(64+r.length);for(e=0;e<64;e++)o[e]=t[e];for(e=0;e<r.length;e++)o[e+64]=r[e];return 0<=sr(i,o,o.length,n)},i.sign.keyPair=function(){var r=new Uint8Array(32),t=new Uint8Array(64);return or(r,t),{publicKey:r,secretKey:t}},i.sign.keyPair.fromSecretKey=function(r){if(cr(r),64!==r.length)throw new Error("bad secret key size");for(var t=new Uint8Array(32),n=0;n<t.length;n++)t[n]=r[32+n];return{publicKey:t,secretKey:new Uint8Array(r)}},i.sign.keyPair.fromSeed=function(r){if(cr(r),32!==r.length)throw new Error("bad seed size");for(var t=new Uint8Array(32),n=new Uint8Array(64),e=0;e<32;e++)n[e]=r[e];return or(t,n,!0),{publicKey:t,secretKey:n}},i.sign.publicKeyLength=32,i.sign.secretKeyLength=64,i.sign.seedLength=32,i.sign.signatureLength=64,i.hash=function(r){cr(r);var t=new Uint8Array(64);return W(t,r,r.length),t},i.hash.hashLength=64,i.verify=function(r,t){return cr(r,t),0!==r.length&&0!==t.length&&(r.length===t.length&&0===w(r,0,t,0,r.length))},i.setPRNG=function(r){h=r},function(){var o="undefined"!=typeof self?self.crypto||self.msCrypto:null;if(o&&o.getRandomValues){i.setPRNG(function(r,t){var n,e=new Uint8Array(t);for(n=0;n<t;n+=65536)o.getRandomValues(e.subarray(n,n+Math.min(t-n,65536)));for(n=0;n<t;n++)r[n]=e[n];yr(e)})}else"undefined"!=typeof require&&(o=require("crypto"))&&o.randomBytes&&i.setPRNG(function(r,t){var n,e=o.randomBytes(t);for(n=0;n<t;n++)r[n]=e[n];yr(e)})}()}("undefined"!=typeof module&&module.exports?module.exports:self.nacl=self.nacl||{});
+//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '<\/tr>';
+      }
+
+      qrHtml += '<\/tbody>';
+      qrHtml += '<\/table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '<\/title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '<\/description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '<\/svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(col * cellSize, row * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+</script>
 <script>(()=>{
 const BRAND={"name": "BR REWIND", "badge": "BR", "word": "REWIND", "sub": "你自己說的", "tag": "重溫青春，順便追究責任。", "line": "Br對話紀錄 2022 — 2026", "credit": "Dantoz × Claude × ChatGPT", "made": "遊戲設計 2027/01"};
 /* ═══════ 連線：內容先用房間鑰匙加密，再經免費公共 MQTT 中繼站轉送 ═══════
@@ -98,6 +2416,15 @@ function room(secret,chans,onMsg,onLink){const K=derive(secret,'key'),base='brn/
   const R=RELAYS.map(u=>mqtt(u,chans.map(c=>base+c),(t,p,ret)=>{if(!p.length)return;const o=open(K,p);if(!o||!o.m||seen.has(o.m))return;seen.add(o.m);if(seen.size>4000)seen.delete(seen.values().next().value);onMsg(t.slice(base.length),o,ret)},()=>{const r=R.filter(x=>x.up());for(const c in keep)r.forEach(x=>{if(!x.had){x.pub(base+c,keep[c],true)}});R.forEach(x=>x.had=x.up());onLink?.(r.length)}));
   return{send(c,o,hold){const u=seal(K,{...o,m:rid(6)});if(hold)keep[c]=u;R.forEach(x=>x.pub(base+c,u,hold))},up:()=>R.filter(x=>x.up()).length,kick(){R.forEach(x=>x.kick())},clear(c){delete keep[c];R.forEach(x=>x.pub(base+c,new Uint8Array(0),true))},close(){R.forEach(x=>x.close())}}}
 return{room,rid,pub,derive,seal,open,boxTo,boxOpen,b64,ub64,keys(){const k=nacl.box.keyPair();return{p:b64(k.publicKey),s:b64(k.secretKey)}}}})();
+
+/* ═══════ 玩家頁和遊戲畫面共用：QR Code、登出 ═══════ */
+function qr(s){const q=qrcode(0,'M');q.addData(s);q.make();const n=q.getModuleCount();let d='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x+3} ${y+3}h1v1h-1z`;return `<svg class="qr" viewBox="0 0 ${n+6} ${n+6}" shape-rendering="crispEdges" role="img" aria-label="QR Code"><rect width="${n+6}" height="${n+6}" fill="#fff"/><path d="${d}" fill="#1B1420"/></svg>`}
+/* 登出：忘掉這台記住的密碼和身分。莊家的進度、設定、玩過紀錄用莊家鑰匙鎖成一包留在這台，
+   再用莊家密碼登入才解得開，所以登出之後就算有人翻這台的儲存空間也看不到內容。 */
+const LOCKER={
+  lock(hk){const L=localStorage,o={};for(let i=0;i<L.length;i++){const k=L.key(i);if(/^brk_/.test(k)||k==='brn_gs')o[k]=L.getItem(k)}if(!Object.keys(o).length)return;const b=NET.b64(NET.seal(NET.ub64(hk),o));for(const k in o)L.removeItem(k);try{L.setItem('brn_keep',b)}catch(e){for(const k in o)try{L.setItem(k,o[k])}catch(e){}}},
+  unlock(hk){const L=localStorage,b=L.getItem('brn_keep');if(!b)return;const o=NET.open(NET.ub64(hk),NET.ub64(b));if(!o)return;L.removeItem('brn_keep');for(const k in o)try{L.setItem(k,o[k])}catch(e){}},
+  forget(hk){if(hk)LOCKER.lock(hk);for(const k of ['g','ad','am','gs','me','v','kp'])if(k!=='gs'||hk)localStorage.removeItem('brn_'+k)}};
 /* ═══════ 手機頁：輸入密碼 → 選自己是誰 → 作答。管理員密碼 → 莊家（控場權限，不綁定是誰） ═══════
    網址 # 後面有一把隨機鑰匙，和密碼合在一起才解得開。只有網址或只有密碼都沒用，
    公開的檔案裡也只有加密後的內容。 */
@@ -115,12 +2442,17 @@ async function stretch(pw){const te=new TextEncoder,k=await crypto.subtle.import
 function unlock(D){const a=NET.open(D.slice(32),NET.ub64(V.admin));if(a){LS.set('ad',a);return enterAdmin(a)}const g=NET.open(D.slice(0,32),NET.ub64(V.gen));if(g){LS.set('g',g.g);return enterPlayer(g.g)}return false}
 const roster=g=>NET.open(NET.ub64(g),NET.ub64(V.cast));
 async function tryPw(pw){if(!crypto.subtle)return'這個瀏覽器打不開，請用 Safari 或 Chrome 開啟';if(!norm(pw))return'請輸入密碼';return unlock(await stretch(pw))?'':'密碼不對，再檢查一次'}
-function vGate(err='',busy=0){mode='gate';paint(`<section class="gate">${BRL}<p class="slo">${BRAND.tag}</p><p class="yr">${BRAND.line}</p><form id="f"><input id="pw" type="text" inputmode="email" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="密碼" aria-label="密碼" ${busy?'disabled':''}><button class="go" ${busy?'disabled':''}>${busy?'開門中':'進場'}</button></form><p class="err" role="alert">${esc(err)}</p><footer class="by"><b>${BRAND.credit}</b><span>${BRAND.made}</span></footer></section>`);
-  const f=$('#f');f.onsubmit=async e=>{e.preventDefault();const v=$('#pw').value;vGate('',1);const m=await tryPw(v);if(m){vGate(m);$('#pw').value=v;$('#pw').focus()}}}
+function vGate(err='',busy=0){mode='gate';paint(`<section class="gate q"><div class="gl">${BRL}<p class="slo">${BRAND.tag}</p><p class="yr">${BRAND.line}</p><form id="f"><input id="pw" type="text" inputmode="email" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="密碼" aria-label="密碼" ${busy?'disabled':''}><button class="go" ${busy?'disabled':''}>${busy?'開門中':'進場'}</button></form><p class="err" role="alert">${esc(err)}</p></div>${QRC}<footer class="by"><b>${BRAND.credit}</b><span>${BRAND.made}</span></footer></section>`);
+  const f=$('#f');f.onsubmit=async e=>{e.preventDefault();const v=$('#pw').value;vGate('',1);const m=await tryPw(v);if(m){vGate(m);$('#pw').value=v;$('#pw').focus()}};if(!busy&&!err&&matchMedia('(pointer:fine)').matches)$('#pw').focus()}
+/* QR Code 用這台現在的完整網址當場畫出來，公開的檔案裡沒有網址鑰匙。掃了一樣要輸入密碼 */
+const QRC=LK?`<button class="qrc" data-a="qbig" aria-label="放大 QR Code">${qr(LINK)}<span><b>掃碼一起玩</b><small>掃了開到同一個網址，一樣要輸入密碼</small></span></button>`:'';
+/* 蓋在最上面的小視窗，不會被底下的畫面更新洗掉 */
+function sheet(h,c=''){shut();const d=document.createElement('div');d.className='sht '+c;d.innerHTML=`<div role="dialog" aria-modal="true">${h}</div>`;d.onclick=e=>{if(e.target===d)shut()};document.body.append(d);d.querySelector('button')?.focus({preventScroll:true})}
+const shut=()=>$('.sht')?.remove();addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
 const BRL=`<div class="brl"><div><i>${BRAND.badge}</i><h1>${BRAND.word}</h1></div><h2><svg viewBox="0 0 150 80" aria-hidden="true"><path d="M70 8v64L10 40zM138 8v64L78 40z" fill="currentColor" stroke="#1B1420" stroke-width="8" stroke-linejoin="round"/></svg>${BRAND.sub}</h2></div>`;
 
 /* ─── 共用 ─── */
-function paint(h){if(h===view)return;view=h;const y=$('.chat')?.scrollTop,old=$$('.chat .b').length,m=$('main')?.scrollTop;app.innerHTML=h;const c=$('.chat');if(c){const n=$$('.chat .b').length;c.scrollTop=n!==old?1e6:y??1e6}if(m&&$('main'))$('main').scrollTop=m}
+function paint(h){if(h===view)return;view=h;app.classList.toggle('gt',mode==='gate');const y=$('.chat')?.scrollTop,old=$$('.chat .b').length,m=$('main')?.scrollTop;app.innerHTML=h;const c=$('.chat');if(c){const n=$$('.chat .b').length;c.scrollTop=n!==old?1e6:y??1e6}if(m&&$('main'))$('main').scrollTop=m}
 const ava=(n,c='')=>{const x=R?.cast[n];if(x)return `<i class="av ${c}" style="background:${esc(x.bg)}"><svg viewBox="0 0 100 100">${x.svg}</svg></i>`;if(n==='？？？'||n==='一位受害者')return `<i class="av q ${c}">?</i>`;let h=0;for(const k of String(n))h=(h*31+k.codePointAt(0))%997;return `<i class="av t ${c}" style="background:${['#FF9F43','#8FD3FF','#FF6F91','#2EC4B6','#B388FF','#FFD23F'][h%6]}">${esc([...String(n)].slice(-1)[0]||'?')}</i>`};
 const mk=x=>esc(x).replace(/\u0001/g,'<span class="bk" aria-label="被遮住的字"></span>').replace(/\u0002/g,'<mark>').replace(/\u0003/g,'</mark>').replace(/\u0004/g,'<span class="ik">').replace(/\u0005/g,'</span>');
 const col=c=>/^#[0-9a-f]{3,8}$/i.test(c)?c:'#FFC629';
@@ -133,28 +2465,32 @@ let wl=null;async function awake(){try{if(!wl||wl.released)wl=await navigator.wa
 function connect(g,chans){net?.close();net=NET.room(g,chans,onMsg,n=>{if(n&&!up)upAt=Date.now();up=n;draw()});}
 /* 進度：只有管理員密碼算得出來的鑰匙才解得開 */
 const newer=(a,b)=>!a?b:!b?a:a.gid===b.gid?(b.rev>a.rev?b:a):b.at>a.at?b:a;
-function onMsg(ch,o,ret){if(ch==='g'){const s=AD&&NET.open(NET.ub64(AD.hk),NET.ub64(o.b||''));if(s?.v===1){GS=newer(GS,s);if(GS===s)LS.set('gs',s);draw()}return}if(ch==='c'){if(mode!=='remote')return;const c=NET.open(NET.ub64(AD.hk),NET.ub64(o.b||''));if(c&&(!CT||c.e>CT.e||c.e===CT.e&&c.q>CT.q)){CT=c;if(c.k2&&c.k2!==K2){K2=c.k2;k2=NET.ub64(K2);unz()}draw()}return}
+function onMsg(ch,o,ret){if(mode==='gone')return;if(ch==='g'){const s=AD&&NET.open(NET.ub64(AD.hk),NET.ub64(o.b||''));if(s?.v===1){GS=newer(GS,s);if(GS===s)LS.set('gs',s);draw()}return}if(ch==='c'){if(mode!=='remote')return;const c=NET.open(NET.ub64(AD.hk),NET.ub64(o.b||''));if(c&&(!CT||c.e>CT.e||c.e===CT.e&&c.q>CT.q)){CT=c;if(c.k2&&c.k2!==K2){K2=c.k2;k2=NET.ub64(K2);unz()}draw()}return}
   if(o.t==='hb'){if(!ST||o.e>=ST.e){AE=Math.max(AE,o.e);const was=live();hb=Date.now();if(!was)draw()}if(ST&&(o.e>ST.e||o.q>ST.q+1)&&mode==='play')hello(1);return}
   if(o.t!=='s'||!Array.isArray(o.T)||!Array.isArray(o.P))return;if(ST&&(o.e<ST.e||o.e===ST.e&&o.q<=ST.q))return;const was=ST;ST=o;if(mode==='play'||mode==='remote'?o.e!==was?.e||Date.now()-born>4000:!ret)hb=Date.now();
-  if(mode==='play'){const p=me();if(p?.z&&p.z!==K2){const k=NET.boxOpen(KP.s,p.z);if(k){K2=p.z;k2=k}}}unz();sync();draw()}
+  if(mode==='play'){const p=me();if(p?.z&&p.z!==K2){const k=NET.boxOpen(KP.s,p.z);if(k){K2=p.z;k2=k}}}settle();unz();sync();draw()}
 /* 莊家代選或清掉我的答案 */
 function sync(){const p=me(),q=Z.Q?.k;if(!p||!q||ST.ph!=='ask')return;const v=voteOf();if(p.cx&&v&&v.n<=p.cx){mine.P=null;LS.del('v')}if(p.fx&&p.got>(voteOf()?.n||0)){const k=NET.boxOpen(KP.s,p.fx);if(k){mine.P={qk:q,k:k[0],n:p.got,at:Date.now(),h:1};LS.set('v',mine.P)}}}
 function unz(){Z=(k2&&ST?.z&&NET.open(k2,NET.ub64(ST.z)))||{}}
 const myId=()=>ME&&NET.pub(ME.id),me=()=>ST?.P.find(p=>p.i===myId());
 const say=o=>net?.send('u',{id:ME.id,...o}),hello=w=>say({t:'hi',...(w?{w:1}:{})});
 const joined=()=>{const p=me();return p&&p.n===ME?.n};
+/* 換角色：選好新的、莊家那邊也收到了才算換成，在那之前原本的位子都留著 */
+let was0=null;const settle=()=>{if(was0&&ME.n&&joined()){was0=null;mine={};LS.del('v');LS.set('me',ME)}};
 const ensureMe=()=>{if(!ME){ME={id:NET.rid(12),n:''};LS.set('me',ME)}};
 /* 座位：被莊家請走就回到選人；莊家換裝置或重來時自動重新入座 */
 function seated(){if(ME.n&&!joined()&&ST?.no?.[myId()])bye=ST.no[myId()];if(ME.n&&!bye&&!joined()&&ST&&live()&&ME.was===ST.e){bye='x';ME.n='';ME.was=0;LS.set('me',ME)}if(ME.n&&joined()&&ME.was!==ST.e){ME.was=ST.e;LS.set('me',ME)}return!!ME.n&&!bye&&joined()}
-setInterval(()=>{if(!['play','remote'].includes(mode)||!ME?.n||!net)return;if(joined())hello();else if(ST&&!bye)join()},4500);
+setInterval(()=>{if(!['play','remote'].includes(mode)||!net)return;if(was0)net.send('u',{id:was0.id,t:'hi'});if(!ME?.n)return;if(joined())hello();else if(ST&&!bye)join()},4500);
 
 /* ─── 玩家 ─── */
 function enterPlayer(g){R=roster(g);if(!R){LS.del('g');return false}mode='play';ensureMe();connect(g,['s']);draw();return true}
-function join(){say({t:'j',n:ME.n,pk:KP.p,ti:ME.ti})}
-function pick(n){n=n.trim().slice(0,6);if(!n)return;ME={id:ME.id,n};bye='';LS.set('me',ME);join();awake();draw();setTimeout(()=>{if(!joined()&&ME.n===n)join()},1200)}
-let oth=0;function vWho(){const taken=new Map((ST?.P||[]).filter(p=>p.on&&!p.np).map(p=>[p.n,p]));const no=ST?.no?.[myId()];return `<section class="who"><h1>你是誰？</h1><p>${no?`<b class="err">${esc(no)}</b>`:live()?'選自己，今晚說過的話自己負責。':'莊家還沒上線，可以先選好等。'}</p><div class="cast">${Object.keys(R.cast).filter(n=>!(R.no||[]).includes(n)).map(n=>{const t=taken.get(n);return `<button data-a="pick" data-n="${esc(n)}" ${t&&t.i!==myId()?'disabled':''}>${ava(n,'lg')}<b>${esc(n)}</b>${t&&t.i!==myId()?'<small>已加入</small>':''}</button>`}).join('')}${oth?'':'<button data-a="oth" class="plus"><i class="av lg">＋</i><b>自己打名字</b></button>'}</div>${oth?'<form id="oth"><input id="on" maxlength="6" placeholder="你的名字" aria-label="自己打名字"><button class="go sm">加入</button></form>':''}</section>`}
+function join(){say({t:'j',n:ME.n,pk:KP.p,ti:ME.ti,...(was0?{w0:was0.id}:{})})}
+function pick(n){n=n.trim().slice(0,6);if(!n)return;if(was0?.n===n)return A.stay();ME={id:NET.rid(12),n};bye='';if(!was0)LS.set('me',ME);join();awake();draw();setTimeout(()=>{if(!joined()&&ME.n===n)join()},1200)}
+let oth=0;function vWho(){const taken=new Map((ST?.P||[]).filter(p=>p.on&&!p.np).map(p=>[p.n,p]));const no=ST?.no?.[myId()],w=was0?.n,pts=ST?.kind==='solo'&&!['lobby','wait'].includes(ST.ph)?new Map(ST.T.map(t=>[t.n,t.p])):new Map,L=Object.keys(R.cast).filter(n=>!(R.no||[]).includes(n));return `<section class="who"><h1>${w?'要換成誰？':'你是誰？'}</h1><p>${no?`<b class="err">${esc(no)}</b>`:w?`${esc(w)} 的分數會留著，之後還可以選回來。`:live()?'選自己，今晚說過的話自己負責。':'莊家還沒上線，可以先選好等。'}</p>${w?`<button class="go sm alt stay" data-a="stay">不換了，繼續當 ${esc(w)}</button>`:''}<div class="cast">${[...L,...[...pts.keys()].filter(n=>!L.includes(n))].map(n=>{const t=taken.get(n),me_=n===w,x=!me_&&t&&t.i!==myId();return `<button data-a="pick" data-n="${esc(n)}" ${x?'disabled':''} class="${me_?'now':''}">${ava(n,'lg')}<b>${esc(n)}</b>${me_?'<small>現在是你</small>':x?'<small>已加入</small>':pts.has(n)?`<small>${pts.get(n)} 分</small>`:''}</button>`}).join('')}${oth?'':'<button data-a="oth" class="plus"><i class="av lg">＋</i><b>自己打名字</b></button>'}</div>${oth?'<form id="oth"><input id="on" maxlength="6" placeholder="你的名字" aria-label="自己打名字"><button class="go sm">加入</button></form>':''}${w?'':`<button class="lnk" data-a="outq">登出，換一組密碼</button>`}</section>`}
 const T_=()=>me()&&ST.T[me().ti],rank=()=>{const t=T_();return t?ST.T.filter(x=>x.p>t.p).length+1:0};
-function top_(){const t=T_(),p=me(),g=!['lobby','wait'].includes(ST?.ph);return `<header class="tp" style="--c:${col(t?.c)}">${ava(p.n,'sm')}<div><b>${esc(p.n)}</b>${ST.kind==='team'&&t?`<small>${esc(t.n)}</small>`:g&&t?ST.T.some(x=>x.p)?`<small>第 ${rank()} 名</small>`:'':''}</div>${g&&t?`<strong>${t.p}</strong>`:''}${AZ}<i class="net ${live()?'':'off'}" title="${live()?'已連線':'沒有連線'}"></i></header>`}
+function top_(){const t=T_(),p=me(),g=!['lobby','wait'].includes(ST?.ph);return `<header class="tp" style="--c:${col(t?.c)}"><button class="me" data-a="me" aria-label="${esc(p.n)}，換角色或登出">${ava(p.n,'sm')}<span><b>${esc(p.n)}</b>${ST.kind==='team'&&t?`<small>${esc(t.n)}</small>`:g&&t?ST.T.some(x=>x.p)?`<small>第 ${rank()} 名</small>`:'':''}</span>${CRT}</button>${g&&t?`<strong>${t.p}</strong>`:''}${AZ}<i class="net ${live()?'':'off'}" title="${live()?'已連線':'沒有連線'}"></i></header>`}
+const CRT='<svg class="crt" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ACC='<div class="acc"><button data-a="who">換角色</button><button data-a="outq">登出</button></div>';
 const AZ='<button class="az" data-a="az" aria-label="字放大或縮小">字<b>大</b></button>';
 const wait=(h,p)=>`<div class="wt"><h2>${h}</h2><p>${p}</p></div>`;
 const others=()=>`<div class="crew">${ST.P.map(p=>`<span class="${p.on?'':'off'}">${ava(p.n,'sm')}${esc(p.n)}</span>`).join('')}</div>`;
@@ -166,10 +2502,10 @@ function cards(){const t=T_();if(!ST.opt.cards||!t?.cd||Z.Q?.v==null)return'';co
   return `<div class="cds">${Object.entries(CN).filter(([k])=>t.cd[k]||u?.k===k).map(([k,[n,d]])=>`<button data-a="card" data-k="${k}" class="c-${k} ${u?.k===k?'on':''}" ${u&&u.k!==k?'disabled':''}><b>${n}</b><small>${u?.k===k?'使用中，再點收回':d}</small></button>`).join('')||''}</div>`}
 const qhead=q=>`<div class="qh" style="--c:${col(q.c)}"><p><b>${esc(q.cn)}</b><span>${esc(q.dt.length>24?q.dt.replace(/ \/ /g,'/'):q.dt)}</span>${q.v?`<strong>${q.v} 分</strong>`:'<strong>押分題</strong>'}</p><h3>${esc(q.t)}${q.ep?`<em>第 ${q.ep} 集</em>`:''}</h3></div>`;
 function play(){const ph=ST.ph,Q=Z.Q,X=Z.R,t=T_();
-  if(ph==='lobby'||ph==='wait'||!t&&ST.kind==='solo')return `<main class="mid">${wait(ph==='lobby'?`${esc(me().n)}，準備好了`:'等一下就輪到你','等莊家開始。手機先不要關掉畫面。')}${ST.kind==='team'?`<div class="tms"><h4>你的隊伍</h4>${ST.T.map((x,i)=>`<button data-a="team" data-i="${i}" class="${i===me().ti?'on':''}" style="--c:${col(x.c)}"><b>${esc(x.n)}</b><small>${ST.P.filter(p=>p.ti===i).map(p=>esc(p.n)).join('、')||'還沒有人'}</small></button>${i===me().ti&&ph==='lobby'?nameF(i):''}`).join('')}</div>`:others()}<button class="lnk" data-a="who">不是我，重新選</button></main>`;
-  if(ph==='board')return `<main>${(Z.bd||[]).some(c=>c.v.length)?`<div class="wt vv"><h2>想玩哪一格？</h2><p>點一格投票，可以改。開哪一格由莊家決定。</p></div>${tiles()}`:wait('全部開完了','等莊家進下一關。')}${table()}</main>`;
+  if(ph==='lobby'||ph==='wait'||!t&&ST.kind==='solo')return `<main class="mid">${wait(ph==='lobby'?`${esc(me().n)}，準備好了`:'等一下就輪到你','等莊家開始。不小心關掉也沒關係，重開同一個網址就會接回來。')}${ST.kind==='team'?`<div class="tms"><h4>你的隊伍</h4>${ST.T.map((x,i)=>`<button data-a="team" data-i="${i}" class="${i===me().ti?'on':''}" style="--c:${col(x.c)}"><b>${esc(x.n)}</b><small>${ST.P.filter(p=>p.ti===i).map(p=>esc(p.n)).join('、')||'還沒有人'}</small></button>${i===me().ti&&ph==='lobby'?nameF(i):''}`).join('')}</div>`:others()}${ACC}</main>`;
+  if(ph==='board')return `<main>${(Z.bd||[]).some(c=>c.v.length)?`<div class="wt vv"><h2>想玩哪一格？</h2><p>點一格投票，可以改。開哪一格由莊家決定。</p></div>${tiles()}`:wait('全部開完了','等莊家進下一關。')}${table()}${ACC}</main>`;
   if(ph==='bet'&&Z.B){const b=Z.B.b[me().ti];return `<main><div class="qh" style="--c:${col(Z.B.c)}"><p><b>${esc(Z.B.cn)}</b><strong>最後一捲</strong></p><h3>${esc(Z.B.t)}</h3></div><p class="tip">只看題名先押分。答對加多少，答錯就扣多少，最低扣到 0。${ST.kind==='team'?'同隊的人都能改，以最後按的為準。':''}</p><div class="bet">${Z.B.V[me().ti].map(([v,l])=>`<button data-a="bet" data-v="${v}" class="${b===v?'on':''}"><b>${l}</b><strong>${v}</strong></button>`).join('')}</div>${table()}</main>`}
-  if(ph==='final'){const r=rank();return `<main>${`<div class="end ${r===1?'win':''}">${ava(me().n,'xl')}<h2>${r===1?'本集冠軍':`第 ${r} 名`}</h2><p>${ST.kind==='team'?`你答對 ${me().ok} 題，${esc(t.n)} 拿到 ${t.p} 分`:`答對 ${t.ok} 題，拿到 ${t.p} 分`}</p></div>`}${table()}</main>${emo()}`}
+  if(ph==='final'){const r=rank();return `<main>${`<div class="end ${r===1?'win':''}">${ava(me().n,'xl')}<h2>${r===1?'本集冠軍':`第 ${r} 名`}</h2><p>${ST.kind==='team'?`你答對 ${me().ok} 題，${esc(t.n)} 拿到 ${t.p} 分`:`答對 ${t.ok} 題，拿到 ${t.p} 分`}</p></div>`}${table()}${ACC}</main>${emo()}`}
   if(!Q)return `<main>${wait('正在拿題目','稍等一下，畫面會自己出現。')}</main>`;
   if(ph==='intro')return `<main>${qhead(Q)}${Q.sp?`<div class="sp">${Q.sp==='x2'?'驚喜片段：這題分數兩倍':'翻盤片段：最後一名答對拿兩倍'}</div>`:''}${Q.pv?`<p class="pvb"><b>上集提要</b>${esc(Q.pv)}</p>`:''}<p class="wh">${esc(Q.wh)}</p></main>`;
   const hd=Q.hd?`<p class="hd">${esc(Q.hd)}</p>`:'';
@@ -188,18 +2524,20 @@ const nameF=i=>edT===i?`<form class="nf" id="nf"><input id="tn" maxlength="10" v
 function tiles(){const my=mine.T&&Date.now()-mine.T.at<4000?mine.T.i:me()?.tv??-1,mx=Math.max(1,...(Z.bd||[]).flatMap(c=>c.v.map(x=>x[3])));return `<div class="bt">${(Z.bd||[]).filter(c=>c.v.length).map(c=>`<div style="--c:${col(c.c)}"><b>${esc(c.n)}</b><p>${c.v.map(([i,v,lk,n,ep])=>`<button data-a="tv" data-i="${i}" class="${my===i?'on':''} ${n===mx&&n?'mx':''}" ${lk?'disabled':''} aria-pressed="${my===i}">${v}${n?`<small>${n} 票</small>`:lk?'<small>還沒解鎖</small>':ep?`<small>第 ${ep} 集</small>`:''}</button>`).join('')}</p></div>`).join('')}</div>`}
 
 /* ─── 莊家 ─── */
-function enterAdmin(a){AD=a;R=roster(a.g);if(!R){LS.del('ad');return false}mode='admin';ensureMe();GS=newer(LS.get('gs',null),(()=>{try{return JSON.parse(localStorage.getItem('brk_snap'))}catch(e){return null}})());connect(a.g,['s','c','g']);born=Date.now();if(LS.get('am','')==='remote')goRemote();else draw();return true}
+function enterAdmin(a){AD=a;R=roster(a.g);if(!R){LS.del('ad');return false}LOCKER.unlock(a.hk);mode='admin';ensureMe();GS=newer(LS.get('gs',null),(()=>{try{return JSON.parse(localStorage.getItem('brk_snap'))}catch(e){return null}})());connect(a.g,['s','c','g']);born=Date.now();if(LS.get('am','')==='remote')goRemote();else draw();return true}
 /* 還沒確定有沒有別台在播：連上之後等兩秒；收到舊狀態就多等一次心跳 */
 const probing=()=>!live()&&Date.now()-born<9000&&(!up||Date.now()-upAt<(ST?5200:2200));
 const left=s=>s?.S?s.S.board.filter(t=>!t.done).length:0,over=s=>!!s?.S&&(s.scr==='final'||!left(s)&&!(s.S.last&&!s.S.last.done));
 function when(t){const d=new Date(t),n=new Date,p=x=>String(x).padStart(2,'0');return `${d.toDateString()===n.toDateString()?'今天':`${d.getMonth()+1}/${d.getDate()}`} ${p(d.getHours())}:${p(d.getMinutes())}`}
-function vSave(s){const T=s.S?[...s.S.teams].sort((x,y)=>y.p-x.p):[];return `<div class="sv"><b>${over(s)?'上一場已經玩完':s.S?`上次玩到一半，還有 ${left(s)} 格沒開`:'上次停在等人加入'}</b>${T.length?`<p>${T.slice(0,4).map(x=>`<span style="--c:${col(x.c)}">${esc(x.n)} <i>${x.p}</i></span>`).join('')}</p>`:''}<small>${when(s.at)} 存的進度</small></div>`}
+function vSave(s){const T=s.S?[...s.S.teams].sort((x,y)=>y.p-x.p):[];return `<div class="sv"><b>${!s.S?'上次停在等人加入':left(s)?s.scr==='final'?`上一場停在結算，還有 ${left(s)} 格沒開`:`上次玩到一半，還有 ${left(s)} 格沒開`:over(s)?'上一場已經玩完':'上次只剩最後一捲'}</b>${T.length?`<p>${T.slice(0,4).map(x=>`<span style="--c:${col(x.c)}">${esc(x.n)} <i>${x.p}</i></span>`).join('')}</p>`:''}<small>${when(s.at)} 自動存的</small></div>`}
 const HI=c=>`<i class="av ${c}" style="background:#FFC629"><svg viewBox="0 0 100 100"><rect x="22" y="22" width="56" height="56" rx="13" fill="#F6EBD0" stroke="#1B1420" stroke-width="6"/><g fill="#1B1420"><circle cx="37" cy="37" r="5.5"/><circle cx="63" cy="37" r="5.5"/><circle cx="50" cy="50" r="5.5"/><circle cx="37" cy="63" r="5.5"/><circle cx="63" cy="63" r="5.5"/></g></svg></i>`;let LOPT={};const go_=(a,b,s,c='')=>`<button class="go ${c}" data-a="${a}"><b>${b}</b>${s?`<small>${s}</small>`:''}</button>`;
-function vAdmin(){const on=live(),hd=`${HI('xl')}<h1>莊家</h1>`,out='<button class="lnk" data-a="out">登出這台裝置</button>';
+const had=()=>GS&&!GS.nil?GS:null;
+function vAdmin(){const on=live(),G=had(),hd=`${HI('xl')}<h1>莊家</h1>`,out='<button class="lnk" data-a="outq">登出，換一組密碼</button>',rm='<button class="lnk" data-a="remote">這台只當遙控器</button>';
+  const fr=(a,b,c)=>sure==='new'?go_('fresh',b,'清掉之後不能復原','red'):go_('fresh',a,c,'alt');
   if(probing())return `<section class="adm">${hd}<p>正在看有沒有進行中的遊戲。</p></section>`;
-  if(on)return `<section class="adm">${hd}<p>遊戲正在另一台裝置上播。</p>${go_('remote','當遙控器','可以好幾支手機一起控制')}${sure==='take'?go_('take','確定換這台播？','原本那台會停下來，進度接著玩','red'):go_('take','換這台播遊戲畫面','','alt')}${out}</section>`;
-  if(GS&&!over(GS))return `<section class="adm">${hd}${vSave(GS)}${go_('cont','繼續上次',GS.S?'回到剛才的題目和分數':'回到等人加入的畫面')}${sure==='new'?go_('fresh','確定重新開始？','上次的分數會清掉，不能復原','red'):go_('fresh','重新開始','','alt')}<button class="lnk" data-a="remote">這台只當遙控器</button>${out}</section>`;
-  if(GS)return `<section class="adm">${hd}${vSave(GS)}${go_('fresh','開新的一場','接電視的電腦選這個')}${go_('cont','回到結算畫面','','alt')}<button class="lnk" data-a="remote">這台只當遙控器</button>${out}</section>`;
+  if(on)return `<section class="adm">${hd}<p>遊戲正在另一台裝置上播。</p>${go_('remote','當遙控器','可以好幾支手機一起控制')}${sure==='take'?go_('take','確定換這台播？','原本那台會停下來，進度接著玩','red'):go_('take','換這台播遊戲畫面','分數和題目都會帶過來','alt')}${out}</section>`;
+  if(G&&!over(G))return `<section class="adm">${hd}<p>不小心關掉網頁也沒關係，進度都有存。</p>${vSave(G)}${go_('cont','繼續上次',G.S?'題目、分數、玩家都回到剛才':'回到等人加入的畫面')}${G.S?fr('重新開始','確定重新開始？','分數和開過的格子會清掉，手機會自動接回來'):go_('fresh','重新設定','回到設定畫面','alt')}${rm}${out}</section>`;
+  if(G)return `<section class="adm">${hd}${vSave(G)}${sure==='new'?fr('','確定開新的一場？'):go_('fresh','開新的一場','上一場的結果會清掉，手機會自動接回來')}${go_('cont','回到結算畫面','分數還在'+(left(G)?'，也能回去把剩下的玩完':''),'alt')}${rm}${out}</section>`;
   return `<section class="adm">${hd}<p>${up?'還沒有任何一台在播遊戲畫面。':'連不上網路，請檢查後再試。'}</p>${go_('screen','播遊戲畫面',PHONE?'手機也能播，橫著看最大':'接電視的電腦選這個')}${go_('remote','當遙控器','拿在手上控制整場','alt')}${out}</section>`}
 /* 另一份題庫單獨加密，鑰匙從莊家鑰匙算出來，一般密碼算不出來。沒載到不擋遊戲 */
 async function loadSide(){for(let i=0;i<3;i++)try{const r=await fetch('extra.bin');if(!r.ok)throw 0;const u=new Uint8Array(await r.arrayBuffer()),k=nacl.hash(new TextEncoder().encode('side|'+AD.gk)).subarray(0,32),z=nacl.secretbox.open(u.subarray(24),u.subarray(0,24),k);if(!z)return null;return JSON.parse(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text())}catch(e){await new Promise(f=>setTimeout(f,400))}return null}
@@ -207,17 +2545,17 @@ async function loadGame(opt={}){mode='load';LOPT=opt;let tot=0,got=0;const bar=m
   try{const sd=loadSide(),r=await fetch('game.bin');if(!r.ok)throw Error('download');tot=V.size;const rd=r.body.getReader(),A=[];for(;;){const{done,value}=await rd.read();if(done)break;A.push(value);got+=value.length;bar(`${(got/1048576).toFixed(1)} / ${(tot/1048576).toFixed(1)} MB`)}
     const u=new Uint8Array(got);let o=0;for(const x of A){u.set(x,o);o+=x.length}await new Promise(f=>setTimeout(f,30));const z=nacl.secretbox.open(u.subarray(24),u.subarray(0,24),NET.ub64(AD.gk));if(!z)throw Error('key');
     const html=await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text();net.close();mode='gone';LS.del('am');window.BR_ROOM={secret:AD.g,link:LINK,host:R.host,hk:AD.hk,side:await sd,...opt,snap:GS,e0:Math.max(ST?.e||0,CT?.e||0,GS?.e||0,AE)};document.open();document.write(html);document.close()}
-  catch(e){mode='admin';paint(`<section class="gate"><h1>沒有載入成功</h1><p>${e.message==='key'?'遊戲檔更新過了，請重新整理後再輸入一次管理員密碼。':'檢查網路後再試一次。瀏覽器太舊也會打不開，請更新 Safari 或 Chrome。'}</p><button class="go" data-a="again">再試一次</button></section>`)}}
+  catch(e){mode='admin';paint(`<section class="gate"><h1>沒有載入成功</h1><p>${e.message==='key'?'遊戲檔更新過了，請重新整理後再輸入一次管理員密碼。':'檢查網路後再試一次。瀏覽器太舊也會打不開，請更新 Safari 或 Chrome。'}</p><button class="go" data-a="again">再試一次</button><button class="lnk" data-a="outq">登出，重新輸入密碼</button></section>`)}}
 const cmd=o=>net.send('u',{id:'H',t:'x',b:NET.b64(NET.seal(NET.ub64(AD.hk),{...o,n:++cmdN}))});
 function goRemote(){mode='remote';LS.set('am','remote');CT=null;awake();cmd({hi:1});setInterval(()=>mode==='remote'&&cmd({hi:1}),8000);draw()}
 const PH={intro:'看背景',read:'播對話',ask:'作答中',lock:'已鎖定',drum:'倒帶中',rev:'揭曉',rep:'看原文',end:'原文結束'},SC={title:'主畫面',setup:'設定',rules:'說明',room:'等人加入',board:'選題牆',bet:'最後一捲',final:'結算'};
-function vRemote(){if(!CT)return `<section class="adm"><h1>${live()?'連接遊戲畫面中':'等遊戲畫面上線'}</h1><p>${live()?'馬上好。':GS?'進度有存，等遊戲畫面那台回來就會接上。':'先在接電視的電腦打開同一個網址，輸入管理員密碼，選「播遊戲畫面」。'}</p>${!live()&&GS?go_('adm','改用這支手機播','','alt'):'<button class="lnk" data-a="adm">返回</button>'}</section>`;
-  const ok=seated(),C=CT,B=C.B,main=B.find(b=>b.a==='next')||B.filter(b=>b.m).slice(-1)[0],by=a=>B.filter(b=>b.a===a),grp=new Set(['tile','pt','turn','tp','give','opt','kick','mvp']),b1=(b,x='')=>`<button data-a="cmd" data-k="${esc(b.k)}" class="${b.on?'on':''} ${b.x?'lk':''} ${b.tp?'mx':''}" ${b.c?`style="--c:${col(b.c)}"`:''}>${x}${esc(b.l)}${b.v?`<small>${b.v} 票</small>`:''}</button>`;
+function vRemote(){if(!CT)return `<section class="adm"><h1>${live()?'連接遊戲畫面中':'等遊戲畫面上線'}</h1><p>${live()?'馬上好。':had()?'進度有存。在接電視的電腦重開同一個網址，按「繼續上次」，這裡就會自動接上。':'先在接電視的電腦打開同一個網址，輸入管理員密碼，選「播遊戲畫面」。'}</p>${!live()&&had()?go_('adm','改用這支手機播','','alt'):'<button class="lnk" data-a="adm">返回</button>'}</section>`;
+  const ok=seated(),C=CT,B=C.B,main=B.find(b=>b.a==='next')||B.filter(b=>b.m).slice(-1)[0],by=a=>B.filter(b=>b.a===a),grp=new Set(['tile','pt','turn','tp','give','opt','kick','mvp']),b1=(b,x='')=>`<button data-a="cmd" data-k="${esc(b.k)}" class="${b.on?'on':''} ${b.x?'lk':''} ${b.tp?'mx':''}" ${b.c?`style="--c:${col(b.c)}"`:''}>${x}${esc(b.l)}${b.v?`<small>${b.v} 票</small>`:b.s?`<small>${esc(b.s)}</small>`:''}</button>`;
   const tiles=[...new Set(by('tile').map(b=>b.g))].map(g=>`<div class="rw" style="--c:${col(by('tile').find(b=>b.g===g).c)}"><b>${esc(g)}</b><div>${by('tile').filter(b=>b.g===g).map(b=>b1(b)).join('')}</div></div>`).join('');
   const rest=B.filter(b=>b!==main&&!grp.has(b.a)),P=ST?.P||[],idOf=i=>(C.ids.find(x=>x[1]===i)||[])[0];
-  return `<header class="tp rm">${HI('sm')}<div><b>莊家遙控器</b><small>${C.top?'選單':C.scr==='q'?`${esc(Z.Q?.t||'')}　${PH[C.ph]||''}`:SC[C.scr]||''}</small></div>${AZ}<i class="net ${live()?'':'off'}"></i></header>${live()?'':'<p class="offl">遊戲畫面那台斷線了，進度有存，回來會自動接上。<button data-a="adm">改用這支手機播</button></p>'}
+  return `<header class="tp rm"><button class="me" data-a="me" aria-label="莊家遙控器，換角色或登出">${HI('sm')}<span><b>莊家遙控器</b><small>${C.top?'選單':C.scr==='q'?`${esc(Z.Q?.t||'')}　${PH[C.ph]||''}`:SC[C.scr]||''}</small></span>${CRT}</button>${AZ}<i class="net ${live()?'':'off'}"></i></header>${live()?'':`<p class="offl">${up?'<b>遊戲畫面那台斷線了，進度有存</b>在那台重開同一個網址，按「繼續上次」就會接回來。<button data-a="adm">改用這支手機播</button>':NONET}</p>`}
   <nav class="tabs"><button data-a="tab" data-t="ctl" class="${tab==='ctl'?'on':''}">控制</button><button data-a="tab" data-t="ans" class="${tab==='ans'?'on':''}">${ok?`${esc(ME.n)} 的答案`:'我也要玩'}</button></nav>
-  ${tab==='ans'?ok?play():ME.n&&!bye?`<main>${wait('加入中','馬上好。')}<button class="lnk" data-a="who">重新選</button></main>`:`<main>${vWho()}</main>`:`<main class="ctl">${C.top?`<h2>${esc(C.h)}</h2>${C.p?`<p class="tip">${esc(C.p)}</p>`:''}`:''}
+  ${tab==='ans'?ok?play():ME.n&&!bye?`<main>${wait('加入中','馬上好。')}<button class="lnk" data-a="${was0?'stay':'who'}">${was0?'不換了':'重新選'}</button></main>`:`<main>${vWho()}</main>`:`<main class="ctl">${C.top?`<h2>${esc(C.h)}</h2>${C.p?`<p class="tip">${esc(C.p)}</p>`:''}`:''}
   ${C.G&&!C.top?`<button class="fold" data-a="fold" data-k="g" aria-expanded="${!!fold.g}">看正解和線索（只有莊家看得到）</button>${fold.g?`<div class="fd"><p><b>正解 ${C.G.a}</b>　${esc(C.G.t)}</p><p>線索：${esc(C.G.h)}</p></div>`:''}${C.G.v.length&&['ask','lock','rev','rep','end'].includes(C.ph)?`<button class="fold" data-a="fold" data-k="v" aria-expanded="${!!fold.v}">代選或改答案（${C.G.v.filter(x=>x[2]>=0).length}/${C.G.v.length} 已選）</button>${fold.v?`<div class="pvl">${C.G.v.map(([id,n,k,c])=>`<div style="--c:${col(c)}"><b>${esc(n)}</b>${[0,1,2,3].map(j=>`<button data-a="pv" data-i="${esc(id)}" data-k="${j}" class="${k===j?'on':''}" aria-label="${esc(n)} 選 ${L4[j]}">${L4[j]}</button>`).join('')}<button data-a="pv" data-i="${esc(id)}" data-k="-1" class="x" ${k<0?'disabled':''}>清掉</button></div>`).join('')}<p class="tip">${C.ph==='ask'?'清掉之後，他可以自己重選。':C.ph==='lock'?'改了就算數。按「清掉」會重新開放作答。':'揭曉後才改，分數會重算。'}</p></div>`:''}`:''}`:''}
   ${C.bk?`<h4>這場用哪一份題庫</h4><div class="bks">${C.bk.L.map(([k,n,t])=>`<button data-a="bank" data-k="${esc(k)}" class="${C.bk.c===k?'on':''}"><b>${esc(n)}</b><small>${esc(t)}</small></button>`).join('')}</div><p class="tip">只有莊家看得到這裡。還沒審過的題目不會出現。</p>`:''}
   ${tiles}${by('opt').length?`<h4>代按答案</h4><div class="ls">${by('opt').map(b=>b1(b)).join('')}</div>`:''}
@@ -227,33 +2565,38 @@ function vRemote(){if(!CT)return `<section class="adm"><h1>${live()?'連接遊�
   ${ST?.kind==='team'&&ST.T.length?`<h4>隊名</h4><div class="nms">${ST.T.map((t,i)=>`<div style="--c:${col(t.c)}">${edT===i?'':`<b>${esc(t.n)}</b>`}${nameF(i)}</div>`).join('')}</div>`:''}
   ${ST?.T.length&&!['lobby'].includes(ST.ph)?`<h4>分數</h4><div class="sco">${ST.T.map((t,i)=>`<div style="--c:${col(t.c)}"><b>${esc(t.n)}</b><strong>${t.p}</strong><button data-a="adj" data-i="${i}" data-v="-100">－100</button><button data-a="adj" data-i="${i}" data-v="100">＋100</button></div>`).join('')}</div>`:''}
   <h4>手機（${P.filter(p=>p.on).length} 人在線上）</h4><div class="ppl">${P.map(p=>`<div class="${p.on?'':'off'}">${ava(p.n,'sm')}<b>${esc(p.n)}</b>${ST.kind==='team'&&ST.T[p.ti]?`<button data-a="mv" data-i="${esc(p.i)}" style="--c:${col(ST.T[p.ti].c)}">${esc(ST.T[p.ti].n)}</button>`:''}<button data-a="kick" data-i="${esc(p.i)}">請離開</button></div>`).join('')||'<p class="tip">還沒有人加入</p>'}</div>
-  <div class="ls"><button data-a="lock" class="${C.lock?'on':''}">${C.lock?'已關門，點一下開門':'關門，不讓新的人加入'}</button><button data-a="adm">換成播遊戲畫面</button></div></main>
+  <div class="ls"><button data-a="lock" class="${C.lock?'on':''}">${C.lock?'已關門，點一下開門':'關門，不讓新的人加入'}</button><button data-a="adm">換成播遊戲畫面</button><button data-a="outq">登出</button></div></main>
   ${main?`<footer class="nx"><button class="go" data-a="cmd" data-k="${esc(main.k)}">${esc(main.l)}</button></footer>`:''}`}`}
 
 /* ─── 畫面 ─── */
+const NONET='<b>這支手機沒有網路</b>連上網路就會自動接回來，分數都還在。';
 function draw(){if(['gate','load','gone',''].includes(mode))return;if(mode==='remote'&&edT>=0&&$('#tn')&&live()&&edPh===CT?.scr)return;if(mode==='admin')return paint(vAdmin());if(mode==='remote'){if(tab==='ans'&&document.activeElement?.id==='on')return;paint(vRemote());return bindOth()}
   if(document.activeElement?.id==='on')return;if(edT>=0&&$('#tn')&&live())return;
   const ok=seated();if(!ME.n||bye){paint(vWho());return bindOth()}
-  if(!ok)return paint(`<section class="adm">${ava(ME.n,'xl')}<h1>${esc(ME.n)}</h1><p>${up?live()?'加入中。':'莊家還沒上線。先不要關掉，開始後會自動進場。':'正在連線，請確認手機有網路。'}</p><button class="lnk" data-a="who">不是我，重新選</button></section>`);
-  paint(top_()+(live()?'':'<p class="offl">莊家暫時斷線，進度有存。手機先不要關，回來會自動接著玩。</p>')+play())}
+  if(!ok)return paint(`<section class="adm">${ava(ME.n,'xl')}<h1>${esc(ME.n)}</h1><p>${up?live()?'加入中。':'莊家的畫面還沒上線。等一下會自動接上，不用重新登入。':'正在連線，請確認手機有網路。'}</p>${was0?'<button class="lnk" data-a="stay">不換了</button>':ACC}</section>`);
+  paint(top_()+(live()?'':`<p class="offl">${up?'<b>莊家的畫面斷線了，進度有存</b>你不用做任何事，莊家重開後會自動接著玩。':NONET}</p>`)+play())}
 function bindOth(){const f=$('#oth');if(f)f.onsubmit=e=>{e.preventDefault();const v=$('#on').value;$('#on').blur();oth=0;pick(v)}}
 let lastPh='',fold=LS.get('fold',{});setInterval(()=>{draw();const p=me();if(ST&&ST.ph!==lastPh){lastPh=ST.ph;rob=0;if(['ask','rev'].includes(lastPh)&&joined())navigator.vibrate?.(lastPh==='ask'?60:[40,60,40])}
   const v=voteOf();if(v&&!v.h&&ST?.ph==='ask'&&p&&p.got<v.n&&Date.now()-v.at>1500){v.at=Date.now();sendVote(v)}
   const w=mine.T;if(w){if(ST?.ph!=='board'||w.k>3||p?.tv===w.i)mine.T=null;else if(Date.now()-w.at>1500){w.at=Date.now();w.k++;act('tv',{i:w.i,n:w.n})}}},700);
 function sendVote(v){say({t:'v',qk:v.qk,k:v.k,n:v.n})}
 const act=(t,d)=>say({t,...d});
-const A={pick(d){pick(d.n)},who(){if(joined())say({t:'lv'});ME.n='';ME.was=0;bye='x';LS.set('me',ME);k2=null;K2='';Z={};draw()},team(d){ME.ti=+d.i;LS.set('me',ME);say({t:'tm',ti:+d.i})},
+const A={pick(d){pick(d.n)},who(){if(mode==='remote')tab='ans';if(joined()){was0={...ME};ME={id:NET.rid(12),n:''}}else{ME={id:ME.id,n:''};LS.set('me',ME)}bye='';draw()},stay(){if(was0)ME=was0;was0=null;bye='';draw()},
+  me(){const n=joined()&&ME.n,r=mode==='remote';sheet(`<h2>${r?'莊家遙控器':esc(n)}</h2>${!r||n?go_('who',r?`不當 ${esc(n)}，換角色`:'換角色','原本的分數會留著，之後可以選回來','alt'):''}${r?go_('adm','換成播遊戲畫面','這支改播主畫面，進度接著玩','alt'):''}${go_('outq','登出',r?'回到輸入密碼的畫面':'回到輸入密碼的畫面，也可以改當莊家','alt')}<button class="lnk" data-a="shx">取消</button>`)},
+  shx(){shut()},qbig(){sheet(`${qr(LINK)}<p>朋友掃了會開到同一個網址，一樣要輸入密碼。</p><button class="go sm" data-a="shx">關掉</button>`,'qb')},
+  outq(){const n=(was0||ME)?.n;if(mode==='play'&&!joined()&&!was0)return A.outy();sheet(`<h2>要登出嗎？</h2><p>${mode==='play'?`${esc(n)} 的分數會留著。再輸入密碼、選同一個名字，就能接著玩。`:mode==='remote'?'遊戲畫面那台會繼續播，進度不會清掉。':'這台會忘記密碼。存好的進度不會清掉，再登入一樣可以繼續。'}</p>${go_('outy','登出','','red')}<button class="lnk" data-a="shx">取消</button>`)},
+  outy(){if(mode==='gone')return;const s=was0||ME;if(s?.n&&ST?.P.some(p=>p.i===NET.pub(s.id)))net?.send('u',{id:s.id,t:'lv'});mode='gone';paint('<section class="adm"><h1>登出中</h1></section>');setTimeout(()=>{net?.close();LOCKER.forget(AD?.hk);location.reload()},350)},team(d){ME.ti=+d.i;LS.set('me',ME);say({t:'tm',ti:+d.i})},
   vote(d){if(ST?.ph!=='ask'||!Z.Q)return;const v={qk:Z.Q.k,k:+d.k,n:Math.max(Date.now(),(mine.P?.n||0)+1,(me()?.cx||0)+1),at:Date.now()};mine.P=v;LS.set('v',v);sendVote(v);navigator.vibrate?.(20);draw()},
   card(d){if(d.k==='rob'&&!(ST.used||[]).some(u=>u.i===me().ti)){if(ST.T.length>2){rob=1;return draw()}return act('c',{qk:Z.Q.k,k:'rob',to:ST.T.findIndex((_,i)=>i!==me().ti),n:Date.now()})}act('c',{qk:Z.Q.k,k:d.k,n:Date.now(),to:0})},robto(d){rob=0;act('c',{qk:Z.Q.k,k:'rob',to:+d.i,n:Date.now()});draw()},robx(){rob=0;draw()},
   bet(d){act('b',{v:+d.v})},emo(d,b){say({t:'e',x:+d.i});b.classList.add('sent');setTimeout(()=>b.classList.remove('sent'),900)},
   tv(d){if(ST?.ph!=='board')return;const i=+d.i,w={i:(mine.T?mine.T.i:me()?.tv)===i?-1:i,n:Date.now(),at:Date.now(),k:0};mine.T=w;act('tv',{i:w.i,n:w.n});navigator.vibrate?.(20);draw()},
   edn(d){edT=+d.i;edPh=CT?.scr;edV=ST.T[edT]?.n||'';view='';const m=mode;mode==='remote'?paint(vRemote()):paint(top_()+play());const f=$('#nf'),x=$('#tn');if(!f)return edT=-1;x.oninput=()=>edV=x.value;x.focus();x.select();f.onsubmit=e=>{e.preventDefault();const o={i:edT,x:x.value.trim()};edT=-1;view='';m==='remote'?cmd({a:'name',...o}):say({t:'nm',...o});x.blur();draw()}},edx(){edT=-1;view='';draw()},
-  screen(){loadGame()},cont(){loadGame({resume:1})},again(){loadGame(LOPT)},take(){if(sure!=='take'){sure='take';return draw()}loadGame({resume:1})},fresh(){if(GS&&!over(GS)&&sure!=='new'){sure='new';return draw()}loadGame({fresh:1})},remote(){goRemote()},adm(){mode='admin';sure='';LS.del('am');draw()},out(){LS.del('ad');LS.del('am');LS.del('gs');location.reload()},tab(d){tab=d.t;draw()},cmd(d){cmd({k:d.k,sg:CT?.sg})},bank(d){cmd({a:'bank',id:d.k})},adj(d){cmd({a:'adj',i:+d.i,v:+d.v})},
+  screen(){loadGame()},cont(){loadGame({resume:1})},again(){loadGame(LOPT)},take(){if(sure!=='take'){sure='take';return draw()}loadGame({resume:1})},fresh(){if(had()?.S&&sure!=='new'){sure='new';return draw()}loadGame({fresh:1})},remote(){goRemote()},adm(){mode='admin';sure='';LS.del('am');draw()},tab(d){tab=d.t;draw()},cmd(d){cmd({k:d.k,sg:CT?.sg})},bank(d){cmd({a:'bank',id:d.k})},adj(d){cmd({a:'adj',i:+d.i,v:+d.v})},
   mv(d){cmd({a:'team',id:(CT.ids.find(x=>x[1]===d.i)||[])[0]})},kick(d,b){if(!b.classList.contains('sure')){b.classList.add('sure');b.textContent='確定？';return}cmd({a:'kick',id:(CT.ids.find(x=>x[1]===d.i)||[])[0]})},lock(){cmd({a:'lock'})},
   oth(){oth=1;draw();$('#on')?.focus()},fold(d){fold[d.k]=!fold[d.k];LS.set('fold',fold);draw()},pv(d){cmd({a:'pv',id:d.i,v:+d.k,qk:Z.Q?.k})},az(){zi=(zi+1)%3;LS.set('az',zi);zoom()}};
 let zi=LS.get('az',0);const zoom=()=>app.style.setProperty('--z',[1,1.18,1.36][zi]||1);zoom();
 ['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a]?.(b.dataset,b)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b?.closest('.sht'))shut();if(b&&!b.disabled)A[b.dataset.a]?.(b.dataset,b)});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&net){net.kick();awake();if(ME?.n&&['play','remote'].includes(mode))setTimeout(()=>joined()?hello():join(),900)}});addEventListener('online',()=>net?.kick());
 {const v=LS.get('v',null);if(v)mine.P=v}
 
